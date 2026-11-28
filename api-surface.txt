@@ -14101,6 +14101,7 @@ final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItem
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$bakeKey readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$exact readonly bool
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$maskUrl readonly string
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$oddPageWindowMm readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$photoSizePx readonly Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePhotoSizePx
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$piece readonly ?int
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$pieceSizeMm readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePieceSizeMm
@@ -14111,10 +14112,19 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPho
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$url readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$uvPassUrls readonly Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneUvPassUrls
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::$zoomTier readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneZoomTier
-Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::__construct(string $bakeKey, bool $exact, string $maskUrl, Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePhotoSizePx $photoSizePx, Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePlacementRectPx $placementRectPx, string $sceneId, string $thumbnailUrl, string $url, Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneUvPassUrls $uvPassUrls, ?int $piece = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePieceSizeMm $pieceSizeMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePrintWindowMm $printWindowMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneZoomTier $zoomTier = null)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::__construct(string $bakeKey, bool $exact, string $maskUrl, Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePhotoSizePx $photoSizePx, Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePlacementRectPx $placementRectPx, string $sceneId, string $thumbnailUrl, string $url, Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneUvPassUrls $uvPassUrls, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm $oddPageWindowMm = null, ?int $piece = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePieceSizeMm $pieceSizeMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePrintWindowMm $printWindowMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneZoomTier $zoomTier = null)
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::$xMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::$yMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::__construct(float $heightMm, float $widthMm, float $xMm, float $yMm)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm static
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::raw(): array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePhotoSizePx implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePhotoSizePx::$h readonly int
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePhotoSizePx::$w readonly int
@@ -14334,15 +14344,25 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSc
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoScenePhotoSizePx::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoScenePhotoSizePx::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::$oddPageWindowMm readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::$piece readonly ?int
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::$pieceSizeMm readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::$placementId readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::$printWindowMm readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPrintWindowMm
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::$rectPx readonly Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemRectPx
-Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::__construct(string $placementId, Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemRectPx $rectPx, ?int $piece = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm $pieceSizeMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPrintWindowMm $printWindowMm = null)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::__construct(string $placementId, Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemRectPx $rectPx, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm $oddPageWindowMm = null, ?int $piece = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm $pieceSizeMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPrintWindowMm $printWindowMm = null)
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::$xMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::$yMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::__construct(float $heightMm, float $widthMm, float $xMm, float $yMm)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm static
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::raw(): array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm::$heightMm readonly float
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm::$widthMm readonly float
@@ -35816,6 +35836,7 @@ Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$locale readonly ?st
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$lowResolution readonly array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$mockups readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$name readonly ?string
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$pageTemplates readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$pages readonly ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePages
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$panelLayout readonly ?string
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$placementFrame readonly bool
@@ -35833,7 +35854,7 @@ Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$valueSet readonly ?
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$variantRow readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$variants readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::$views readonly ?array
-Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::__construct(?string $brandId, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseDesignLimit $designLimit, ?float $expiresAt, string $id, ?string $locale, array $lowResolution, ?string $name, bool $placementFrame, bool $printAreaFrame, ?string $returnUrl, ?string $state, string $templateId, ?string $blankId = null, ?string $initialVariant = null, ?string $initialView = null, ?string $layout = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseLinkedPlacements $linkedPlacements = null, ?array $mockups = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePages $pages = null, ?string $panelLayout = null, ?string $placementId = null, ?array $printSizes = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseRepeat $repeat = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?array $sides = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::__construct(?string $brandId, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseDesignLimit $designLimit, ?float $expiresAt, string $id, ?string $locale, array $lowResolution, ?string $name, bool $placementFrame, bool $printAreaFrame, ?string $returnUrl, ?string $state, string $templateId, ?string $blankId = null, ?string $initialVariant = null, ?string $initialView = null, ?string $layout = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseLinkedPlacements $linkedPlacements = null, ?array $mockups = null, ?array $pageTemplates = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePages $pages = null, ?string $panelLayout = null, ?string $placementId = null, ?array $printSizes = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseRepeat $repeat = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?array $sides = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse static
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponse::toArray(): array
@@ -35962,6 +35983,13 @@ Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseMockupsItemWarp::__con
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseMockupsItemWarp::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseMockupsItemWarp static
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseMockupsItemWarp::raw(): array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseMockupsItemWarp::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePageTemplatesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePageTemplatesItem::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePageTemplatesItem::$valueSet readonly ?string
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePageTemplatesItem::__construct(string $templateId, ?string $valueSet = null)
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePageTemplatesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePageTemplatesItem static
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePageTemplatesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePageTemplatesItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePages implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePages::$max readonly int
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponsePages::$min readonly int
@@ -36017,6 +36045,7 @@ Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$key readon
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$label readonly string
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$localizedLabels readonly ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemLocalizedLabels
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$mockups readonly ?array
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$pageTemplates readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$pages readonly ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPages
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$placementId readonly ?string
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$printSizes readonly ?array
@@ -36027,7 +36056,7 @@ Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$valueSet r
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$variantRow readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$variants readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::$views readonly ?array
-Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::__construct(string $key, string $label, ?string $blankId = null, ?string $initialVariant = null, ?string $initialView = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemLocalizedLabels $localizedLabels = null, ?array $mockups = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPages $pages = null, ?string $placementId = null, ?array $printSizes = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?string $templateId = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::__construct(string $key, string $label, ?string $blankId = null, ?string $initialVariant = null, ?string $initialView = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemLocalizedLabels $localizedLabels = null, ?array $mockups = null, ?array $pageTemplates = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPages $pages = null, ?string $placementId = null, ?array $printSizes = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?string $templateId = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem static
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::raw(): array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItem::toArray(): array
@@ -36097,6 +36126,13 @@ Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemMockupsItemWa
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemMockupsItemWarp::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemMockupsItemWarp static
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemMockupsItemWarp::raw(): array
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemMockupsItemWarp::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPageTemplatesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPageTemplatesItem::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPageTemplatesItem::$valueSet readonly ?string
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPageTemplatesItem::__construct(string $templateId, ?string $valueSet = null)
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPageTemplatesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPageTemplatesItem static
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPageTemplatesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPageTemplatesItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPages implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPages::$max readonly int
 Pixonaut\Sdk\Generated\Model\ShareLinksDesignerGetResponseSidesItemPages::$min readonly int
@@ -36371,6 +36407,7 @@ Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$linkedPlacements readonly
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$locale readonly Pixonaut\Sdk\Model\Omitted|null|string
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$mockups readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$name readonly Pixonaut\Sdk\Model\Omitted|null|string
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$pageTemplates readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$pages readonly ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPages
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$panelLayout readonly ?string
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$placementFrame readonly ?bool
@@ -36388,7 +36425,7 @@ Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$valueSet readonly ?string
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$variantRow readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$variants readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::$views readonly ?array
-Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::__construct(?string $blankId = null, Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestDesignLimit|Pixonaut\Sdk\Model\Omitted|null $designLimit = Pixonaut\Sdk\Model\Omitted::Field, Pixonaut\Sdk\Model\Omitted|int|null $expiresInDays = Pixonaut\Sdk\Model\Omitted::Field, ?string $initialVariant = null, ?string $initialView = null, ?string $layout = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestLinkedPlacements $linkedPlacements = null, Pixonaut\Sdk\Model\Omitted|null|string $locale = Pixonaut\Sdk\Model\Omitted::Field, ?array $mockups = null, Pixonaut\Sdk\Model\Omitted|null|string $name = Pixonaut\Sdk\Model\Omitted::Field, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPages $pages = null, ?string $panelLayout = null, ?bool $placementFrame = null, ?string $placementId = null, ?bool $printAreaFrame = null, ?array $printSizes = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestRepeat $repeat = null, Pixonaut\Sdk\Model\Omitted|null|string $returnUrl = Pixonaut\Sdk\Model\Omitted::Field, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?array $sides = null, Pixonaut\Sdk\Model\Omitted|null|string $state = Pixonaut\Sdk\Model\Omitted::Field, ?string $templateId = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::__construct(?string $blankId = null, Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestDesignLimit|Pixonaut\Sdk\Model\Omitted|null $designLimit = Pixonaut\Sdk\Model\Omitted::Field, Pixonaut\Sdk\Model\Omitted|int|null $expiresInDays = Pixonaut\Sdk\Model\Omitted::Field, ?string $initialVariant = null, ?string $initialView = null, ?string $layout = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestLinkedPlacements $linkedPlacements = null, Pixonaut\Sdk\Model\Omitted|null|string $locale = Pixonaut\Sdk\Model\Omitted::Field, ?array $mockups = null, Pixonaut\Sdk\Model\Omitted|null|string $name = Pixonaut\Sdk\Model\Omitted::Field, ?array $pageTemplates = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPages $pages = null, ?string $panelLayout = null, ?bool $placementFrame = null, ?string $placementId = null, ?bool $printAreaFrame = null, ?array $printSizes = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestRepeat $repeat = null, Pixonaut\Sdk\Model\Omitted|null|string $returnUrl = Pixonaut\Sdk\Model\Omitted::Field, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?array $sides = null, Pixonaut\Sdk\Model\Omitted|null|string $state = Pixonaut\Sdk\Model\Omitted::Field, ?string $templateId = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest static
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::raw(): array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequest::toArray(): array
@@ -36499,6 +36536,13 @@ Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestMockupsItemWarp::__construct
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestMockupsItemWarp::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestMockupsItemWarp static
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestMockupsItemWarp::raw(): array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestMockupsItemWarp::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPageTemplatesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPageTemplatesItem::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPageTemplatesItem::$valueSet readonly ?string
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPageTemplatesItem::__construct(string $templateId, ?string $valueSet = null)
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPageTemplatesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPageTemplatesItem static
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPageTemplatesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPageTemplatesItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPages implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPages::$max readonly int
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestPages::$min readonly int
@@ -36554,6 +36598,7 @@ Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$key readonly str
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$label readonly string
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$localizedLabels readonly ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemLocalizedLabels
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$mockups readonly ?array
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$pageTemplates readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$pages readonly ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPages
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$placementId readonly ?string
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$printSizes readonly ?array
@@ -36564,7 +36609,7 @@ Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$valueSet readonl
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$variantRow readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$variants readonly ?array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::$views readonly ?array
-Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::__construct(string $key, string $label, ?string $blankId = null, ?string $initialVariant = null, ?string $initialView = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemLocalizedLabels $localizedLabels = null, ?array $mockups = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPages $pages = null, ?string $placementId = null, ?array $printSizes = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?string $templateId = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::__construct(string $key, string $label, ?string $blankId = null, ?string $initialVariant = null, ?string $initialView = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemLocalizedLabels $localizedLabels = null, ?array $mockups = null, ?array $pageTemplates = null, ?Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPages $pages = null, ?string $placementId = null, ?array $printSizes = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?string $templateId = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem static
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::raw(): array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItem::toArray(): array
@@ -36634,6 +36679,13 @@ Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemMockupsItemWarp::__
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemMockupsItemWarp::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemMockupsItemWarp static
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemMockupsItemWarp::raw(): array
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemMockupsItemWarp::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPageTemplatesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPageTemplatesItem::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPageTemplatesItem::$valueSet readonly ?string
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPageTemplatesItem::__construct(string $templateId, ?string $valueSet = null)
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPageTemplatesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPageTemplatesItem static
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPageTemplatesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPageTemplatesItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPages implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPages::$max readonly int
 Pixonaut\Sdk\Generated\Model\ShareLinksUpdateRequestSidesItemPages::$min readonly int
@@ -44714,6 +44766,7 @@ Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$linkedPlaceme
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$locale readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$mockups readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$name readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$pageTemplates readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$pages readonly ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPages
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$panelLayout readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$placementFrame readonly ?bool
@@ -44730,7 +44783,7 @@ Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$valueSet read
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$variantRow readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$variants readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::$views readonly ?array
-Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::__construct(?string $afterApprove = null, ?string $blankId = null, ?string $brandId = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestDesignLimit $designLimit = null, ?int $expiresInDays = null, ?string $initialVariant = null, ?string $initialView = null, ?string $layout = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestLinkedPlacements $linkedPlacements = null, ?string $locale = null, ?array $mockups = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPages $pages = null, ?string $panelLayout = null, ?bool $placementFrame = null, ?string $placementId = null, ?bool $printAreaFrame = null, ?array $printSizes = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestRepeat $repeat = null, ?string $returnUrl = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?array $sides = null, ?string $state = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::__construct(?string $afterApprove = null, ?string $blankId = null, ?string $brandId = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestDesignLimit $designLimit = null, ?int $expiresInDays = null, ?string $initialVariant = null, ?string $initialView = null, ?string $layout = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestLinkedPlacements $linkedPlacements = null, ?string $locale = null, ?array $mockups = null, ?string $name = null, ?array $pageTemplates = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPages $pages = null, ?string $panelLayout = null, ?bool $placementFrame = null, ?string $placementId = null, ?bool $printAreaFrame = null, ?array $printSizes = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestRepeat $repeat = null, ?string $returnUrl = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?array $sides = null, ?string $state = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest static
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequest::toArray(): array
@@ -44841,6 +44894,13 @@ Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestMockupsItemWarp:
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestMockupsItemWarp::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestMockupsItemWarp static
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestMockupsItemWarp::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestMockupsItemWarp::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPageTemplatesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPageTemplatesItem::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPageTemplatesItem::$valueSet readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPageTemplatesItem::__construct(string $templateId, ?string $valueSet = null)
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPageTemplatesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPageTemplatesItem static
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPageTemplatesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPageTemplatesItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPages implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPages::$max readonly int
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestPages::$min readonly int
@@ -44896,6 +44956,7 @@ Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$key 
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$label readonly string
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$localizedLabels readonly ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemLocalizedLabels
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$mockups readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$pageTemplates readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$pages readonly ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPages
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$placementId readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$printSizes readonly ?array
@@ -44906,7 +44967,7 @@ Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$valu
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$variantRow readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$variants readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::$views readonly ?array
-Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::__construct(string $key, string $label, ?string $blankId = null, ?string $initialVariant = null, ?string $initialView = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemLocalizedLabels $localizedLabels = null, ?array $mockups = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPages $pages = null, ?string $placementId = null, ?array $printSizes = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?string $templateId = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::__construct(string $key, string $label, ?string $blankId = null, ?string $initialVariant = null, ?string $initialView = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemLocalizedLabels $localizedLabels = null, ?array $mockups = null, ?array $pageTemplates = null, ?Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPages $pages = null, ?string $placementId = null, ?array $printSizes = null, ?int $selectedMockupIndex = null, ?int $selectedPrintSizeIndex = null, ?string $templateId = null, ?string $valueSet = null, ?array $variantRow = null, ?array $variants = null, ?array $views = null)
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem static
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItem::toArray(): array
@@ -44976,6 +45037,13 @@ Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemMockups
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemMockupsItemWarp::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemMockupsItemWarp static
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemMockupsItemWarp::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemMockupsItemWarp::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPageTemplatesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPageTemplatesItem::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPageTemplatesItem::$valueSet readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPageTemplatesItem::__construct(string $templateId, ?string $valueSet = null)
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPageTemplatesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPageTemplatesItem static
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPageTemplatesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPageTemplatesItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPages implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPages::$max readonly int
 Pixonaut\Sdk\Generated\Model\TemplatesDesignerLinksCreateRequestSidesItemPages::$min readonly int

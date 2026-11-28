@@ -29,6 +29,7 @@ final class ShareLinksDesignerGetResponseSidesItem implements Model
      * @param string|null $initialView The view shown first; absent, the side's first with a photo.
      * @param ShareLinksDesignerGetResponseSidesItemLocalizedLabels|null $localizedLabels The label per customer-facing language, by code: only the languages it has one in. A designer shown in a language left out reads `label`.
      * @param list<ShareLinksDesignerGetResponseSidesItemMockupsItem>|null $mockups The store's own product photos the design is shown on, in place of the blank's views.
+     * @param list<ShareLinksDesignerGetResponseSidesItemPageTemplatesItem>|null $pageTemplates On a placement printed as pages (a photo book's pages): the other templates a page may be laid in, such as two photos or four, each at the ratio of the side's own template, none twice nor the side's own. Every page starts on the side's template and the shopper picks one a page; a design made on any of them is the side's. Absent or empty, every page is laid in the side's own.
      * @param ShareLinksDesignerGetResponseSidesItemPages|null $pages On a placement printed as pages, the page counts the shopper picks from, on its own steps: a narrower range, or one count. Absent, the placement's whole range.
      * @param string|null $placementId The blank's placement it is printed in; with blankId.
      * @param list<ShareLinksDesignerGetResponseSidesItemPrintSizesItem>|null $printSizes The sizes the shopper picks from, for a print within its area.
@@ -48,6 +49,7 @@ final class ShareLinksDesignerGetResponseSidesItem implements Model
         public readonly ?string $initialView = null,
         public readonly ?ShareLinksDesignerGetResponseSidesItemLocalizedLabels $localizedLabels = null,
         public readonly ?array $mockups = null,
+        public readonly ?array $pageTemplates = null,
         public readonly ?ShareLinksDesignerGetResponseSidesItemPages $pages = null,
         public readonly ?string $placementId = null,
         public readonly ?array $printSizes = null,
@@ -81,6 +83,11 @@ final class ShareLinksDesignerGetResponseSidesItem implements Model
                 $data['mockups'],
                 $path . '.mockups',
                 static fn(mixed $v, string $p): ShareLinksDesignerGetResponseSidesItemMockupsItem => ShareLinksDesignerGetResponseSidesItemMockupsItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
+            pageTemplates: array_key_exists('pageTemplates', $data) ? Decode::list(
+                $data['pageTemplates'],
+                $path . '.pageTemplates',
+                static fn(mixed $v, string $p): ShareLinksDesignerGetResponseSidesItemPageTemplatesItem => ShareLinksDesignerGetResponseSidesItemPageTemplatesItem::fromArray(Decode::object($v, $p), $p),
             ) : null,
             pages: array_key_exists('pages', $data) ? ShareLinksDesignerGetResponseSidesItemPages::fromArray(Decode::object($data['pages'], $path . '.pages'), $path . '.pages') : null,
             placementId: array_key_exists('placementId', $data) ? Decode::string($data['placementId'], $path . '.placementId') : null,
@@ -145,6 +152,12 @@ final class ShareLinksDesignerGetResponseSidesItem implements Model
             $data['mockups'] = array_map(
                 static fn(ShareLinksDesignerGetResponseSidesItemMockupsItem $v): mixed => Encode::model($v),
                 $this->mockups,
+            );
+        }
+        if ($this->pageTemplates !== null) {
+            $data['pageTemplates'] = array_map(
+                static fn(ShareLinksDesignerGetResponseSidesItemPageTemplatesItem $v): mixed => Encode::model($v),
+                $this->pageTemplates,
             );
         }
         if ($this->pages !== null) {

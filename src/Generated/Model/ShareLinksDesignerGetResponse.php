@@ -42,6 +42,7 @@ final class ShareLinksDesignerGetResponse implements Model
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\ShareLinksDesignerGetResponseLayout}.
      * @param ShareLinksDesignerGetResponseLinkedPlacements|null $linkedPlacements Which of the sides' placements one design drives, such as a sweater's sleeves: a preset, or groups of the sides' placements, a group with a repeat of its own where it repeats apart from the link. The sides of one group print one template, with one `valueSet` or none. Absent, the groups the blank suggests whose sides print one template with one value set; the link keeps the groups it was made with.
      * @param list<ShareLinksDesignerGetResponseMockupsItem>|null $mockups The store's own product photos the design is shown on, in place of the blank's views.
+     * @param list<ShareLinksDesignerGetResponsePageTemplatesItem>|null $pageTemplates On a placement printed as pages (a photo book's pages): the other templates a page may be laid in, such as two photos or four, each at the ratio of the side's own template, none twice nor the side's own. Every page starts on the side's template and the shopper picks one a page; a design made on any of them is the side's. Absent or empty, every page is laid in the side's own.
      * @param ShareLinksDesignerGetResponsePages|null $pages On a placement printed as pages, the page counts the shopper picks from, on its own steps: a narrower range, or one count. Absent, the placement's whole range.
      * @param string|null $panelLayout The name of a panel layout of the link's `blankId`, in place of `placementId`: the page draws one design across the layout's canvas, and each placement it lays out gets its print cut from it, so art runs across the seams. Not with `sides` or `printSizes`.
      * @param string|null $placementId The blank's placement it is printed in; with blankId.
@@ -74,6 +75,7 @@ final class ShareLinksDesignerGetResponse implements Model
         public readonly ?string $layout = null,
         public readonly ?ShareLinksDesignerGetResponseLinkedPlacements $linkedPlacements = null,
         public readonly ?array $mockups = null,
+        public readonly ?array $pageTemplates = null,
         public readonly ?ShareLinksDesignerGetResponsePages $pages = null,
         public readonly ?string $panelLayout = null,
         public readonly ?string $placementId = null,
@@ -152,6 +154,11 @@ final class ShareLinksDesignerGetResponse implements Model
                 $data['mockups'],
                 $path . '.mockups',
                 static fn(mixed $v, string $p): ShareLinksDesignerGetResponseMockupsItem => ShareLinksDesignerGetResponseMockupsItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
+            pageTemplates: array_key_exists('pageTemplates', $data) ? Decode::list(
+                $data['pageTemplates'],
+                $path . '.pageTemplates',
+                static fn(mixed $v, string $p): ShareLinksDesignerGetResponsePageTemplatesItem => ShareLinksDesignerGetResponsePageTemplatesItem::fromArray(Decode::object($v, $p), $p),
             ) : null,
             pages: array_key_exists('pages', $data) ? ShareLinksDesignerGetResponsePages::fromArray(Decode::object($data['pages'], $path . '.pages'), $path . '.pages') : null,
             panelLayout: array_key_exists('panelLayout', $data) ? Decode::string($data['panelLayout'], $path . '.panelLayout') : null,
@@ -238,6 +245,12 @@ final class ShareLinksDesignerGetResponse implements Model
             $data['mockups'] = array_map(
                 static fn(ShareLinksDesignerGetResponseMockupsItem $v): mixed => Encode::model($v),
                 $this->mockups,
+            );
+        }
+        if ($this->pageTemplates !== null) {
+            $data['pageTemplates'] = array_map(
+                static fn(ShareLinksDesignerGetResponsePageTemplatesItem $v): mixed => Encode::model($v),
+                $this->pageTemplates,
             );
         }
         if ($this->pages !== null) {
