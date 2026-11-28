@@ -24,6 +24,7 @@ final class BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem im
     /**
      * @param string $placementId The placement whose print the region shows.
      * @param BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemRectPx $rectPx Where the print is read on the photo: the whole of it, through the photo's own `uvPassUrls` and `maskUrl`.
+     * @param BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm|null $oddPageWindowMm On a book lying open at a spread, the window of the spread's odd page, on the same piece: `printWindowMm` is then the even page's. A spread shows an even page and the odd page after it, so the first printed on both sides is pages 2 and 3. A reader that knows none of it draws the print in `printWindowMm` alone.
      * @param int|null $piece A pattern piece of the view's UV pass, 1 to 253: the region's print is read through the pixels the pass marks with it, in place of a mesh.
      * @param BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm|null $pieceSizeMm The print size on the model of the piece the region's `printWindowMm` lies on, in mm. Present with a print window only.
      * @param BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPrintWindowMm|null $printWindowMm The part of the region's piece its print covers, in millimetres on the piece's unwrapped surface from its top-left corner, such as a square on a cup's side: the print fills it at the window's size, the product plain outside it. It lies inside its piece, whose size the view must give. Absent, the whole piece.
@@ -31,6 +32,7 @@ final class BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem im
     public function __construct(
         public readonly string $placementId,
         public readonly BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemRectPx $rectPx,
+        public readonly ?BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm $oddPageWindowMm = null,
         public readonly ?int $piece = null,
         public readonly ?BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm $pieceSizeMm = null,
         public readonly ?BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPrintWindowMm $printWindowMm = null,
@@ -49,6 +51,7 @@ final class BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem im
         $model = new self(
             placementId: Decode::string(Decode::required($data, 'placementId', $path), $path . '.placementId'),
             rectPx: BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemRectPx::fromArray(Decode::object(Decode::required($data, 'rectPx', $path), $path . '.rectPx'), $path . '.rectPx'),
+            oddPageWindowMm: array_key_exists('oddPageWindowMm', $data) ? BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemOddPageWindowMm::fromArray(Decode::object($data['oddPageWindowMm'], $path . '.oddPageWindowMm'), $path . '.oddPageWindowMm') : null,
             piece: array_key_exists('piece', $data) ? Decode::int($data['piece'], $path . '.piece') : null,
             pieceSizeMm: array_key_exists('pieceSizeMm', $data) ? BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPieceSizeMm::fromArray(Decode::object($data['pieceSizeMm'], $path . '.pieceSizeMm'), $path . '.pieceSizeMm') : null,
             printWindowMm: array_key_exists('printWindowMm', $data) ? BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItemPrintWindowMm::fromArray(Decode::object($data['printWindowMm'], $path . '.printWindowMm'), $path . '.printWindowMm') : null,
@@ -73,6 +76,9 @@ final class BlanksMockupsListResponseViewsItemPhotosItemPhotoSceneRegionsItem im
         $data = [];
         $data['placementId'] = $this->placementId;
         $data['rectPx'] = Encode::model($this->rectPx);
+        if ($this->oddPageWindowMm !== null) {
+            $data['oddPageWindowMm'] = Encode::model($this->oddPageWindowMm);
+        }
         if ($this->piece !== null) {
             $data['piece'] = $this->piece;
         }

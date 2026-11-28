@@ -31,6 +31,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene
      * @param string $sceneId The setting the product is in.
      * @param string $thumbnailUrl A small picture of the photo, opened with no key: the product in the setting, its frame painted in its own material where it has one. For a list or a picker; a print is drawn through the photo and its passes.
      * @param string $url The photo, opened with no key.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm|null $oddPageWindowMm On a book lying open at a spread, the window of the spread's odd page, on the same piece: `printWindowMm` is then the even page's. A spread shows an even page and the odd page after it, so the first printed on both sides is pages 2 and 3. A reader that knows none of it draws the print in `printWindowMm` alone.
      * @param int|null $piece A pattern piece of the view's UV pass, 1 to 253: the region's print is read through the pixels the pass marks with it, in place of a mesh.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePieceSizeMm|null $pieceSizeMm The print size on the model of the piece the region's `printWindowMm` lies on, in mm. Present with a print window only.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePrintWindowMm|null $printWindowMm The part of the region's piece its print covers, in millimetres on the piece's unwrapped surface from its top-left corner, such as a square on a cup's side: the print fills it at the window's size, the product plain outside it. It lies inside its piece, whose size the view must give. Absent, the whole piece.
@@ -46,6 +47,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene
         public readonly string $thumbnailUrl,
         public readonly string $url,
         public readonly BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneUvPassUrls $uvPassUrls,
+        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm $oddPageWindowMm = null,
         public readonly ?int $piece = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePieceSizeMm $pieceSizeMm = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePrintWindowMm $printWindowMm = null,
@@ -81,6 +83,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene
                 Decode::object(Decode::required($data, 'uvPassUrls', $path), $path . '.uvPassUrls'),
                 $path . '.uvPassUrls',
             ),
+            oddPageWindowMm: array_key_exists('oddPageWindowMm', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoSceneOddPageWindowMm::fromArray(Decode::object($data['oddPageWindowMm'], $path . '.oddPageWindowMm'), $path . '.oddPageWindowMm') : null,
             piece: array_key_exists('piece', $data) ? Decode::int($data['piece'], $path . '.piece') : null,
             pieceSizeMm: array_key_exists('pieceSizeMm', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePieceSizeMm::fromArray(Decode::object($data['pieceSizeMm'], $path . '.pieceSizeMm'), $path . '.pieceSizeMm') : null,
             printWindowMm: array_key_exists('printWindowMm', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScenePrintWindowMm::fromArray(Decode::object($data['printWindowMm'], $path . '.printWindowMm'), $path . '.printWindowMm') : null,
@@ -113,6 +116,9 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene
         $data['thumbnailUrl'] = $this->thumbnailUrl;
         $data['url'] = $this->url;
         $data['uvPassUrls'] = Encode::model($this->uvPassUrls);
+        if ($this->oddPageWindowMm !== null) {
+            $data['oddPageWindowMm'] = Encode::model($this->oddPageWindowMm);
+        }
         if ($this->piece !== null) {
             $data['piece'] = $this->piece;
         }
