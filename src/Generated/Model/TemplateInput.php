@@ -37,6 +37,7 @@ final class TemplateInput implements Model
      * @param TemplateInputForm|null $form
      * @param list<TemplateInputGroupsItem>|null $groups
      * @param array<string, TemplateInputLocalizedValue>|null $localized The template as it reads in other languages: for each customer-facing language, what differs from the original, by layer and group id. A reader naming a language gets the original with that language's overrides merged in; what a language does not override reads as the original. A language cannot add or remove layers, and a customer's own values are never overridden.
+     * @param bool|null $mirrorOnLeftPages true: on a placement printed as pages, every left-hand (even) page is laid in this template mirrored: each box mirrored, art flipped, texts and the shopper's pictures reading as they are, only their boxes and sides moving. Right-hand pages are laid as authored. Ignored on any other placement. Absent is false.
      * @param array<string, list<TemplateInputPalettesValueItem>>|null $palettes Colours the template offers as its own, by name: a palette offer names one by that name. A stored template holds one only where a library palette it offered was deleted; a published template as served holds every palette it offers.
      * @param string|null $printFileForm flat: one drawing, every glyph a shape; layered: each layer separate, text as shapes; layered_live_text: each layer separate, plain text live. Absent follows the store, then the workspace.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\TemplateInputPrintFileForm}.
@@ -63,6 +64,7 @@ final class TemplateInput implements Model
         public readonly ?TemplateInputForm $form = null,
         public readonly ?array $groups = null,
         public readonly ?array $localized = null,
+        public readonly ?bool $mirrorOnLeftPages = null,
         public readonly ?array $palettes = null,
         public readonly ?string $printFileForm = null,
         public readonly TemplateInputPrintFileTextTolerancePx|TemplateInputPrintFileTextToleranceMm|null $printFileTextTolerance = null,
@@ -115,6 +117,7 @@ final class TemplateInput implements Model
                 $path . '.localized',
                 static fn(mixed $v, string $p): TemplateInputLocalizedValue => TemplateInputLocalizedValue::fromArray(Decode::object($v, $p), $p),
             ) : null,
+            mirrorOnLeftPages: array_key_exists('mirrorOnLeftPages', $data) ? Decode::bool($data['mirrorOnLeftPages'], $path . '.mirrorOnLeftPages') : null,
             palettes: array_key_exists('palettes', $data) ? Decode::map(
                 $data['palettes'],
                 $path . '.palettes',
@@ -194,6 +197,9 @@ final class TemplateInput implements Model
                     $this->localized,
                 ),
             );
+        }
+        if ($this->mirrorOnLeftPages !== null) {
+            $data['mirrorOnLeftPages'] = $this->mirrorOnLeftPages;
         }
         if ($this->palettes !== null) {
             $data['palettes'] = Encode::object(
