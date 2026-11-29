@@ -33,6 +33,7 @@ final class ResolvedTemplateLayersItemImage implements Model
      * @param string|null $anchorTo Another layer's id, to place and size this one against that layer's box instead of the plate. A missing layer falls back to the plate.
      * @param string|null $blend How it mixes with the layers under it, per ink. Absent is normal.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImageBlend}.
+     * @param string|null $copyOf Another layer's id, to draw what the customer gives that layer here too, in this layer's own box: the same picture or text on both sides. The layer must be of the same kind, offers nothing itself, and keeps what its source does not offer.
      * @param bool|null $deletable true lets a customer delete the layer from their design.
      * @param ResolvedTemplateLayersItemImageGrid|null $grid The layer holds a customer's pictures in a grid instead of one picture: equal cells, columns and rows chosen for however many they bring, the layer's own look drawing each. The layer's picture must be offered and have no picture of its own; a customer may not move, resize or turn it. A design gives cell n of layer L its picture under `L.cell.n` and its caption under `L.cell.n.caption`, numbered from 0 with none missing.
      * @param bool|null $locked true locks the layer on the author's canvas: clicks pass through and it cannot be deleted. Absent is unlocked.
@@ -54,6 +55,7 @@ final class ResolvedTemplateLayersItemImage implements Model
         public readonly int $z,
         public readonly ?string $anchorTo = null,
         public readonly ?string $blend = null,
+        public readonly ?string $copyOf = null,
         public readonly ?bool $deletable = null,
         public readonly ?ResolvedTemplateLayersItemImageGrid $grid = null,
         public readonly ?bool $locked = null,
@@ -92,6 +94,7 @@ final class ResolvedTemplateLayersItemImage implements Model
             z: Decode::int(Decode::required($data, 'z', $path), $path . '.z'),
             anchorTo: array_key_exists('anchorTo', $data) ? Decode::string($data['anchorTo'], $path . '.anchorTo') : null,
             blend: array_key_exists('blend', $data) ? Decode::string($data['blend'], $path . '.blend') : null,
+            copyOf: array_key_exists('copyOf', $data) ? Decode::string($data['copyOf'], $path . '.copyOf') : null,
             deletable: array_key_exists('deletable', $data) ? Decode::bool($data['deletable'], $path . '.deletable') : null,
             grid: array_key_exists('grid', $data) ? ResolvedTemplateLayersItemImageGrid::fromArray(Decode::object($data['grid'], $path . '.grid'), $path . '.grid') : null,
             locked: array_key_exists('locked', $data) ? Decode::bool($data['locked'], $path . '.locked') : null,
@@ -133,6 +136,9 @@ final class ResolvedTemplateLayersItemImage implements Model
         }
         if ($this->blend !== null) {
             $data['blend'] = $this->blend;
+        }
+        if ($this->copyOf !== null) {
+            $data['copyOf'] = $this->copyOf;
         }
         if ($this->deletable !== null) {
             $data['deletable'] = $this->deletable;

@@ -27,6 +27,7 @@ final class ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints implemen
      * @param bool|null $allowUpload Whether a customer may upload a picture of their own.
      * @param bool|null $cutOut true cuts a customer's upload out onto a transparent background, as a new upload in its place paid from the tenant's credits; one that fails leaves their photo as it was. Absent, never.
      * @param list<string>|null $oneOf The values a customer may choose from, when the attribute is editable: font families, picture asset ids, shape ids (`shp_…`) or fits. Absent, any value the attribute takes.
+     * @param array<string, ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue>|null $presetBoxes By oneOf entry, the box that picture is drawn in instead of the layer's: { offsetFrac?, wFrac?, hFrac? }. Anchored layers and the layer's flow follow it. Only on a layer its customer cannot move, resize or scale.
      * @param bool|null $requireChange Whether a customer must change the template's default (a placeholder name or photo) before a design is accepted. Only on an offered text's content, image's picture, or shape's outline or fill.
      * @param bool|null $required Whether a customer must choose a picture.
      * @param ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsUpscale|null $upscale Present, an upload below `belowDpi` at the customer's chosen size is offered an upscale to `toDpi` before the proof, paid from the tenant's credits. Absent, never.
@@ -35,6 +36,7 @@ final class ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints implemen
         public readonly ?bool $allowUpload = null,
         public readonly ?bool $cutOut = null,
         public readonly ?array $oneOf = null,
+        public readonly ?array $presetBoxes = null,
         public readonly ?bool $requireChange = null,
         public readonly ?bool $required = null,
         public readonly ?ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsUpscale $upscale = null,
@@ -57,6 +59,11 @@ final class ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints implemen
                 $data['oneOf'],
                 $path . '.oneOf',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
+            presetBoxes: array_key_exists('presetBoxes', $data) ? Decode::map(
+                $data['presetBoxes'],
+                $path . '.presetBoxes',
+                static fn(mixed $v, string $p): ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue => ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::fromArray(Decode::object($v, $p), $p),
             ) : null,
             requireChange: array_key_exists('requireChange', $data) ? Decode::bool($data['requireChange'], $path . '.requireChange') : null,
             required: array_key_exists('required', $data) ? Decode::bool($data['required'], $path . '.required') : null,
@@ -88,6 +95,14 @@ final class ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints implemen
         }
         if ($this->oneOf !== null) {
             $data['oneOf'] = $this->oneOf;
+        }
+        if ($this->presetBoxes !== null) {
+            $data['presetBoxes'] = Encode::object(
+                array_map(
+                    static fn(ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue $v): mixed => Encode::model($v),
+                    $this->presetBoxes,
+                ),
+            );
         }
         if ($this->requireChange !== null) {
             $data['requireChange'] = $this->requireChange;
