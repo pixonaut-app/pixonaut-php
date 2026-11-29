@@ -28354,6 +28354,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$form readonly ?Pixonaut\Sdk\Gene
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$groups readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$id readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$layers readonly array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$mirrorOnLeftPages readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$name readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$palettes readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$printFileForm readonly ?string
@@ -28365,7 +28366,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$snap readonly ?Pixonaut\Sdk\Gene
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$tenantId readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$uploads readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateUploads
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$version readonly float
-Pixonaut\Sdk\Generated\Model\ResolvedTemplate::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\ResolvedTemplateRatio $ratio, float $ratioTolerance, string $tenantId, float $version, Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundColor|Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?string $fallbackFamily = null, ?array $flows = null, ?array $fonts = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateForm $form = null, ?array $groups = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplatePrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\ResolvedTemplatePrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateShape $shape = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateSnap $snap = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateUploads $uploads = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplate::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\ResolvedTemplateRatio $ratio, float $ratioTolerance, string $tenantId, float $version, Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundColor|Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?string $fallbackFamily = null, ?array $flows = null, ?array $fonts = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateForm $form = null, ?array $groups = null, ?bool $mirrorOnLeftPages = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplatePrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\ResolvedTemplatePrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateShape $shape = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateSnap $snap = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateUploads $uploads = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplate static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::toArray(): array
@@ -28463,10 +28464,11 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundColorColorValueOption4::t
 final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::$crop readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageCrop
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::$fit readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageFit
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::$flipX readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::$imageAssetId readonly Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageImageAssetId
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::$kind readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::$tileScale readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageTileScale
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::__construct(Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageImageAssetId $imageAssetId, string $kind, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageFit $fit = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageTileScale $tileScale = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::__construct(Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageImageAssetId $imageAssetId, string $kind, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageFit $fit = null, ?bool $flipX = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImageTileScale $tileScale = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage::toArray(): array
@@ -37114,6 +37116,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInput::$groups readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$id readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInput::$layers readonly array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$localized readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInput::$mirrorOnLeftPages readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInput::$name readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInput::$palettes readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$printFileForm readonly ?string
@@ -37125,7 +37128,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInput::$snap readonly ?Pixonaut\Sdk\Generat
 Pixonaut\Sdk\Generated\Model\TemplateInput::$tenantId readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInput::$uploads readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads
 Pixonaut\Sdk\Generated\Model\TemplateInput::$version readonly float
-Pixonaut\Sdk\Generated\Model\TemplateInput::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\TemplateInputRatio $ratio, float $ratioTolerance, float $version, Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundColor|Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?array $flows = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputForm $form = null, ?array $groups = null, ?array $localized = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputShape $shape = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputSnap $snap = null, ?string $tenantId = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads $uploads = null)
+Pixonaut\Sdk\Generated\Model\TemplateInput::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\TemplateInputRatio $ratio, float $ratioTolerance, float $version, Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundColor|Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?array $flows = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputForm $form = null, ?array $groups = null, ?array $localized = null, ?bool $mirrorOnLeftPages = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputShape $shape = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputSnap $snap = null, ?string $tenantId = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads $uploads = null)
 Pixonaut\Sdk\Generated\Model\TemplateInput::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInput static
 Pixonaut\Sdk\Generated\Model\TemplateInput::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInput::toArray(): array
@@ -37235,10 +37238,11 @@ Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundColorColorValueOption5::toAr
 final class Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::$crop readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageCrop
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::$fit readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageFit
+Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::$flipX readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::$imageAssetId readonly Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageImageAssetId
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::$kind readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::$tileScale readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageTileScale
-Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::__construct(Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageImageAssetId $imageAssetId, string $kind, ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageFit $fit = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageTileScale $tileScale = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::__construct(Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageImageAssetId $imageAssetId, string $kind, ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageFit $fit = null, ?bool $flipX = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageTileScale $tileScale = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage static
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage::toArray(): array

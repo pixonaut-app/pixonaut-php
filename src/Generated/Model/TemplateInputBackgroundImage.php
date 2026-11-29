@@ -26,6 +26,7 @@ final class TemplateInputBackgroundImage implements Model
      * @param string $kind color paints the whole artwork, bleed included; image fills it with a picture.
      * @param TemplateInputBackgroundImageCrop|null $crop Where the picture sits in its frame, under cover. Absent is uncropped.
      * @param TemplateInputBackgroundImageFit|null $fit How the picture fills its box: cover crops, contain shows it whole, fill stretches, tile repeats it. Absent is cover.
+     * @param bool|null $flipX true: the picture is drawn mirrored left to right. Absent is false.
      * @param TemplateInputBackgroundImageTileScale|null $tileScale The tile's size against the picture's own, when the fit is tile.
      */
     public function __construct(
@@ -33,6 +34,7 @@ final class TemplateInputBackgroundImage implements Model
         public readonly string $kind,
         public readonly ?TemplateInputBackgroundImageCrop $crop = null,
         public readonly ?TemplateInputBackgroundImageFit $fit = null,
+        public readonly ?bool $flipX = null,
         public readonly ?TemplateInputBackgroundImageTileScale $tileScale = null,
     ) {}
 
@@ -54,6 +56,7 @@ final class TemplateInputBackgroundImage implements Model
             kind: Decode::string(Decode::required($data, 'kind', $path), $path . '.kind'),
             crop: array_key_exists('crop', $data) ? TemplateInputBackgroundImageCrop::fromArray(Decode::object($data['crop'], $path . '.crop'), $path . '.crop') : null,
             fit: array_key_exists('fit', $data) ? TemplateInputBackgroundImageFit::fromArray(Decode::object($data['fit'], $path . '.fit'), $path . '.fit') : null,
+            flipX: array_key_exists('flipX', $data) ? Decode::bool($data['flipX'], $path . '.flipX') : null,
             tileScale: array_key_exists('tileScale', $data) ? TemplateInputBackgroundImageTileScale::fromArray(Decode::object($data['tileScale'], $path . '.tileScale'), $path . '.tileScale') : null,
         );
         $model->decoded = $data;
@@ -81,6 +84,9 @@ final class TemplateInputBackgroundImage implements Model
         }
         if ($this->fit !== null) {
             $data['fit'] = Encode::model($this->fit);
+        }
+        if ($this->flipX !== null) {
+            $data['flipX'] = $this->flipX;
         }
         if ($this->tileScale !== null) {
             $data['tileScale'] = Encode::model($this->tileScale);
