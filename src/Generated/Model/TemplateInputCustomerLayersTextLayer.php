@@ -12,7 +12,7 @@ use Pixonaut\Sdk\Model\Encode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
- * The preset every added text layer starts as: a text layer without id, name, z, anchorTo, locked, print or deletable. What it offers is what a customer may change on the layers they add.
+ * The preset every added text layer starts as: a text layer without id, name, z, anchorTo, copyOf, locked, print or deletable. What it offers is what a customer may change on the layers they add.
  *
  * Schema: `components.schemas.TemplateInput: $.customerLayers.text.layer`.
  */

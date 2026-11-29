@@ -24,7 +24,7 @@ final class TemplateInputCustomerLayersImage implements Model
     private ?array $decoded = null;
 
     /**
-     * @param TemplateInputCustomerLayersImageLayer $layer The preset every added image layer starts as: a image layer without id, name, z, anchorTo, locked, print or deletable. What it offers is what a customer may change on the layers they add.
+     * @param TemplateInputCustomerLayersImageLayer $layer The preset every added image layer starts as: a image layer without id, name, z, anchorTo, copyOf, locked, print or deletable. What it offers is what a customer may change on the layers they add.
      * @param int $max How many image layers a customer may add, 1 to 20.
      * @param TemplateInputCustomerLayersImagePlace|null $place Where the added image layers show in the customer's form: in a group, before or after one of its layers, or after its last. Absent, in a step of their own after the template's.
      */

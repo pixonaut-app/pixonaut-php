@@ -24,7 +24,7 @@ final class ResolvedTemplateCustomerLayersShape implements Model
     private ?array $decoded = null;
 
     /**
-     * @param ResolvedTemplateCustomerLayersShapeLayer $layer The preset every added shape layer starts as: a shape layer without id, name, z, anchorTo, locked, print or deletable. What it offers is what a customer may change on the layers they add.
+     * @param ResolvedTemplateCustomerLayersShapeLayer $layer The preset every added shape layer starts as: a shape layer without id, name, z, anchorTo, copyOf, locked, print or deletable. What it offers is what a customer may change on the layers they add.
      * @param int $max How many shape layers a customer may add, 1 to 20.
      * @param ResolvedTemplateCustomerLayersShapePlace|null $place Where the added shape layers show in the customer's form: in a group, before or after one of its layers, or after its last. Absent, in a step of their own after the template's.
      */

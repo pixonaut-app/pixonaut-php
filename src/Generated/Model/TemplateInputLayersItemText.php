@@ -34,6 +34,7 @@ final class TemplateInputLayersItemText implements Model
      * @param string|null $anchorTo Another layer's id, to place and size this one against that layer's box instead of the plate. A missing layer falls back to the plate.
      * @param string|null $blend How it mixes with the layers under it, per ink. Absent is normal.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemTextBlend}.
+     * @param string|null $copyOf Another layer's id, to draw what the customer gives that layer here too, in this layer's own box: the same picture or text on both sides. The layer must be of the same kind, offers nothing itself, and keeps what its source does not offer.
      * @param bool|null $deletable true lets a customer delete the layer from their design.
      * @param bool|null $locked true locks the layer on the author's canvas: clicks pass through and it cannot be deleted. Absent is unlocked.
      * @param TemplateInputLayersItemTextMatShape|TemplateInputLayersItemTextMatColor|null $mat A backdrop painted behind this layer's content at exactly its box: a colour, or a filled shape. Text and image layers only.
@@ -56,6 +57,7 @@ final class TemplateInputLayersItemText implements Model
         public readonly int $z,
         public readonly ?string $anchorTo = null,
         public readonly ?string $blend = null,
+        public readonly ?string $copyOf = null,
         public readonly ?bool $deletable = null,
         public readonly ?bool $locked = null,
         public readonly TemplateInputLayersItemTextMatShape|TemplateInputLayersItemTextMatColor|null $mat = null,
@@ -95,6 +97,7 @@ final class TemplateInputLayersItemText implements Model
             z: Decode::int(Decode::required($data, 'z', $path), $path . '.z'),
             anchorTo: array_key_exists('anchorTo', $data) ? Decode::string($data['anchorTo'], $path . '.anchorTo') : null,
             blend: array_key_exists('blend', $data) ? Decode::string($data['blend'], $path . '.blend') : null,
+            copyOf: array_key_exists('copyOf', $data) ? Decode::string($data['copyOf'], $path . '.copyOf') : null,
             deletable: array_key_exists('deletable', $data) ? Decode::bool($data['deletable'], $path . '.deletable') : null,
             locked: array_key_exists('locked', $data) ? Decode::bool($data['locked'], $path . '.locked') : null,
             mat: array_key_exists('mat', $data) ? TemplateInputLayersItemTextMat::decode($data['mat'], $path . '.mat') : null,
@@ -137,6 +140,9 @@ final class TemplateInputLayersItemText implements Model
         }
         if ($this->blend !== null) {
             $data['blend'] = $this->blend;
+        }
+        if ($this->copyOf !== null) {
+            $data['copyOf'] = $this->copyOf;
         }
         if ($this->deletable !== null) {
             $data['deletable'] = $this->deletable;

@@ -25,11 +25,13 @@ final class TemplatesValueSetsGetResponse implements Model
      * @param string $templateId The template version the values were judged against.
      * @param string $valueSetId The set's id, which a template read, a validation, a proof, a commit and the preview and mockup pictures name as `valueSet`.
      * @param array<string, array<string, mixed>> $values The set's values, as they were made.
+     * @param list<TemplatesValueSetsGetResponseSkippedItem>|null $skipped When `id` names a version: the set's values that version does not take, which a read of it with the set leaves out, the version's own standing instead. Empty when it takes them all. To have them judged against the version, make the set again against it.
      */
     public function __construct(
         public readonly string $templateId,
         public readonly string $valueSetId,
         public readonly array $values,
+        public readonly ?array $skipped = null,
     ) {}
 
     /**
@@ -50,6 +52,11 @@ final class TemplatesValueSetsGetResponse implements Model
                 $path . '.values',
                 static fn(mixed $v, string $p): array => Decode::object($v, $p),
             ),
+            skipped: array_key_exists('skipped', $data) ? Decode::list(
+                $data['skipped'],
+                $path . '.skipped',
+                static fn(mixed $v, string $p): TemplatesValueSetsGetResponseSkippedItem => TemplatesValueSetsGetResponseSkippedItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
         );
         $model->decoded = $data;
         return $model;
@@ -77,6 +84,12 @@ final class TemplatesValueSetsGetResponse implements Model
                 $this->values,
             ),
         );
+        if ($this->skipped !== null) {
+            $data['skipped'] = array_map(
+                static fn(TemplatesValueSetsGetResponseSkippedItem $v): mixed => Encode::model($v),
+                $this->skipped,
+            );
+        }
         return $data;
     }
 }

@@ -7921,6 +7921,14 @@ Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsIte
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::PRINT_SIZE_NOT_AREA const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::TOO_LARGE const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::WRONG_RATIO const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::BOX_OFFERED const
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::OUTSIDE_ARTWORK const
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::PROP_CHANGED const
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::UNKNOWN_LAYER const
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::UNKNOWN_PROP const
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::VALUE_KIND const
 final class Pixonaut\Sdk\Generated\Enum\UpscalesGetResponseReplaceUsesDoneSkippedItemReason
 Pixonaut\Sdk\Generated\Enum\UpscalesGetResponseReplaceUsesDoneSkippedItemReason::DRAFT_CHANGED const
 Pixonaut\Sdk\Generated\Enum\UpscalesGetResponseReplaceUsesDoneSkippedItemReason::DRAFT_INVALID const
@@ -29805,13 +29813,29 @@ final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLaye
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::$allowUpload readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::$cutOut readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::$oneOf readonly ?array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::$presetBoxes readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::$requireChange readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::$required readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::$upscale readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsUpscale
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::__construct(?bool $allowUpload = null, ?bool $cutOut = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsUpscale $upscale = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::__construct(?bool $allowUpload = null, ?bool $cutOut = null, ?array $oneOf = null, ?array $presetBoxes = null, ?bool $requireChange = null, ?bool $required = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsUpscale $upscale = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::$hFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::$offsetFrac readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::$wFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::__construct(?float $hFrac = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac $offsetFrac = null, ?float $wFrac = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::$x readonly float
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::$y readonly float
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::__construct(float $x, float $y)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsUpscale implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsUpscale::$belowDpi readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrcConstraintsUpscale::$toDpi readonly ?float
@@ -32046,6 +32070,7 @@ final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage impleme
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$anchor readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$anchorTo readonly ?string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$blend readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$copyOf readonly ?string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$deletable readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$grid readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageGrid
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$hFrac readonly float
@@ -32062,7 +32087,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$type readonly str
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$varnish readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$wFrac readonly float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::$z readonly int
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps $props, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?bool $deletable = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageGrid $grid = null, ?bool $locked = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageMatColor|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageMatShape|null $mat = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageOpacity $opacity = null, ?bool $print = null, ?bool $varnish = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps $props, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?string $copyOf = null, ?bool $deletable = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageGrid $grid = null, ?bool $locked = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageMatColor|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageMatShape|null $mat = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageOpacity $opacity = null, ?bool $print = null, ?bool $varnish = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImage::toArray(): array
@@ -34261,13 +34286,29 @@ final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrc
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::$allowUpload readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::$cutOut readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::$oneOf readonly ?array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::$presetBoxes readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::$requireChange readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::$required readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::$upscale readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsUpscale
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::__construct(?bool $allowUpload = null, ?bool $cutOut = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsUpscale $upscale = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::__construct(?bool $allowUpload = null, ?bool $cutOut = null, ?array $oneOf = null, ?array $presetBoxes = null, ?bool $requireChange = null, ?bool $required = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsUpscale $upscale = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue::$hFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue::$offsetFrac readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue::$wFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue::__construct(?float $hFrac = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac $offsetFrac = null, ?float $wFrac = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::$x readonly float
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::$y readonly float
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::__construct(float $x, float $y)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsUpscale implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsUpscale::$belowDpi readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrcConstraintsUpscale::$toDpi readonly ?float
@@ -34388,6 +34429,7 @@ final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape impleme
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$anchor readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$anchorTo readonly ?string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$blend readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$copyOf readonly ?string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$deletable readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$hFrac readonly float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$id readonly string
@@ -34402,7 +34444,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$type readonly str
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$varnish readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$wFrac readonly float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::$z readonly int
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShapeOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShapeProps $props, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShapeTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?bool $deletable = null, ?bool $locked = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShapeOpacity $opacity = null, ?bool $print = null, ?bool $varnish = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShapeOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShapeProps $props, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShapeTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?string $copyOf = null, ?bool $deletable = null, ?bool $locked = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShapeOpacity $opacity = null, ?bool $print = null, ?bool $varnish = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemShape::toArray(): array
@@ -35265,6 +35307,7 @@ final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText implemen
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$anchor readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$anchorTo readonly ?string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$blend readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$copyOf readonly ?string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$deletable readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$hFrac readonly float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$id readonly string
@@ -35282,7 +35325,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$type readonly stri
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$varnish readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$wFrac readonly float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::$z readonly int
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextProps $props, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTextBoxAdapt|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTextBoxFill $textBox, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?bool $deletable = null, ?bool $locked = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextMatColor|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextMatShape|null $mat = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextOpacity $opacity = null, ?bool $print = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTextPathArc|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTextPathOutline|null $textPath = null, ?bool $varnish = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextProps $props, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTextBoxAdapt|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTextBoxFill $textBox, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?string $copyOf = null, ?bool $deletable = null, ?bool $locked = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextMatColor|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextMatShape|null $mat = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextOpacity $opacity = null, ?bool $print = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTextPathArc|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextTextPathOutline|null $textPath = null, ?bool $varnish = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemText::toArray(): array
@@ -39917,13 +39960,29 @@ final class Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPr
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::$allowUpload readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::$cutOut readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::$oneOf readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::$presetBoxes readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::$requireChange readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::$required readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::$upscale readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsUpscale
-Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::__construct(?bool $allowUpload = null, ?bool $cutOut = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsUpscale $upscale = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::__construct(?bool $allowUpload = null, ?bool $cutOut = null, ?array $oneOf = null, ?array $presetBoxes = null, ?bool $requireChange = null, ?bool $required = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsUpscale $upscale = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::$hFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::$offsetFrac readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::$wFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::__construct(?float $hFrac = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac $offsetFrac = null, ?float $wFrac = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::$x readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::$y readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::__construct(float $x, float $y)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac static
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsPresetBoxesValueOffsetFrac::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsUpscale implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsUpscale::$belowDpi readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrcConstraintsUpscale::$toDpi readonly ?float
@@ -42366,6 +42425,7 @@ final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage implements
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$anchor readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$anchorTo readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$blend readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$copyOf readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$deletable readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$grid readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageGrid
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$hFrac readonly float
@@ -42382,7 +42442,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$type readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$varnish readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$wFrac readonly float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::$z readonly int
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps $props, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?bool $deletable = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageGrid $grid = null, ?bool $locked = null, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageMatColor|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageMatShape|null $mat = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageOpacity $opacity = null, ?bool $print = null, ?bool $varnish = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps $props, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?string $copyOf = null, ?bool $deletable = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageGrid $grid = null, ?bool $locked = null, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageMatColor|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageMatShape|null $mat = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageOpacity $opacity = null, ?bool $print = null, ?bool $varnish = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImage::toArray(): array
@@ -44821,13 +44881,29 @@ final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcCon
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::$allowUpload readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::$cutOut readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::$oneOf readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::$presetBoxes readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::$requireChange readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::$required readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::$upscale readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsUpscale
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::__construct(?bool $allowUpload = null, ?bool $cutOut = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsUpscale $upscale = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::__construct(?bool $allowUpload = null, ?bool $cutOut = null, ?array $oneOf = null, ?array $presetBoxes = null, ?bool $requireChange = null, ?bool $required = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsUpscale $upscale = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue::$hFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue::$offsetFrac readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue::$wFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue::__construct(?float $hFrac = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac $offsetFrac = null, ?float $wFrac = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::$x readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::$y readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::__construct(float $x, float $y)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsPresetBoxesValueOffsetFrac::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsUpscale implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsUpscale::$belowDpi readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrcConstraintsUpscale::$toDpi readonly ?float
@@ -44948,6 +45024,7 @@ final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape implements
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$anchor readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$anchorTo readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$blend readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$copyOf readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$deletable readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$hFrac readonly float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$id readonly string
@@ -44962,7 +45039,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$type readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$varnish readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$wFrac readonly float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::$z readonly int
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShapeOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShapeProps $props, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShapeTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?bool $deletable = null, ?bool $locked = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShapeOpacity $opacity = null, ?bool $print = null, ?bool $varnish = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShapeOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShapeProps $props, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShapeTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?string $copyOf = null, ?bool $deletable = null, ?bool $locked = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShapeOpacity $opacity = null, ?bool $print = null, ?bool $varnish = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemShape::toArray(): array
@@ -45921,6 +45998,7 @@ final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText implements 
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$anchor readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$anchorTo readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$blend readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$copyOf readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$deletable readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$hFrac readonly float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$id readonly string
@@ -45938,7 +46016,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$type readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$varnish readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$wFrac readonly float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::$z readonly int
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextProps $props, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTextBoxAdapt|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTextBoxFill $textBox, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?bool $deletable = null, ?bool $locked = null, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextMatColor|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextMatShape|null $mat = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextOpacity $opacity = null, ?bool $print = null, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTextPathArc|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTextPathOutline|null $textPath = null, ?bool $varnish = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::__construct(string $anchor, float $hFrac, string $id, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextOffsetFrac $offsetFrac, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextProps $props, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTextBoxAdapt|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTextBoxFill $textBox, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTransform $transform, string $type, float $wFrac, int $z, ?string $anchorTo = null, ?string $blend = null, ?string $copyOf = null, ?bool $deletable = null, ?bool $locked = null, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextMatColor|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextMatShape|null $mat = null, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextOpacity $opacity = null, ?bool $print = null, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTextPathArc|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTextPathOutline|null $textPath = null, ?bool $varnish = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemText::toArray(): array
@@ -48570,13 +48648,22 @@ Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateResponse201::fromArray(arra
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateResponse201::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateResponse201::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::$skipped readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::$templateId readonly string
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::$valueSetId readonly string
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::$values readonly array
-Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::__construct(string $templateId, string $valueSetId, array $values)
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::__construct(string $templateId, string $valueSetId, array $values, ?array $skipped = null)
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse static
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::$layerId readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::$prop readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::$reason readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::__construct(string $layerId, string $prop, string $reason)
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem static
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TextMessagesLowEvent implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TextMessagesLowEvent::$automation readonly ?Pixonaut\Sdk\Generated\Model\TextMessagesLowEventAutomation
 Pixonaut\Sdk\Generated\Model\TextMessagesLowEvent::$createdAt readonly int
