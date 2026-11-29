@@ -34,6 +34,7 @@ final class ResolvedTemplateLayersItemImage implements Model
      * @param string|null $blend How it mixes with the layers under it, per ink. Absent is normal.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImageBlend}.
      * @param bool|null $deletable true lets a customer delete the layer from their design.
+     * @param ResolvedTemplateLayersItemImageGrid|null $grid The layer holds a customer's pictures in a grid instead of one picture: equal cells, columns and rows chosen for however many they bring, the layer's own look drawing each. The layer's picture must be offered and have no picture of its own; a customer may not move, resize or turn it. A design gives cell n of layer L its picture under `L.cell.n` and its caption under `L.cell.n.caption`, numbered from 0 with none missing.
      * @param bool|null $locked true locks the layer on the author's canvas: clicks pass through and it cannot be deleted. Absent is unlocked.
      * @param ResolvedTemplateLayersItemImageMatShape|ResolvedTemplateLayersItemImageMatColor|null $mat A backdrop painted behind this layer's content at exactly its box: a colour, or a filled shape. Text and image layers only.
      * @param string|null $name What the author reads the layer as. Not unique; absent, the layer reads as its id.
@@ -54,6 +55,7 @@ final class ResolvedTemplateLayersItemImage implements Model
         public readonly ?string $anchorTo = null,
         public readonly ?string $blend = null,
         public readonly ?bool $deletable = null,
+        public readonly ?ResolvedTemplateLayersItemImageGrid $grid = null,
         public readonly ?bool $locked = null,
         public readonly ResolvedTemplateLayersItemImageMatShape|ResolvedTemplateLayersItemImageMatColor|null $mat = null,
         public readonly ?string $name = null,
@@ -91,6 +93,7 @@ final class ResolvedTemplateLayersItemImage implements Model
             anchorTo: array_key_exists('anchorTo', $data) ? Decode::string($data['anchorTo'], $path . '.anchorTo') : null,
             blend: array_key_exists('blend', $data) ? Decode::string($data['blend'], $path . '.blend') : null,
             deletable: array_key_exists('deletable', $data) ? Decode::bool($data['deletable'], $path . '.deletable') : null,
+            grid: array_key_exists('grid', $data) ? ResolvedTemplateLayersItemImageGrid::fromArray(Decode::object($data['grid'], $path . '.grid'), $path . '.grid') : null,
             locked: array_key_exists('locked', $data) ? Decode::bool($data['locked'], $path . '.locked') : null,
             mat: array_key_exists('mat', $data) ? ResolvedTemplateLayersItemImageMat::decode($data['mat'], $path . '.mat') : null,
             name: array_key_exists('name', $data) ? Decode::string($data['name'], $path . '.name') : null,
@@ -133,6 +136,9 @@ final class ResolvedTemplateLayersItemImage implements Model
         }
         if ($this->deletable !== null) {
             $data['deletable'] = $this->deletable;
+        }
+        if ($this->grid !== null) {
+            $data['grid'] = Encode::model($this->grid);
         }
         if ($this->locked !== null) {
             $data['locked'] = $this->locked;
