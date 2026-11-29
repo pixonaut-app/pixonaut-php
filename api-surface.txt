@@ -6375,6 +6375,14 @@ Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsFitValu
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsFitValue::FILL const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsFitValue::KNOWN const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsFitValue::TILE const
+final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsPaperOnDark
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsPaperOnDark::KEEP const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsPaperOnDark::KNOWN const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsPaperOnDark::REMOVE const
+final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsPaperValue
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsPaperValue::KEEP const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsPaperValue::KNOWN const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsPaperValue::REMOVE const
 final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsToneOnDark
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsToneOnDark::BLACK_AND_WHITE const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateCustomerLayersImageLayerPropsToneOnDark::DUOTONE const
@@ -6511,6 +6519,19 @@ Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFit::CONTAIN const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFit::COVER const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFit::FILL const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFit::KNOWN const
+final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAlign
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAlign::CENTRE const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAlign::END const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAlign::KNOWN const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAlign::START const
+final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAxis
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAxis::HORIZONTAL const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAxis::KNOWN const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemAxis::VERTICAL const
+final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemMeasure
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemMeasure::BOX const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemMeasure::KNOWN const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFlowsItemMeasure::LINES const
 final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFormLayout
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFormLayout::KNOWN const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateFormLayout::PAGE const
@@ -6543,6 +6564,14 @@ Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsFitValue::COVER 
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsFitValue::FILL const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsFitValue::KNOWN const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsFitValue::TILE const
+final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsPaperOnDark
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsPaperOnDark::KEEP const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsPaperOnDark::KNOWN const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsPaperOnDark::REMOVE const
+final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsPaperValue
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsPaperValue::KEEP const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsPaperValue::KNOWN const
+Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsPaperValue::REMOVE const
 final class Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsToneOnDark
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsToneOnDark::BLACK_AND_WHITE const
 Pixonaut\Sdk\Generated\Enum\ResolvedTemplateLayersItemImagePropsToneOnDark::DUOTONE const
@@ -7209,6 +7238,14 @@ Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsFitValue::
 Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsFitValue::FILL const
 Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsFitValue::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsFitValue::TILE const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsPaperOnDark
+Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsPaperOnDark::KEEP const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsPaperOnDark::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsPaperOnDark::REMOVE const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsPaperValue
+Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsPaperValue::KEEP const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsPaperValue::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsPaperValue::REMOVE const
 final class Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsToneOnDark
 Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsToneOnDark::BLACK_AND_WHITE const
 Pixonaut\Sdk\Generated\Enum\TemplateInputCustomerLayersImageLayerPropsToneOnDark::DUOTONE const
@@ -7345,6 +7382,19 @@ Pixonaut\Sdk\Generated\Enum\TemplateInputFit::CONTAIN const
 Pixonaut\Sdk\Generated\Enum\TemplateInputFit::COVER const
 Pixonaut\Sdk\Generated\Enum\TemplateInputFit::FILL const
 Pixonaut\Sdk\Generated\Enum\TemplateInputFit::KNOWN const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAlign
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAlign::CENTRE const
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAlign::END const
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAlign::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAlign::START const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAxis
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAxis::HORIZONTAL const
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAxis::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemAxis::VERTICAL const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemMeasure
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemMeasure::BOX const
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemMeasure::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputFlowsItemMeasure::LINES const
 final class Pixonaut\Sdk\Generated\Enum\TemplateInputFormLayout
 Pixonaut\Sdk\Generated\Enum\TemplateInputFormLayout::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplateInputFormLayout::PAGE const
@@ -7377,6 +7427,14 @@ Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsFitValue::COVER con
 Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsFitValue::FILL const
 Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsFitValue::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsFitValue::TILE const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsPaperOnDark
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsPaperOnDark::KEEP const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsPaperOnDark::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsPaperOnDark::REMOVE const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsPaperValue
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsPaperValue::KEEP const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsPaperValue::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsPaperValue::REMOVE const
 final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsToneOnDark
 Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsToneOnDark::BLACK_AND_WHITE const
 Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemImagePropsToneOnDark::DUOTONE const
@@ -28290,6 +28348,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$dpi readonly float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$drawAtTemplateRatio readonly ?bool
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$fallbackFamily readonly ?string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$fit readonly string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$flows readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$fonts readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$form readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateForm
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$groups readonly ?array
@@ -28306,7 +28365,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$snap readonly ?Pixonaut\Sdk\Gene
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$tenantId readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$uploads readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateUploads
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::$version readonly float
-Pixonaut\Sdk\Generated\Model\ResolvedTemplate::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\ResolvedTemplateRatio $ratio, float $ratioTolerance, string $tenantId, float $version, Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundColor|Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?string $fallbackFamily = null, ?array $fonts = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateForm $form = null, ?array $groups = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplatePrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\ResolvedTemplatePrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateShape $shape = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateSnap $snap = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateUploads $uploads = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplate::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\ResolvedTemplateRatio $ratio, float $ratioTolerance, string $tenantId, float $version, Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundColor|Pixonaut\Sdk\Generated\Model\ResolvedTemplateBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?string $fallbackFamily = null, ?array $flows = null, ?array $fonts = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateForm $form = null, ?array $groups = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\ResolvedTemplatePrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\ResolvedTemplatePrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateShape $shape = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateSnap $snap = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateUploads $uploads = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplate static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplate::toArray(): array
@@ -28699,6 +28758,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$fit
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$outlineColor readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineColor
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$outlineWidthShare readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShare
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$outlineWidthShortSide readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShortSide
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$paper readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$recolourColor readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColor
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$saturation readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSaturation
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$shadowBlurShortSide readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowBlurShortSide
@@ -28708,7 +28768,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$sha
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$src readonly Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrc
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$tileScale readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsTileScale
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::$tone readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsTone
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::__construct(Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsFit $fit, Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrc $src, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsBrightness $brightness = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsContrast $contrast = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsCornerRadiusShortSide $cornerRadiusShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsDuotoneHighlight $duotoneHighlight = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsDuotoneShadow $duotoneShadow = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsEffectsFollow $effectsFollow = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineColor $outlineColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShare $outlineWidthShare = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShortSide $outlineWidthShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColor $recolourColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSaturation $saturation = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowBlurShortSide $shadowBlurShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowColor $shadowColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowOffsetXShortSide $shadowOffsetXShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowOffsetYShortSide $shadowOffsetYShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsTileScale $tileScale = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsTone $tone = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::__construct(Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsFit $fit, Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSrc $src, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsBrightness $brightness = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsContrast $contrast = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsCornerRadiusShortSide $cornerRadiusShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsDuotoneHighlight $duotoneHighlight = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsDuotoneShadow $duotoneShadow = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsEffectsFollow $effectsFollow = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineColor $outlineColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShare $outlineWidthShare = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShortSide $outlineWidthShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper $paper = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColor $recolourColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsSaturation $saturation = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowBlurShortSide $shadowBlurShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowColor $shadowColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowOffsetXShortSide $shadowOffsetXShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsShadowOffsetYShortSide $shadowOffsetYShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsTileScale $tileScale = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsTone $tone = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerProps::toArray(): array
@@ -29216,6 +29276,24 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlin
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShortSideConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShortSideConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShortSideConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsOutlineWidthShortSideConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::$constraints readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::$editable readonly bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::$fieldKey readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::$onDark readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::$value readonly string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::__construct(bool $editable, string $value, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints $constraints = null, ?string $description = null, ?string $fieldKey = null, ?string $label = null, ?string $onDark = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaper::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints::$oneOf readonly ?array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints::__construct(?array $oneOf = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsPaperConstraints::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColor implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColor::$constraints readonly Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColorConstraintsOption1|Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColorConstraintsOption2|Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColorConstraintsOption3|null
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersImageLayerPropsRecolourColor::$description readonly ?string
@@ -30759,7 +30837,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignCo
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsAlignConstraints::toArray(): array
@@ -30779,7 +30858,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContent
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsContentConstraints::toArray(): array
@@ -31191,7 +31271,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFam
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsFontFamilyConstraints::toArray(): array
@@ -31542,7 +31623,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCas
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsTextCaseConstraints::toArray(): array
@@ -31562,7 +31644,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignC
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextLayerPropsValignConstraints::toArray(): array
@@ -31706,6 +31789,16 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextPlace::__construc
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextPlace::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextPlace static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextPlace::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateCustomerLayersTextPlace::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::$align readonly string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::$axis readonly string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::$layerIds readonly array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::$measure readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::__construct(string $align, string $axis, string $id, array $layerIds, ?string $measure = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateFlowsItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateFontsValueItem implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateFontsValueItem::$hash readonly string
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateFontsValueItem::$style readonly ?string
@@ -31919,6 +32012,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$fit readonly
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$outlineColor readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineColor
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$outlineWidthShare readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShare
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$outlineWidthShortSide readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShortSide
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$paper readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$recolourColor readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColor
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$saturation readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSaturation
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$shadowBlurShortSide readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowBlurShortSide
@@ -31928,7 +32022,7 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$shadowOffset
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$src readonly Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrc
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$tileScale readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsTileScale
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::$tone readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsTone
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::__construct(Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsFit $fit, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrc $src, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsBrightness $brightness = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsContrast $contrast = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsCornerRadiusShortSide $cornerRadiusShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsDuotoneHighlight $duotoneHighlight = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsDuotoneShadow $duotoneShadow = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsEffectsFollow $effectsFollow = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineColor $outlineColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShare $outlineWidthShare = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShortSide $outlineWidthShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColor $recolourColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSaturation $saturation = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowBlurShortSide $shadowBlurShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowColor $shadowColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowOffsetXShortSide $shadowOffsetXShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowOffsetYShortSide $shadowOffsetYShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsTileScale $tileScale = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsTone $tone = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::__construct(Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsFit $fit, Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSrc $src, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsBrightness $brightness = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsContrast $contrast = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsCornerRadiusShortSide $cornerRadiusShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsDuotoneHighlight $duotoneHighlight = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsDuotoneShadow $duotoneShadow = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsEffectsFollow $effectsFollow = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineColor $outlineColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShare $outlineWidthShare = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShortSide $outlineWidthShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper $paper = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColor $recolourColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsSaturation $saturation = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowBlurShortSide $shadowBlurShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowColor $shadowColor = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowOffsetXShortSide $shadowOffsetXShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsShadowOffsetYShortSide $shadowOffsetYShortSide = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsTileScale $tileScale = null, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsTone $tone = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImageProps::toArray(): array
@@ -32436,6 +32530,24 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthSho
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShortSideConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShortSideConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShortSideConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsOutlineWidthShortSideConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::$constraints readonly ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::$editable readonly bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::$fieldKey readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::$onDark readonly ?string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::$value readonly string
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::__construct(bool $editable, string $value, ?Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints $constraints = null, ?string $description = null, ?string $fieldKey = null, ?string $label = null, ?string $onDark = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaper::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints::$oneOf readonly ?array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints::__construct(?array $oneOf = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints static
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints::raw(): array
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsPaperConstraints::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColor implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColor::$constraints readonly Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColorConstraintsOption1|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColorConstraintsOption2|Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColorConstraintsOption3|null
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemImagePropsRecolourColor::$description readonly ?string
@@ -33961,7 +34073,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsAlignConstraints::toArray(): array
@@ -33981,7 +34094,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstrain
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsContentConstraints::toArray(): array
@@ -34393,7 +34507,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstr
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsFontFamilyConstraints::toArray(): array
@@ -34744,7 +34859,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstrai
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsTextCaseConstraints::toArray(): array
@@ -34764,7 +34880,8 @@ Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraint
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints static
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\ResolvedTemplateLayersItemTextPropsValignConstraints::toArray(): array
@@ -36991,6 +37108,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInput::$customerLayers readonly ?Pixonaut\S
 Pixonaut\Sdk\Generated\Model\TemplateInput::$dpi readonly float
 Pixonaut\Sdk\Generated\Model\TemplateInput::$drawAtTemplateRatio readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInput::$fit readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInput::$flows readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$form readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputForm
 Pixonaut\Sdk\Generated\Model\TemplateInput::$groups readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$id readonly string
@@ -37007,7 +37125,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInput::$snap readonly ?Pixonaut\Sdk\Generat
 Pixonaut\Sdk\Generated\Model\TemplateInput::$tenantId readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInput::$uploads readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads
 Pixonaut\Sdk\Generated\Model\TemplateInput::$version readonly float
-Pixonaut\Sdk\Generated\Model\TemplateInput::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\TemplateInputRatio $ratio, float $ratioTolerance, float $version, Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundColor|Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputForm $form = null, ?array $groups = null, ?array $localized = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputShape $shape = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputSnap $snap = null, ?string $tenantId = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads $uploads = null)
+Pixonaut\Sdk\Generated\Model\TemplateInput::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\TemplateInputRatio $ratio, float $ratioTolerance, float $version, Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundColor|Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?array $flows = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputForm $form = null, ?array $groups = null, ?array $localized = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputShape $shape = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputSnap $snap = null, ?string $tenantId = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads $uploads = null)
 Pixonaut\Sdk\Generated\Model\TemplateInput::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInput static
 Pixonaut\Sdk\Generated\Model\TemplateInput::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInput::toArray(): array
@@ -37436,6 +37554,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$fit re
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$outlineColor readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineColor
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$outlineWidthShare readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShare
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$outlineWidthShortSide readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShortSide
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$paper readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$recolourColor readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColor
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$saturation readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSaturation
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$shadowBlurShortSide readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowBlurShortSide
@@ -37445,7 +37564,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$shadow
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$src readonly Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrc
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$tileScale readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsTileScale
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::$tone readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsTone
-Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::__construct(Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsFit $fit, Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrc $src, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsBrightness $brightness = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsContrast $contrast = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsCornerRadiusShortSide $cornerRadiusShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsDuotoneHighlight $duotoneHighlight = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsDuotoneShadow $duotoneShadow = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsEffectsFollow $effectsFollow = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineColor $outlineColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShare $outlineWidthShare = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShortSide $outlineWidthShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColor $recolourColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSaturation $saturation = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowBlurShortSide $shadowBlurShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowColor $shadowColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowOffsetXShortSide $shadowOffsetXShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowOffsetYShortSide $shadowOffsetYShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsTileScale $tileScale = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsTone $tone = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::__construct(Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsFit $fit, Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSrc $src, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsBrightness $brightness = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsContrast $contrast = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsCornerRadiusShortSide $cornerRadiusShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsDuotoneHighlight $duotoneHighlight = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsDuotoneShadow $duotoneShadow = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsEffectsFollow $effectsFollow = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineColor $outlineColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShare $outlineWidthShare = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShortSide $outlineWidthShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper $paper = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColor $recolourColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsSaturation $saturation = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowBlurShortSide $shadowBlurShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowColor $shadowColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowOffsetXShortSide $shadowOffsetXShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsShadowOffsetYShortSide $shadowOffsetYShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsTileScale $tileScale = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsTone $tone = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerProps::toArray(): array
@@ -38013,6 +38132,24 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWi
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShortSideConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShortSideConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShortSideConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsOutlineWidthShortSideConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::$constraints readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::$editable readonly bool
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::$fieldKey readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::$onDark readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::$value readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::__construct(bool $editable, string $value, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints $constraints = null, ?string $description = null, ?string $fieldKey = null, ?string $label = null, ?string $onDark = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper static
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaper::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints::$oneOf readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints::__construct(?array $oneOf = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints static
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsPaperConstraints::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColor implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColor::$constraints readonly Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColorConstraintsOption1|Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColorConstraintsOption2|Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColorConstraintsOption3|null
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImageLayerPropsRecolourColor::$description readonly ?string
@@ -39712,7 +39849,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConst
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsAlignConstraints::toArray(): array
@@ -39732,7 +39870,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentCon
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsContentConstraints::toArray(): array
@@ -40216,7 +40355,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamily
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsFontFamilyConstraints::toArray(): array
@@ -40591,7 +40731,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseCo
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsTextCaseConstraints::toArray(): array
@@ -40611,7 +40752,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignCons
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextLayerPropsValignConstraints::toArray(): array
@@ -40755,6 +40897,16 @@ Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextPlace::__construct(s
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextPlace::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextPlace static
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextPlace::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersTextPlace::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::$align readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::$axis readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::$layerIds readonly array
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::$measure readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::__construct(string $align, string $axis, string $id, array $layerIds, ?string $measure = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem static
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputFlowsItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInputForm implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputForm::$layout readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInputForm::__construct(?string $layout = null)
@@ -40984,6 +41136,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$fit readonly Pi
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$outlineColor readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineColor
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$outlineWidthShare readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShare
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$outlineWidthShortSide readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShortSide
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$paper readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$recolourColor readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColor
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$saturation readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSaturation
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$shadowBlurShortSide readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowBlurShortSide
@@ -40993,7 +41146,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$shadowOffsetYSh
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$src readonly Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrc
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$tileScale readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsTileScale
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::$tone readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsTone
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::__construct(Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsFit $fit, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrc $src, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsBrightness $brightness = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsContrast $contrast = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsCornerRadiusShortSide $cornerRadiusShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsDuotoneHighlight $duotoneHighlight = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsDuotoneShadow $duotoneShadow = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsEffectsFollow $effectsFollow = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineColor $outlineColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShare $outlineWidthShare = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShortSide $outlineWidthShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColor $recolourColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSaturation $saturation = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowBlurShortSide $shadowBlurShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowColor $shadowColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowOffsetXShortSide $shadowOffsetXShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowOffsetYShortSide $shadowOffsetYShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsTileScale $tileScale = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsTone $tone = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::__construct(Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsFit $fit, Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSrc $src, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsBrightness $brightness = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsContrast $contrast = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsCornerRadiusShortSide $cornerRadiusShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsCrop $crop = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsDuotoneHighlight $duotoneHighlight = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsDuotoneShadow $duotoneShadow = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsEffectsFollow $effectsFollow = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineColor $outlineColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShare $outlineWidthShare = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShortSide $outlineWidthShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper $paper = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColor $recolourColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsSaturation $saturation = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowBlurShortSide $shadowBlurShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowColor $shadowColor = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowOffsetXShortSide $shadowOffsetXShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsShadowOffsetYShortSide $shadowOffsetYShortSide = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsTileScale $tileScale = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsTone $tone = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImageProps::toArray(): array
@@ -41561,6 +41714,24 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShortS
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShortSideConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShortSideConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShortSideConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsOutlineWidthShortSideConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::$constraints readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::$editable readonly bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::$fieldKey readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::$onDark readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::$value readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::__construct(bool $editable, string $value, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints $constraints = null, ?string $description = null, ?string $fieldKey = null, ?string $label = null, ?string $onDark = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaper::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints::$oneOf readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints::__construct(?array $oneOf = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsPaperConstraints::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColor implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColor::$constraints readonly Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColorConstraintsOption1|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColorConstraintsOption2|Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColorConstraintsOption3|null
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemImagePropsRecolourColor::$description readonly ?string
@@ -43242,7 +43413,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::$
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsAlignConstraints::toArray(): array
@@ -43262,7 +43434,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints:
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsContentConstraints::toArray(): array
@@ -43746,7 +43919,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstrain
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsFontFamilyConstraints::toArray(): array
@@ -44121,7 +44295,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsTextCaseConstraints::toArray(): array
@@ -44141,7 +44316,8 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::$maxLines readonly ?float
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::$oneOf readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::$requireChange readonly ?bool
-Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::$required readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::__construct(?float $maxLength = null, ?float $maxLines = null, ?array $oneOf = null, ?bool $requireChange = null, ?bool $required = null)
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextPropsValignConstraints::toArray(): array

@@ -33,6 +33,7 @@ final class TemplateInput implements Model
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\TemplateInputCoverAlign}.
      * @param TemplateInputCustomerLayers|null $customerLayers The layers a customer may add of their own, per kind: how many, the preset each starts as, and where in the form they show. Added layers paint above the template's layers.
      * @param bool|null $drawAtTemplateRatio true: the customer's canvas keeps the ratio at every print size, and the print is cropped or banded by fit. Absent is false.
+     * @param list<TemplateInputFlowsItem>|null $flows
      * @param TemplateInputForm|null $form
      * @param list<TemplateInputGroupsItem>|null $groups
      * @param array<string, TemplateInputLocalizedValue>|null $localized The template as it reads in other languages: for each customer-facing language, what differs from the original, by layer and group id. A reader naming a language gets the original with that language's overrides merged in; what a language does not override reads as the original. A language cannot add or remove layers, and a customer's own values are never overridden.
@@ -58,6 +59,7 @@ final class TemplateInput implements Model
         public readonly ?string $coverAlign = null,
         public readonly ?TemplateInputCustomerLayers $customerLayers = null,
         public readonly ?bool $drawAtTemplateRatio = null,
+        public readonly ?array $flows = null,
         public readonly ?TemplateInputForm $form = null,
         public readonly ?array $groups = null,
         public readonly ?array $localized = null,
@@ -97,6 +99,11 @@ final class TemplateInput implements Model
             coverAlign: array_key_exists('coverAlign', $data) ? Decode::string($data['coverAlign'], $path . '.coverAlign') : null,
             customerLayers: array_key_exists('customerLayers', $data) ? TemplateInputCustomerLayers::fromArray(Decode::object($data['customerLayers'], $path . '.customerLayers'), $path . '.customerLayers') : null,
             drawAtTemplateRatio: array_key_exists('drawAtTemplateRatio', $data) ? Decode::bool($data['drawAtTemplateRatio'], $path . '.drawAtTemplateRatio') : null,
+            flows: array_key_exists('flows', $data) ? Decode::list(
+                $data['flows'],
+                $path . '.flows',
+                static fn(mixed $v, string $p): TemplateInputFlowsItem => TemplateInputFlowsItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             form: array_key_exists('form', $data) ? TemplateInputForm::fromArray(Decode::object($data['form'], $path . '.form'), $path . '.form') : null,
             groups: array_key_exists('groups', $data) ? Decode::list(
                 $data['groups'],
@@ -164,6 +171,12 @@ final class TemplateInput implements Model
         }
         if ($this->drawAtTemplateRatio !== null) {
             $data['drawAtTemplateRatio'] = $this->drawAtTemplateRatio;
+        }
+        if ($this->flows !== null) {
+            $data['flows'] = array_map(
+                static fn(TemplateInputFlowsItem $v): mixed => Encode::model($v),
+                $this->flows,
+            );
         }
         if ($this->form !== null) {
             $data['form'] = Encode::model($this->form);

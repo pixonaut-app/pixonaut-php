@@ -27,12 +27,14 @@ final class TemplateInputLayersItemTextPropsFontFamilyConstraints implements Mod
      * @param float|null $maxLines The most lines a customer's text may take.
      * @param list<string>|null $oneOf The values a customer may choose from, when the attribute is editable: font families, picture asset ids, shape ids (`shp_…`) or fits. Absent, any value the attribute takes.
      * @param bool|null $requireChange Whether a customer must change the template's default (a placeholder name or photo) before a design is accepted. Only on an offered text's content, image's picture, or shape's outline or fill.
+     * @param bool|null $required Whether a customer must write something, as an image's required asks for a picture.
      */
     public function __construct(
         public readonly ?float $maxLength = null,
         public readonly ?float $maxLines = null,
         public readonly ?array $oneOf = null,
         public readonly ?bool $requireChange = null,
+        public readonly ?bool $required = null,
     ) {}
 
     /**
@@ -54,6 +56,7 @@ final class TemplateInputLayersItemTextPropsFontFamilyConstraints implements Mod
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ) : null,
             requireChange: array_key_exists('requireChange', $data) ? Decode::bool($data['requireChange'], $path . '.requireChange') : null,
+            required: array_key_exists('required', $data) ? Decode::bool($data['required'], $path . '.required') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -84,6 +87,9 @@ final class TemplateInputLayersItemTextPropsFontFamilyConstraints implements Mod
         }
         if ($this->requireChange !== null) {
             $data['requireChange'] = $this->requireChange;
+        }
+        if ($this->required !== null) {
+            $data['required'] = $this->required;
         }
         return $data;
     }
