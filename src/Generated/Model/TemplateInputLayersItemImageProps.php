@@ -34,6 +34,7 @@ final class TemplateInputLayersItemImageProps implements Model
      * @param TemplateInputLayersItemImagePropsOutlineColor|null $outlineColor The colour of the image's outline, whichever width draws it: absent is black under outlineWidthShortSide, and white, a sticker's edge, under outlineWidthShare.
      * @param TemplateInputLayersItemImagePropsOutlineWidthShare|null $outlineWidthShare The width of an outline drawn round the picture's own pixels, like a sticker's edge, as a fraction of the picture box's shorter side (0.02 is a fiftieth of it), 0 to 0.1; absent or 0 draws no outline. Not drawn on a tiled picture. An image sets this or outlineWidthShortSide, never both.
      * @param TemplateInputLayersItemImagePropsOutlineWidthShortSide|null $outlineWidthShortSide The outline's width as a fraction of the shorter side of the layer's box (0.02 is a fiftieth of it), 0 to 0.1; absent or 0 draws no outline. On an image, traced round its box or its picture (effectsFollow); an image sets this or outlineWidthShare, never both.
+     * @param TemplateInputLayersItemImagePropsPaper|null $paper What becomes of the paper a photographed drawing or line art was drawn on: keep (the photo as uploaded) or remove (the paper made transparent and the strokes kept in their colours, its lighting evened out first so a phone's shadow goes too). Removed before every other adjustment, so a recolour draws only the strokes and an outline round the picture follows them. Free: no model is run. Absent is keep.
      * @param TemplateInputLayersItemImagePropsRecolourColor|null $recolourColor The one colour or ink a recolour draws every visible pixel of the photo in, keeping its alpha; absent is paper white. It prints as that ink, a spot on its own plate (a spot's edge is held solid at half coverage). The author's: it is never offered to the customer.
      * @param TemplateInputLayersItemImagePropsSaturation|null $saturation How far the photo's colours are strengthened (up to 1) or pulled toward grey (down to -1); absent or 0 is as uploaded. A blackAndWhite, sepia, duotone or recolour tone draws no colour of the photo's own, so saturation then changes nothing; under none and invert it applies.
      * @param TemplateInputLayersItemImagePropsShadowBlurShortSide|null $shadowBlurShortSide How soft the shadow is: its blur radius as a fraction of the shorter side of the layer's box, 0 (sharp) to 0.25. A shadow with no offset and no blur draws nothing.
@@ -56,6 +57,7 @@ final class TemplateInputLayersItemImageProps implements Model
         public readonly ?TemplateInputLayersItemImagePropsOutlineColor $outlineColor = null,
         public readonly ?TemplateInputLayersItemImagePropsOutlineWidthShare $outlineWidthShare = null,
         public readonly ?TemplateInputLayersItemImagePropsOutlineWidthShortSide $outlineWidthShortSide = null,
+        public readonly ?TemplateInputLayersItemImagePropsPaper $paper = null,
         public readonly ?TemplateInputLayersItemImagePropsRecolourColor $recolourColor = null,
         public readonly ?TemplateInputLayersItemImagePropsSaturation $saturation = null,
         public readonly ?TemplateInputLayersItemImagePropsShadowBlurShortSide $shadowBlurShortSide = null,
@@ -98,6 +100,7 @@ final class TemplateInputLayersItemImageProps implements Model
                 Decode::object($data['outlineWidthShortSide'], $path . '.outlineWidthShortSide'),
                 $path . '.outlineWidthShortSide',
             ) : null,
+            paper: array_key_exists('paper', $data) ? TemplateInputLayersItemImagePropsPaper::fromArray(Decode::object($data['paper'], $path . '.paper'), $path . '.paper') : null,
             recolourColor: array_key_exists('recolourColor', $data) ? TemplateInputLayersItemImagePropsRecolourColor::fromArray(Decode::object($data['recolourColor'], $path . '.recolourColor'), $path . '.recolourColor') : null,
             saturation: array_key_exists('saturation', $data) ? TemplateInputLayersItemImagePropsSaturation::fromArray(Decode::object($data['saturation'], $path . '.saturation'), $path . '.saturation') : null,
             shadowBlurShortSide: array_key_exists('shadowBlurShortSide', $data) ? TemplateInputLayersItemImagePropsShadowBlurShortSide::fromArray(
@@ -165,6 +168,9 @@ final class TemplateInputLayersItemImageProps implements Model
         }
         if ($this->outlineWidthShortSide !== null) {
             $data['outlineWidthShortSide'] = Encode::model($this->outlineWidthShortSide);
+        }
+        if ($this->paper !== null) {
+            $data['paper'] = Encode::model($this->paper);
         }
         if ($this->recolourColor !== null) {
             $data['recolourColor'] = Encode::model($this->recolourColor);

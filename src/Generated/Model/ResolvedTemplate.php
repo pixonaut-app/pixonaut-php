@@ -34,6 +34,7 @@ final class ResolvedTemplate implements Model
      * @param ResolvedTemplateCustomerLayers|null $customerLayers The layers a customer may add of their own, per kind: how many, the preset each starts as, and where in the form they show. Added layers paint above the template's layers.
      * @param bool|null $drawAtTemplateRatio true: the customer's canvas keeps the ratio at every print size, and the print is cropped or banded by fit. Absent is false.
      * @param string|null $fallbackFamily The family of `fonts` a character a text's own family lacks is drawn in, at the text's weight and style: the tenant's default font family when the version was published.
+     * @param list<ResolvedTemplateFlowsItem>|null $flows
      * @param array<string, list<ResolvedTemplateFontsValueItem>>|null $fonts
      * @param ResolvedTemplateForm|null $form
      * @param list<ResolvedTemplateGroupsItem>|null $groups
@@ -60,6 +61,7 @@ final class ResolvedTemplate implements Model
         public readonly ?ResolvedTemplateCustomerLayers $customerLayers = null,
         public readonly ?bool $drawAtTemplateRatio = null,
         public readonly ?string $fallbackFamily = null,
+        public readonly ?array $flows = null,
         public readonly ?array $fonts = null,
         public readonly ?ResolvedTemplateForm $form = null,
         public readonly ?array $groups = null,
@@ -100,6 +102,11 @@ final class ResolvedTemplate implements Model
             customerLayers: array_key_exists('customerLayers', $data) ? ResolvedTemplateCustomerLayers::fromArray(Decode::object($data['customerLayers'], $path . '.customerLayers'), $path . '.customerLayers') : null,
             drawAtTemplateRatio: array_key_exists('drawAtTemplateRatio', $data) ? Decode::bool($data['drawAtTemplateRatio'], $path . '.drawAtTemplateRatio') : null,
             fallbackFamily: array_key_exists('fallbackFamily', $data) ? Decode::string($data['fallbackFamily'], $path . '.fallbackFamily') : null,
+            flows: array_key_exists('flows', $data) ? Decode::list(
+                $data['flows'],
+                $path . '.flows',
+                static fn(mixed $v, string $p): ResolvedTemplateFlowsItem => ResolvedTemplateFlowsItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             fonts: array_key_exists('fonts', $data) ? Decode::map(
                 $data['fonts'],
                 $path . '.fonts',
@@ -174,6 +181,12 @@ final class ResolvedTemplate implements Model
         }
         if ($this->fallbackFamily !== null) {
             $data['fallbackFamily'] = $this->fallbackFamily;
+        }
+        if ($this->flows !== null) {
+            $data['flows'] = array_map(
+                static fn(ResolvedTemplateFlowsItem $v): mixed => Encode::model($v),
+                $this->flows,
+            );
         }
         if ($this->fonts !== null) {
             $data['fonts'] = Encode::object(
