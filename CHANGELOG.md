@@ -1,5 +1,16 @@
 # Changelog
 
+## [37.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v36.0.0...v37.0.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* target the published Pixonaut API 16.5.0 ([#114](https://github.com/pixonaut-app/pixonaut-php/issues/114))
+
+### Features
+
+* target the published Pixonaut API 16.5.0 ([#114](https://github.com/pixonaut-app/pixonaut-php/issues/114)) ([afb23e4](https://github.com/pixonaut-app/pixonaut-php/commit/afb23e4619eb8255da49b50a5ac775ab7f5433bc))
+
 ## [36.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v35.0.0...v36.0.0) (2026-11-28)
 
 Targets the Pixonaut API 16.2.0.
