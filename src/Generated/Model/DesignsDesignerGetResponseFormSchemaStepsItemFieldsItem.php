@@ -24,6 +24,7 @@ final class DesignsDesignerGetResponseFormSchemaStepsItemFieldsItem implements M
     /**
      * @param array<string, mixed> $constraints
      * @param string|null $description
+     * @param DesignsDesignerGetResponseFormSchemaStepsItemFieldsItemGrid|null $grid
      * @param bool|null $labelIsDefault
      */
     public function __construct(
@@ -34,6 +35,7 @@ final class DesignsDesignerGetResponseFormSchemaStepsItemFieldsItem implements M
         public readonly string $type,
         public readonly mixed $default = null,
         public readonly ?string $description = null,
+        public readonly ?DesignsDesignerGetResponseFormSchemaStepsItemFieldsItemGrid $grid = null,
         public readonly ?bool $labelIsDefault = null,
     ) {}
 
@@ -55,6 +57,7 @@ final class DesignsDesignerGetResponseFormSchemaStepsItemFieldsItem implements M
             type: Decode::string(Decode::required($data, 'type', $path), $path . '.type'),
             default: array_key_exists('default', $data) ? $data['default'] : null,
             description: array_key_exists('description', $data) ? Decode::string($data['description'], $path . '.description') : null,
+            grid: array_key_exists('grid', $data) ? DesignsDesignerGetResponseFormSchemaStepsItemFieldsItemGrid::fromArray(Decode::object($data['grid'], $path . '.grid'), $path . '.grid') : null,
             labelIsDefault: array_key_exists('labelIsDefault', $data) ? Decode::bool($data['labelIsDefault'], $path . '.labelIsDefault') : null,
         );
         $model->decoded = $data;
@@ -85,6 +88,9 @@ final class DesignsDesignerGetResponseFormSchemaStepsItemFieldsItem implements M
         }
         if ($this->description !== null) {
             $data['description'] = $this->description;
+        }
+        if ($this->grid !== null) {
+            $data['grid'] = Encode::model($this->grid);
         }
         if ($this->labelIsDefault !== null) {
             $data['labelIsDefault'] = $this->labelIsDefault;

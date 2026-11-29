@@ -30,6 +30,8 @@ final class TemplateInputLayersItemTextProps implements Model
      * @param TemplateInputLayersItemTextPropsFontStyle|null $fontStyle Upright (normal) or italic; absent is normal. An italic text draws its font's italic faces, or its upright ones when the font has none. Set by the author: a customer is not offered it.
      * @param TemplateInputLayersItemTextPropsFontWeight|null $fontWeight The font weight, 1 to 1000; 400 is regular, 700 bold.
      * @param TemplateInputLayersItemTextPropsLetterSpacingEm|null $letterSpacingEm The space added after each letter, as a fraction of the drawn text size (0.1 is a tenth of it), -0.1 to 1; absent or 0 is the font's own spacing.
+     * @param TemplateInputLayersItemTextPropsLigatures|null $ligatures false draws each letter on its own where the font would join two (fi, ff, ti), as names often want. The author's: never offered. Absent is on.
+     * @param TemplateInputLayersItemTextPropsLineBreaking|null $lineBreaking How a wrapped text's lines break: greedy (each line as full as it goes) balance (the lines evened out, as many as greedy gives, so a list of names never ends in one name) or asTyped (each typed line stays one line and the text shrinks to the longest, wrapping only below the box's smallest size). The author's: never offered. Absent is greedy.
      * @param TemplateInputLayersItemTextPropsLineHeight|null $lineHeight The line spacing as a multiple of the font's own, 0.5 to 3; absent or 1 is the font's own.
      * @param TemplateInputLayersItemTextPropsOutlineColor|null $outlineColor The colour of the line drawn around every letter, outside its fill; absent is black.
      * @param TemplateInputLayersItemTextPropsOutlineWidthEm|null $outlineWidthEm The outline's width as a fraction of the drawn text size (0.05 is a twentieth of it), 0 to 0.25; absent or 0 draws no outline.
@@ -49,6 +51,8 @@ final class TemplateInputLayersItemTextProps implements Model
         public readonly ?TemplateInputLayersItemTextPropsFontStyle $fontStyle = null,
         public readonly ?TemplateInputLayersItemTextPropsFontWeight $fontWeight = null,
         public readonly ?TemplateInputLayersItemTextPropsLetterSpacingEm $letterSpacingEm = null,
+        public readonly ?TemplateInputLayersItemTextPropsLigatures $ligatures = null,
+        public readonly ?TemplateInputLayersItemTextPropsLineBreaking $lineBreaking = null,
         public readonly ?TemplateInputLayersItemTextPropsLineHeight $lineHeight = null,
         public readonly ?TemplateInputLayersItemTextPropsOutlineColor $outlineColor = null,
         public readonly ?TemplateInputLayersItemTextPropsOutlineWidthEm $outlineWidthEm = null,
@@ -85,6 +89,8 @@ final class TemplateInputLayersItemTextProps implements Model
             fontStyle: array_key_exists('fontStyle', $data) ? TemplateInputLayersItemTextPropsFontStyle::fromArray(Decode::object($data['fontStyle'], $path . '.fontStyle'), $path . '.fontStyle') : null,
             fontWeight: array_key_exists('fontWeight', $data) ? TemplateInputLayersItemTextPropsFontWeight::fromArray(Decode::object($data['fontWeight'], $path . '.fontWeight'), $path . '.fontWeight') : null,
             letterSpacingEm: array_key_exists('letterSpacingEm', $data) ? TemplateInputLayersItemTextPropsLetterSpacingEm::fromArray(Decode::object($data['letterSpacingEm'], $path . '.letterSpacingEm'), $path . '.letterSpacingEm') : null,
+            ligatures: array_key_exists('ligatures', $data) ? TemplateInputLayersItemTextPropsLigatures::fromArray(Decode::object($data['ligatures'], $path . '.ligatures'), $path . '.ligatures') : null,
+            lineBreaking: array_key_exists('lineBreaking', $data) ? TemplateInputLayersItemTextPropsLineBreaking::fromArray(Decode::object($data['lineBreaking'], $path . '.lineBreaking'), $path . '.lineBreaking') : null,
             lineHeight: array_key_exists('lineHeight', $data) ? TemplateInputLayersItemTextPropsLineHeight::fromArray(Decode::object($data['lineHeight'], $path . '.lineHeight'), $path . '.lineHeight') : null,
             outlineColor: array_key_exists('outlineColor', $data) ? TemplateInputLayersItemTextPropsOutlineColor::fromArray(Decode::object($data['outlineColor'], $path . '.outlineColor'), $path . '.outlineColor') : null,
             outlineWidthEm: array_key_exists('outlineWidthEm', $data) ? TemplateInputLayersItemTextPropsOutlineWidthEm::fromArray(Decode::object($data['outlineWidthEm'], $path . '.outlineWidthEm'), $path . '.outlineWidthEm') : null,
@@ -126,6 +132,12 @@ final class TemplateInputLayersItemTextProps implements Model
         }
         if ($this->letterSpacingEm !== null) {
             $data['letterSpacingEm'] = Encode::model($this->letterSpacingEm);
+        }
+        if ($this->ligatures !== null) {
+            $data['ligatures'] = Encode::model($this->ligatures);
+        }
+        if ($this->lineBreaking !== null) {
+            $data['lineBreaking'] = Encode::model($this->lineBreaking);
         }
         if ($this->lineHeight !== null) {
             $data['lineHeight'] = Encode::model($this->lineHeight);
