@@ -31,6 +31,7 @@ final class ResolvedTemplateLayersItemImageProps implements Model
      * @param ResolvedTemplateLayersItemImagePropsDuotoneHighlight|null $duotoneHighlight The colour a duotone photo's lightest tones become; absent is paper white. A process colour: a spot ink is refused.
      * @param ResolvedTemplateLayersItemImagePropsDuotoneShadow|null $duotoneShadow The colour a duotone photo's darkest tones become; absent is black. A process colour: a spot ink is refused.
      * @param ResolvedTemplateLayersItemImagePropsEffectsFollow|null $effectsFollow What the outline and the shadow are cast from: box (the layer's box, rounded by its corners) or picture (the picture's own visible pixels, so a cut-out casts its own shape). An image with a colour mat follows its box. Absent is box.
+     * @param ResolvedTemplateLayersItemImagePropsFitTo|null $fitTo What the fit places in the box: picture (the whole picture, transparent parts and all) or visible (the box its visible pixels take up, with a small margin round it), so a drawing whose paper is removed, or a cut-out, fills the box by the drawing rather than by the sheet round it. The author's: it is never offered. Works with contain, cover without a crop, and fill, which the customer may not change; refused with a tile. Absent is picture.
      * @param ResolvedTemplateLayersItemImagePropsOutlineColor|null $outlineColor The colour of the image's outline, whichever width draws it: absent is black under outlineWidthShortSide, and white, a sticker's edge, under outlineWidthShare.
      * @param ResolvedTemplateLayersItemImagePropsOutlineWidthShare|null $outlineWidthShare The width of an outline drawn round the picture's own pixels, like a sticker's edge, as a fraction of the picture box's shorter side (0.02 is a fiftieth of it), 0 to 0.1; absent or 0 draws no outline. Not drawn on a tiled picture. An image sets this or outlineWidthShortSide, never both.
      * @param ResolvedTemplateLayersItemImagePropsOutlineWidthShortSide|null $outlineWidthShortSide The outline's width as a fraction of the shorter side of the layer's box (0.02 is a fiftieth of it), 0 to 0.1; absent or 0 draws no outline. On an image, traced round its box or its picture (effectsFollow); an image sets this or outlineWidthShare, never both.
@@ -54,6 +55,7 @@ final class ResolvedTemplateLayersItemImageProps implements Model
         public readonly ?ResolvedTemplateLayersItemImagePropsDuotoneHighlight $duotoneHighlight = null,
         public readonly ?ResolvedTemplateLayersItemImagePropsDuotoneShadow $duotoneShadow = null,
         public readonly ?ResolvedTemplateLayersItemImagePropsEffectsFollow $effectsFollow = null,
+        public readonly ?ResolvedTemplateLayersItemImagePropsFitTo $fitTo = null,
         public readonly ?ResolvedTemplateLayersItemImagePropsOutlineColor $outlineColor = null,
         public readonly ?ResolvedTemplateLayersItemImagePropsOutlineWidthShare $outlineWidthShare = null,
         public readonly ?ResolvedTemplateLayersItemImagePropsOutlineWidthShortSide $outlineWidthShortSide = null,
@@ -91,6 +93,7 @@ final class ResolvedTemplateLayersItemImageProps implements Model
             duotoneHighlight: array_key_exists('duotoneHighlight', $data) ? ResolvedTemplateLayersItemImagePropsDuotoneHighlight::fromArray(Decode::object($data['duotoneHighlight'], $path . '.duotoneHighlight'), $path . '.duotoneHighlight') : null,
             duotoneShadow: array_key_exists('duotoneShadow', $data) ? ResolvedTemplateLayersItemImagePropsDuotoneShadow::fromArray(Decode::object($data['duotoneShadow'], $path . '.duotoneShadow'), $path . '.duotoneShadow') : null,
             effectsFollow: array_key_exists('effectsFollow', $data) ? ResolvedTemplateLayersItemImagePropsEffectsFollow::fromArray(Decode::object($data['effectsFollow'], $path . '.effectsFollow'), $path . '.effectsFollow') : null,
+            fitTo: array_key_exists('fitTo', $data) ? ResolvedTemplateLayersItemImagePropsFitTo::fromArray(Decode::object($data['fitTo'], $path . '.fitTo'), $path . '.fitTo') : null,
             outlineColor: array_key_exists('outlineColor', $data) ? ResolvedTemplateLayersItemImagePropsOutlineColor::fromArray(Decode::object($data['outlineColor'], $path . '.outlineColor'), $path . '.outlineColor') : null,
             outlineWidthShare: array_key_exists('outlineWidthShare', $data) ? ResolvedTemplateLayersItemImagePropsOutlineWidthShare::fromArray(
                 Decode::object($data['outlineWidthShare'], $path . '.outlineWidthShare'),
@@ -159,6 +162,9 @@ final class ResolvedTemplateLayersItemImageProps implements Model
         }
         if ($this->effectsFollow !== null) {
             $data['effectsFollow'] = Encode::model($this->effectsFollow);
+        }
+        if ($this->fitTo !== null) {
+            $data['fitTo'] = Encode::model($this->fitTo);
         }
         if ($this->outlineColor !== null) {
             $data['outlineColor'] = Encode::model($this->outlineColor);
