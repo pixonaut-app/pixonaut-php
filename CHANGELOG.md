@@ -2,6 +2,7 @@
 
 ## [40.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v39.0.0...v40.0.0) (2026-11-29)
 
+Targets the Pixonaut API 18.1.0.
 
 ### ⚠ BREAKING CHANGES
 
