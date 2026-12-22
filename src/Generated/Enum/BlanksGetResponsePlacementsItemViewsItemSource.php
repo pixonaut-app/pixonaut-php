@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated\Enum;
 
 /**
- * Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's) or `own` (the merchant's). Read only.
+ * Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
  *
  * The values this release knows. The field is a string, and the API may answer a value added after this release.
  *
@@ -21,8 +21,10 @@ final class BlanksGetResponsePlacementsItemViewsItemSource
 
     public const OWN = 'own';
 
+    public const GENERATED = 'generated';
+
     /**
      * Every value this release knows.
      */
-    public const KNOWN = [self::STOCK, self::CATALOGUE, self::OWN];
+    public const KNOWN = [self::STOCK, self::CATALOGUE, self::OWN, self::GENERATED];
 }

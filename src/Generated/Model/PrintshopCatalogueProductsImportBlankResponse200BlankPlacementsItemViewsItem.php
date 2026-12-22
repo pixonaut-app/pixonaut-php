@@ -28,17 +28,21 @@ final class PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemV
      * @param list<PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPhotosItem> $photos The view's product photos.
      * @param PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPlacementRectPx|null $placementRectPx Where the print area sits on its photos, unless one has its own, in the original photo's pixels; null until marked.
      * @param bool|null $fromPrintshop True on a view a printshop-bound blank took from its printshop: its photo size and print area are the printshop's, not changed by hand. Absent on the workspace's own; sending it is ignored.
+     * @param list<PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemLayersItem>|null $layers On a generated view, the layers drawn over its plate. Read only.
      * @param PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemLocalizedLabels|null $localizedLabels What it is called per customer-facing language, by code; a language left out reads `label`. No two views of its placement and kind read the same in one language, ignoring case.
      * @param bool|null $marksFrame On a scene's view, whether its picture marks a frame round the print, which a variant's frame paints. A view that marks none is painted in the variant's colour, whatever frame it has. Absent, a variant's frame is painted as it always was.
      * @param string|null $maskAssetId A library asset of the view's photo size: where it is light the print shows, where it is dark the print is hidden, as behind a sleeve or a fold. Absent hides nothing.
      * @param PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemMesh|null $mesh Control points the print is laid through or, marked cut, cut to: rows from its top edge, points from its left, as [x, y] in the photo's original pixels; 2 to 33 along each side. Absent, the print is laid in the rect.
      * @param string|null $partnerStyleKey The printshop's own key for the view's photo style, such as a model or lifestyle style; absent on a view made by hand or imported with the product.
+     * @param list<PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPhotoStatesItem>|null $photoStates On a generated view, where each colour photo stands, one per colour row, a colour with no photo yet among them. Read only.
      * @param int|null $piece A pattern piece of the view's UV pass, 1 to 253: the region's print is read through the pixels the pass marks with it, in place of a mesh.
      * @param int|null $position The view's place in the blank's one list of views and scenes, from 0. The first with a photo is the blank's picture. Read only.
+     * @param PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPrintAreaLook|null $printAreaLook Why the view's print area is held for a look: none could be found on its photo (`product-not-found`, `print-area-not-found`, `frame-parts-not-found`, `maps-not-made`), or one was placed that a person should check (`straight-wall`). A view with no area shows no design anywhere until the merchant draws it, fits it again or has it tried again. Read only.
+     * @param int|null $printAreaTriesLeft On a generated view, how many more times its print area may be looked for again on this photo, free. A redraw refunded for finding no print area spends one of the same tries. Read only.
      * @param PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPrintWindowMm|null $printWindowMm The part of the region's piece its print covers, in millimetres on the piece's unwrapped surface from its top-left corner, such as a square on a cup's side: the print fills it at the window's size, the product plain outside it. It lies inside its piece, whose size the view must give. Absent, the whole piece.
      * @param string|null $sceneId The scene this view shows. A scene's view is built from the blank's chosen scenes and is read only.
      * @param int|null $scenePosition On a scene's view, its `position`, for a reader that orders scenes by it.
-     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's) or `own` (the merchant's). Read only.
+     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemSource}.
      * @param PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemSourceWindowMm|null $sourceWindowMm The piece of the placement's print the region shows, in millimetres from the print's top-left corner, such as a roll's window; clamped to the print when the print is smaller. Absent, the region shows the whole print at the size of the render's variant.
      * @param bool|null $takesDye On a scene's view, whether a variant's colour recolours it. One that takes none shows only the variants of its colour.
@@ -53,13 +57,17 @@ final class PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemV
         public readonly array $photos,
         public readonly ?PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPlacementRectPx $placementRectPx,
         public readonly ?bool $fromPrintshop = null,
+        public readonly ?array $layers = null,
         public readonly ?PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemLocalizedLabels $localizedLabels = null,
         public readonly ?bool $marksFrame = null,
         public readonly ?string $maskAssetId = null,
         public readonly ?PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemMesh $mesh = null,
         public readonly ?string $partnerStyleKey = null,
+        public readonly ?array $photoStates = null,
         public readonly ?int $piece = null,
         public readonly ?int $position = null,
+        public readonly ?PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPrintAreaLook $printAreaLook = null,
+        public readonly ?int $printAreaTriesLeft = null,
         public readonly ?PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPrintWindowMm $printWindowMm = null,
         public readonly ?string $sceneId = null,
         public readonly ?int $scenePosition = null,
@@ -100,13 +108,25 @@ final class PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemV
                 static fn(mixed $v, string $p): PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPlacementRectPx => PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPlacementRectPx::fromArray(Decode::object($v, $p), $p),
             ),
             fromPrintshop: array_key_exists('fromPrintshop', $data) ? Decode::bool($data['fromPrintshop'], $path . '.fromPrintshop') : null,
+            layers: array_key_exists('layers', $data) ? Decode::list(
+                $data['layers'],
+                $path . '.layers',
+                static fn(mixed $v, string $p): PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemLayersItem => PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemLayersItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             localizedLabels: array_key_exists('localizedLabels', $data) ? PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemLocalizedLabels::fromArray(Decode::object($data['localizedLabels'], $path . '.localizedLabels'), $path . '.localizedLabels') : null,
             marksFrame: array_key_exists('marksFrame', $data) ? Decode::bool($data['marksFrame'], $path . '.marksFrame') : null,
             maskAssetId: array_key_exists('maskAssetId', $data) ? Decode::string($data['maskAssetId'], $path . '.maskAssetId') : null,
             mesh: array_key_exists('mesh', $data) ? PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemMesh::fromArray(Decode::object($data['mesh'], $path . '.mesh'), $path . '.mesh') : null,
             partnerStyleKey: array_key_exists('partnerStyleKey', $data) ? Decode::string($data['partnerStyleKey'], $path . '.partnerStyleKey') : null,
+            photoStates: array_key_exists('photoStates', $data) ? Decode::list(
+                $data['photoStates'],
+                $path . '.photoStates',
+                static fn(mixed $v, string $p): PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPhotoStatesItem => PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPhotoStatesItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             piece: array_key_exists('piece', $data) ? Decode::int($data['piece'], $path . '.piece') : null,
             position: array_key_exists('position', $data) ? Decode::int($data['position'], $path . '.position') : null,
+            printAreaLook: array_key_exists('printAreaLook', $data) ? PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPrintAreaLook::fromArray(Decode::object($data['printAreaLook'], $path . '.printAreaLook'), $path . '.printAreaLook') : null,
+            printAreaTriesLeft: array_key_exists('printAreaTriesLeft', $data) ? Decode::int($data['printAreaTriesLeft'], $path . '.printAreaTriesLeft') : null,
             printWindowMm: array_key_exists('printWindowMm', $data) ? PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPrintWindowMm::fromArray(Decode::object($data['printWindowMm'], $path . '.printWindowMm'), $path . '.printWindowMm') : null,
             sceneId: array_key_exists('sceneId', $data) ? Decode::string($data['sceneId'], $path . '.sceneId') : null,
             scenePosition: array_key_exists('scenePosition', $data) ? Decode::int($data['scenePosition'], $path . '.scenePosition') : null,
@@ -146,6 +166,12 @@ final class PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemV
         if ($this->fromPrintshop !== null) {
             $data['fromPrintshop'] = $this->fromPrintshop;
         }
+        if ($this->layers !== null) {
+            $data['layers'] = array_map(
+                static fn(PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemLayersItem $v): mixed => Encode::model($v),
+                $this->layers,
+            );
+        }
         if ($this->localizedLabels !== null) {
             $data['localizedLabels'] = Encode::model($this->localizedLabels);
         }
@@ -161,11 +187,23 @@ final class PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemV
         if ($this->partnerStyleKey !== null) {
             $data['partnerStyleKey'] = $this->partnerStyleKey;
         }
+        if ($this->photoStates !== null) {
+            $data['photoStates'] = array_map(
+                static fn(PrintshopCatalogueProductsImportBlankResponse200BlankPlacementsItemViewsItemPhotoStatesItem $v): mixed => Encode::model($v),
+                $this->photoStates,
+            );
+        }
         if ($this->piece !== null) {
             $data['piece'] = $this->piece;
         }
         if ($this->position !== null) {
             $data['position'] = $this->position;
+        }
+        if ($this->printAreaLook !== null) {
+            $data['printAreaLook'] = Encode::model($this->printAreaLook);
+        }
+        if ($this->printAreaTriesLeft !== null) {
+            $data['printAreaTriesLeft'] = $this->printAreaTriesLeft;
         }
         if ($this->printWindowMm !== null) {
             $data['printWindowMm'] = Encode::model($this->printWindowMm);

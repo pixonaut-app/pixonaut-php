@@ -12,7 +12,7 @@ use Pixonaut\Sdk\Model\Encode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
- * The variant the order is made in, as it was placed: its options, and the colour each is made in whose value lets the shopper pick any colour. `null` for an order of prints on no blank.
+ * The variant the order is made in, as it was placed: its options. `null` for an order of prints on no blank.
  *
  * Schema: `PATCH /v1/orders/{id}/printshop-orders/{printshopOrderId}/job answer 200: $.variant`.
  */
@@ -25,13 +25,9 @@ final class OrdersPrintshopOrdersJobUpdateResponseVariant implements Model
 
     /**
      * @param array<string, string> $options The variant's value of each option, by option name.
-     * @param array<string, OrdersPrintshopOrdersJobUpdateResponseVariantColoursValue>|null $colours The colour each option of the variant is made in whose value lets the shopper pick any colour, by option name: the shopper's pick, else the value's own colour. Absent when no value of the variant takes any colour.
-     * @param array<string, string>|null $unusedPicks Colours the shopper picked, by option name, that the order is not made in: the variant's value of that option takes no colour, as when it was set to a fixed one since. Absent when every pick is used.
      */
     public function __construct(
         public readonly array $options,
-        public readonly ?array $colours = null,
-        public readonly ?array $unusedPicks = null,
     ) {}
 
     /**
@@ -50,16 +46,6 @@ final class OrdersPrintshopOrdersJobUpdateResponseVariant implements Model
                 $path . '.options',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ),
-            colours: array_key_exists('colours', $data) ? Decode::map(
-                $data['colours'],
-                $path . '.colours',
-                static fn(mixed $v, string $p): OrdersPrintshopOrdersJobUpdateResponseVariantColoursValue => OrdersPrintshopOrdersJobUpdateResponseVariantColoursValue::fromArray(Decode::object($v, $p), $p),
-            ) : null,
-            unusedPicks: array_key_exists('unusedPicks', $data) ? Decode::map(
-                $data['unusedPicks'],
-                $path . '.unusedPicks',
-                static fn(mixed $v, string $p): string => Decode::string($v, $p),
-            ) : null,
         );
         $model->decoded = $data;
         return $model;
@@ -80,17 +66,6 @@ final class OrdersPrintshopOrdersJobUpdateResponseVariant implements Model
     {
         $data = [];
         $data['options'] = Encode::object($this->options);
-        if ($this->colours !== null) {
-            $data['colours'] = Encode::object(
-                array_map(
-                    static fn(OrdersPrintshopOrdersJobUpdateResponseVariantColoursValue $v): mixed => Encode::model($v),
-                    $this->colours,
-                ),
-            );
-        }
-        if ($this->unusedPicks !== null) {
-            $data['unusedPicks'] = Encode::object($this->unusedPicks);
-        }
         return $data;
     }
 }

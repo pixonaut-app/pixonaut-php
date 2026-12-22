@@ -12,7 +12,7 @@ use Pixonaut\Sdk\Http\Catalogue;
 use Pixonaut\Sdk\Http\Operation;
 
 /**
- * The operations of the API 18.2.0 spec, as the client sends them.
+ * The operations of the API 19.0.0 spec, as the client sends them.
  */
 final class Operations
 {

@@ -29,7 +29,6 @@ final class DesignsDesignerGetResponse implements Model
      * @param string $language The language the template is read in, one of `en`, `sv`, `de`, `fr`, `es`, `nl`, `da`, `nb`, `fi`: `lang`, else the workspace's default. `template` is the original with that language's overrides (`localized`) merged in.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLanguage}.
      * @param bool $offersProperties Whether the customer's form offers anything to fill in or place: false when every layer is fixed or in no group, so a customer designing on it can change nothing. A store warns a merchant who sells a template meant to be filled in as a fixed product, or one that offers nothing as personalised.
-     * @param array<string, string>|null $pickedColours The colours the shopper picked, by option name, as the design was committed, which a designer opened on it shows the product in; null when none was picked. A correction keeps them.
      * @param bool $pixel Whether the designer offers the customer Pixel (`POST /v1/pixel/designer`): the template has Pixel for customers on and the workspace has not turned it off. A round may still be refused, as that route says.
      * @param string|null $placementId The placement on `blankId` the design was fitted to; null whenever `blankId` is.
      * @param int $revision The revision `doc` is, which a correction made from it sends as `expectedRevision`.
@@ -54,7 +53,6 @@ final class DesignsDesignerGetResponse implements Model
         public readonly DesignsDesignerGetResponseFormSchema $formSchema,
         public readonly string $language,
         public readonly bool $offersProperties,
-        public readonly ?array $pickedColours,
         public readonly bool $pixel,
         public readonly ?string $placementId,
         public readonly bool $poweredBy,
@@ -109,15 +107,6 @@ final class DesignsDesignerGetResponse implements Model
             ),
             language: Decode::string(Decode::required($data, 'language', $path), $path . '.language'),
             offersProperties: Decode::bool(Decode::required($data, 'offersProperties', $path), $path . '.offersProperties'),
-            pickedColours: Decode::nullable(
-                Decode::required($data, 'pickedColours', $path),
-                $path . '.pickedColours',
-                static fn(mixed $v, string $p): array => Decode::map(
-                    $v,
-                    $p,
-                    static fn(mixed $v, string $p): string => Decode::string($v, $p),
-                ),
-            ),
             pixel: Decode::bool(Decode::required($data, 'pixel', $path), $path . '.pixel'),
             placementId: Decode::nullable(
                 Decode::required($data, 'placementId', $path),
@@ -202,7 +191,6 @@ final class DesignsDesignerGetResponse implements Model
         $data['formSchema'] = Encode::model($this->formSchema);
         $data['language'] = $this->language;
         $data['offersProperties'] = $this->offersProperties;
-        $data['pickedColours'] = $this->pickedColours === null ? null : Encode::object($this->pickedColours);
         $data['pixel'] = $this->pixel;
         $data['placementId'] = $this->placementId;
         $data['poweredBy'] = $this->poweredBy;

@@ -47,7 +47,6 @@ final class DesignsGetResponse implements Model
      * @param int|null $page On a placement printed as pages, the page the design's proof was of (`page` on `POST /v1/proofs`); an order holds it as that page. Null for a design proofed as no page.
      * @param int|null $pageCount On a placement printed as pages, how many pages the shopper picked when the design was proofed (`pageCount` on `POST /v1/proofs`); an order holds it to that count. Null for a design proofed as no page.
      * @param float|null $personalDataErasedAt When the design's own personal data was erased (`POST /v1/designs/{id}/erase-personal-data`), or null. An erased design's document holds none of the text or pictures its customer put in, and nothing more is printed, ordered or corrected from it.
-     * @param array<string, string>|null $pickedColours The colours the shopper picked, by option name, `#rrggbb` each, such as `{"Colour": "#1b2a4a"}`, as the design was committed: a value of its blank that takes any colour is made in its pick. Null when none was picked.
      * @param string|null $pictureUrl A link to a drawing of the design's current revision, as `GET /v1/designs/{id}/revisions/{revision}/image?format=png` draws it (a PNG that keeps the design's transparency, so white artwork shows on whatever it is laid on), that opens with no key for an hour or two. It opens that revision alone, and stops opening once the design's personal data is erased. Null once it was.
      * @param string|null $placementId The placement on the blank this design was fitted to when it was made; null whenever `blankId` is. Kept while the blank is, so it may name a placement since removed from the blank: the print box frozen into the document is what prints.
      * @param bool|null $previewOpened Whether the customer saw the proof before approving. `true` when they approved on a deciding proof page, which showed them that revision's proof, whatever the commit said, and when they approved in a hosted designer and the commit said nothing. On an approval by a store's key or with consent, what the caller committing it said, from the SDK's `wasPreviewOpened()`. `null` means this does not apply: a review time ran out, or a member or an automation approved it with no consent, so no customer approved, short of what a hosted designer's customer already answered. A correction, a rejection and a request for changes set it back to `null`. It is for the merchant's own tracking: nothing else in Pixonaut depends on it, and a caller should report it honestly.
@@ -94,7 +93,6 @@ final class DesignsGetResponse implements Model
         public readonly ?int $page,
         public readonly ?int $pageCount,
         public readonly ?float $personalDataErasedAt,
-        public readonly ?array $pickedColours,
         public readonly ?string $pictureUrl,
         public readonly ?string $placementId,
         public readonly ?bool $previewOpened,
@@ -215,15 +213,6 @@ final class DesignsGetResponse implements Model
                 Decode::required($data, 'personalDataErasedAt', $path),
                 $path . '.personalDataErasedAt',
                 static fn(mixed $v, string $p): float => Decode::float($v, $p),
-            ),
-            pickedColours: Decode::nullable(
-                Decode::required($data, 'pickedColours', $path),
-                $path . '.pickedColours',
-                static fn(mixed $v, string $p): array => Decode::map(
-                    $v,
-                    $p,
-                    static fn(mixed $v, string $p): string => Decode::string($v, $p),
-                ),
             ),
             pictureUrl: Decode::nullable(
                 Decode::required($data, 'pictureUrl', $path),
@@ -355,7 +344,6 @@ final class DesignsGetResponse implements Model
         $data['page'] = $this->page;
         $data['pageCount'] = $this->pageCount;
         $data['personalDataErasedAt'] = $this->personalDataErasedAt;
-        $data['pickedColours'] = $this->pickedColours === null ? null : Encode::object($this->pickedColours);
         $data['pictureUrl'] = $this->pictureUrl;
         $data['placementId'] = $this->placementId;
         $data['previewOpened'] = $this->previewOpened;

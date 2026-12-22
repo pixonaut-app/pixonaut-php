@@ -32,7 +32,7 @@ final class OrdersPrintshopOrdersJobGetResponse implements Model
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\OrdersPrintshopOrdersJobGetResponseStatus}.
      * @param OrdersPrintshopOrdersJobGetResponseTicket|null $ticket
      * @param OrdersPrintshopOrdersJobGetResponseTracking|null $tracking
-     * @param OrdersPrintshopOrdersJobGetResponseVariant|null $variant The variant the order is made in, as it was placed: its options, and the colour each is made in whose value lets the shopper pick any colour. `null` for an order of prints on no blank.
+     * @param OrdersPrintshopOrdersJobGetResponseVariant|null $variant The variant the order is made in, as it was placed: its options. `null` for an order of prints on no blank.
      */
     public function __construct(
         public readonly OrdersPrintshopOrdersJobGetResponseCarriers $carriers,

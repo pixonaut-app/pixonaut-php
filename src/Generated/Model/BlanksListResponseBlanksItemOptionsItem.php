@@ -26,7 +26,6 @@ final class BlanksListResponseBlanksItemOptionsItem implements Model
      * @param array<string, string> $tones Whether a product in each value is light or dark, by value: the tone set on its appearance, else its colour fill's, else light. Every value of `values` is named. On a variant of a dark value a template's on-dark values are used.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksListResponseBlanksItemOptionsItemTonesValue}.
      * @param list<string> $values
-     * @param list<string>|null $anyColour The values the shopper picks any colour for with a colour picker, their colour fill the one shown until they do: only on a blank made by a custom printshop. Absent when none does.
      * @param BlanksListResponseBlanksItemOptionsItemLocalizedNames|null $localizedNames The option's name per customer-facing language, by code: only the languages it has one in. A language left out reads `name`.
      * @param array<string, BlanksListResponseBlanksItemOptionsItemLocalizedValuesValue>|null $localizedValues Each value's name per customer-facing language, by value: only the values that have one. A language left out reads the value itself.
      * @param list<string>|null $newValues The values the printshop newly offered at a re-sync of the blank, which arrived off sale: marked new until the blank's options are next saved. Absent when there is none.
@@ -38,7 +37,6 @@ final class BlanksListResponseBlanksItemOptionsItem implements Model
         public readonly string $name,
         public readonly array $tones,
         public readonly array $values,
-        public readonly ?array $anyColour = null,
         public readonly ?BlanksListResponseBlanksItemOptionsItemLocalizedNames $localizedNames = null,
         public readonly ?array $localizedValues = null,
         public readonly ?array $newValues = null,
@@ -76,11 +74,6 @@ final class BlanksListResponseBlanksItemOptionsItem implements Model
                 $path . '.values',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ),
-            anyColour: array_key_exists('anyColour', $data) ? Decode::list(
-                $data['anyColour'],
-                $path . '.anyColour',
-                static fn(mixed $v, string $p): string => Decode::string($v, $p),
-            ) : null,
             localizedNames: array_key_exists('localizedNames', $data) ? BlanksListResponseBlanksItemOptionsItemLocalizedNames::fromArray(Decode::object($data['localizedNames'], $path . '.localizedNames'), $path . '.localizedNames') : null,
             localizedValues: array_key_exists('localizedValues', $data) ? Decode::map(
                 $data['localizedValues'],
@@ -125,9 +118,6 @@ final class BlanksListResponseBlanksItemOptionsItem implements Model
         $data['name'] = $this->name;
         $data['tones'] = Encode::object($this->tones);
         $data['values'] = $this->values;
-        if ($this->anyColour !== null) {
-            $data['anyColour'] = $this->anyColour;
-        }
         if ($this->localizedNames !== null) {
             $data['localizedNames'] = Encode::model($this->localizedNames);
         }

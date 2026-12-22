@@ -35,7 +35,7 @@ final class BlanksMockupsListResponseViewsItem implements Model
      * @param int|null $position The view's place in the blank's one list of views and scenes, from 0. The first with a photo is the blank's picture. Read only.
      * @param string|null $sceneId The scene this view shows. A scene's view is built from the blank's chosen scenes and is read only.
      * @param int|null $scenePosition On a scene's view, its `position`, for a reader that orders scenes by it.
-     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's) or `own` (the merchant's). Read only.
+     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksMockupsListResponseViewsItemSource}.
      * @param bool|null $takesDye On a scene's view, whether a variant's colour recolours it. One that takes none shows only the variants of its colour.
      * @param bool|null $turned On a setting's view, true where it shows the product turned half round on its axis: a mug with its handle on the right and the other half of its wrap to the camera. A blank shows a setting once each way round.
