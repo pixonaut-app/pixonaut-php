@@ -25,6 +25,8 @@ final class PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemV
      * @param string $assetId The photo's asset id, as the assets feature returns it after an upload.
      * @param string $id The photo's id, unique within the blank: the `mockupId` a render and a mockup link name.
      * @param float|null $displacementStrength How far the photo's folds move the design, more than 0 and at most 1. null moves nothing. Omitted, its category's, else nothing.
+     * @param string|null $maskAssetId On a generated view, this photo's own mask, of its size: where it is light the print shows. A colour photo's silhouette edge differs from the base's by a few pixels. Absent, the view's. Read only.
+     * @param string|null $multiplyAssetId On a generated view, this photo's own multiply pass: the light laid over the print. Absent, none of its own. Read only.
      * @param PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemViewsItemPhotosItemPhotoSizePx|null $photoSizePx Own pixel size; absent, the view's.
      * @param PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemViewsItemPhotosItemPlacementRectPx|null $placementRectPx Own print rect; absent, the view's.
      * @param array<string, string>|null $row The photo's value of each `photosVaryBy` option; empty when there are none. One photo per row per view.
@@ -37,6 +39,8 @@ final class PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemV
         public readonly string $assetId,
         public readonly string $id,
         public readonly ?float $displacementStrength = null,
+        public readonly ?string $maskAssetId = null,
+        public readonly ?string $multiplyAssetId = null,
         public readonly ?PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemViewsItemPhotosItemPhotoSizePx $photoSizePx = null,
         public readonly ?PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemViewsItemPhotosItemPlacementRectPx $placementRectPx = null,
         public readonly ?array $row = null,
@@ -64,6 +68,8 @@ final class PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemV
                 $path . '.displacementStrength',
                 static fn(mixed $v, string $p): float => Decode::float($v, $p),
             ) : null,
+            maskAssetId: array_key_exists('maskAssetId', $data) ? Decode::string($data['maskAssetId'], $path . '.maskAssetId') : null,
+            multiplyAssetId: array_key_exists('multiplyAssetId', $data) ? Decode::string($data['multiplyAssetId'], $path . '.multiplyAssetId') : null,
             photoSizePx: array_key_exists('photoSizePx', $data) ? PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemViewsItemPhotosItemPhotoSizePx::fromArray(Decode::object($data['photoSizePx'], $path . '.photoSizePx'), $path . '.photoSizePx') : null,
             placementRectPx: array_key_exists('placementRectPx', $data) ? PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemViewsItemPhotosItemPlacementRectPx::fromArray(Decode::object($data['placementRectPx'], $path . '.placementRectPx'), $path . '.placementRectPx') : null,
             row: array_key_exists('row', $data) ? Decode::map(
@@ -110,6 +116,12 @@ final class PrintshopCatalogueProductsImportBlankResponse202BlankPlacementsItemV
         $data['id'] = $this->id;
         if ($this->displacementStrength !== null) {
             $data['displacementStrength'] = $this->displacementStrength;
+        }
+        if ($this->maskAssetId !== null) {
+            $data['maskAssetId'] = $this->maskAssetId;
+        }
+        if ($this->multiplyAssetId !== null) {
+            $data['multiplyAssetId'] = $this->multiplyAssetId;
         }
         if ($this->photoSizePx !== null) {
             $data['photoSizePx'] = Encode::model($this->photoSizePx);

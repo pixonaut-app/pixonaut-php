@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated\Enum;
 
 /**
- * `catalogue` for the printshop's photos, `own` for the merchant's.
+ * `catalogue` for the printshop's photos, `own` for the merchant's, `generated` for a generated view's.
  *
  * The values this release knows. The field is a string, and the API may answer a value added after this release.
  *
@@ -19,8 +19,10 @@ final class BlanksListResponseBlanksItemOrderItemOption1Source
 
     public const OWN = 'own';
 
+    public const GENERATED = 'generated';
+
     /**
      * Every value this release knows.
      */
-    public const KNOWN = [self::CATALOGUE, self::OWN];
+    public const KNOWN = [self::CATALOGUE, self::OWN, self::GENERATED];
 }

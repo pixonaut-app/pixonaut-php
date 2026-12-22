@@ -143,13 +143,35 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
 
     public const GENERATE_LAYER_IMAGE = 'generate_layer_image';
 
-    public const GENERATE_BLANK_PHOTOS = 'generate_blank_photos';
+    public const DELETE_PHOTO_PERSON = 'delete_photo_person';
 
-    public const APPROVE_BLANK_PHOTOS = 'approve_blank_photos';
+    public const DELETE_PHOTO_SETTING = 'delete_photo_setting';
 
-    public const DENY_BLANK_PHOTOS = 'deny_blank_photos';
+    public const GENERATE_BLANK_VIEW = 'generate_blank_view';
 
-    public const REDRAW_BLANK_PHOTOS = 'redraw_blank_photos';
+    public const ADD_BLANK_VIEW_CANDIDATES = 'add_blank_view_candidates';
+
+    public const CHANGE_BLANK_VIEW_CANDIDATE = 'change_blank_view_candidate';
+
+    public const APPROVE_BLANK_VIEW_CANDIDATE = 'approve_blank_view_candidate';
+
+    public const DISCARD_BLANK_VIEW_GENERATION = 'discard_blank_view_generation';
+
+    public const CANCEL_BLANK_VIEW_GENERATION = 'cancel_blank_view_generation';
+
+    public const BUY_BLANK_VIEW_COLOURS = 'buy_blank_view_colours';
+
+    public const CANCEL_BLANK_VIEW_COLOURS = 'cancel_blank_view_colours';
+
+    public const KEEP_BLANK_VIEW_COLOUR = 'keep_blank_view_colour';
+
+    public const BUY_BLANK_VIEW_SIZES = 'buy_blank_view_sizes';
+
+    public const FIT_BLANK_VIEW = 'fit_blank_view';
+
+    public const RETRY_BLANK_VIEW_PRINT_AREA = 'retry_blank_view_print_area';
+
+    public const SET_BLANK_VIEW_PRINT_AREA = 'set_blank_view_print_area';
 
     public const COMPOSE_SCENE = 'compose_scene';
 
@@ -440,10 +462,21 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
         self::MASK_PICTURE,
         self::ESTIMATE_DEPTH,
         self::GENERATE_LAYER_IMAGE,
-        self::GENERATE_BLANK_PHOTOS,
-        self::APPROVE_BLANK_PHOTOS,
-        self::DENY_BLANK_PHOTOS,
-        self::REDRAW_BLANK_PHOTOS,
+        self::DELETE_PHOTO_PERSON,
+        self::DELETE_PHOTO_SETTING,
+        self::GENERATE_BLANK_VIEW,
+        self::ADD_BLANK_VIEW_CANDIDATES,
+        self::CHANGE_BLANK_VIEW_CANDIDATE,
+        self::APPROVE_BLANK_VIEW_CANDIDATE,
+        self::DISCARD_BLANK_VIEW_GENERATION,
+        self::CANCEL_BLANK_VIEW_GENERATION,
+        self::BUY_BLANK_VIEW_COLOURS,
+        self::CANCEL_BLANK_VIEW_COLOURS,
+        self::KEEP_BLANK_VIEW_COLOUR,
+        self::BUY_BLANK_VIEW_SIZES,
+        self::FIT_BLANK_VIEW,
+        self::RETRY_BLANK_VIEW_PRINT_AREA,
+        self::SET_BLANK_VIEW_PRINT_AREA,
         self::COMPOSE_SCENE,
         self::KEEP_SCENE_CANDIDATE,
         self::DISCARD_SCENE_COMPOSITION,

@@ -22,11 +22,13 @@ final class PixelApplicationsCreateResponseConversationCardsValueEstimate implem
 
     /**
      * @param string|null $buys
+     * @param bool|null $unrefunded
      */
     public function __construct(
         public readonly float $availableCredits,
         public readonly float $credits,
         public readonly ?string $buys = null,
+        public readonly ?bool $unrefunded = null,
     ) {}
 
     /**
@@ -43,6 +45,7 @@ final class PixelApplicationsCreateResponseConversationCardsValueEstimate implem
             availableCredits: Decode::float(Decode::required($data, 'availableCredits', $path), $path . '.availableCredits'),
             credits: Decode::float(Decode::required($data, 'credits', $path), $path . '.credits'),
             buys: array_key_exists('buys', $data) ? Decode::string($data['buys'], $path . '.buys') : null,
+            unrefunded: array_key_exists('unrefunded', $data) ? Decode::bool($data['unrefunded'], $path . '.unrefunded') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -66,6 +69,9 @@ final class PixelApplicationsCreateResponseConversationCardsValueEstimate implem
         $data['credits'] = $this->credits;
         if ($this->buys !== null) {
             $data['buys'] = $this->buys;
+        }
+        if ($this->unrefunded !== null) {
+            $data['unrefunded'] = $this->unrefunded;
         }
         return $data;
     }

@@ -37,7 +37,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItem implements Model
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPrintWindowMm|null $printWindowMm The part of the region's piece its print covers, in millimetres on the piece's unwrapped surface from its top-left corner, such as a square on a cup's side: the print fills it at the window's size, the product plain outside it. It lies inside its piece, whose size the view must give. Absent, the whole piece.
      * @param string|null $sceneId The scene this view shows. A scene's view is built from the blank's chosen scenes and is read only.
      * @param int|null $scenePosition On a scene's view, its `position`, for a reader that orders scenes by it.
-     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's) or `own` (the merchant's). Read only.
+     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksMockupsListResponsePlacementsItemViewsItemSource}.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemSourceWindowMm|null $sourceWindowMm The piece of the placement's print the region shows, in millimetres from the print's top-left corner, such as a roll's window; clamped to the print when the print is smaller. Absent, the region shows the whole print at the size of the render's variant.
      * @param bool|null $takesDye On a scene's view, whether a variant's colour recolours it. One that takes none shows only the variants of its colour.

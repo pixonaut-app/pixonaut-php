@@ -21,7 +21,7 @@ final class BlanksGetResponseOrderItemOption1 implements Model
     private ?array $decoded = null;
 
     /**
-     * @param string $source `catalogue` for the printshop's photos, `own` for the merchant's.
+     * @param string $source `catalogue` for the printshop's photos, `own` for the merchant's, `generated` for a generated view's.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksGetResponseOrderItemOption1Source}.
      * @param string $viewId The stored view's id.
      */
