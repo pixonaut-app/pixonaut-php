@@ -1,5 +1,17 @@
 # Changelog
 
+## [42.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v41.0.0...v42.0.0) (2026-12-22)
+
+Targets the Pixonaut API 19.0.0.
+
+### ⚠ BREAKING CHANGES
+
+* the blank models lose $generation (and the *GenerationDecision enums go), the blank option models lose $anyColour, the design models lose $pickedColours, and the order variant models lose $colours and $unusedPicks (with their *ColoursValue models), following API 19.0.0.
+
+### Features
+
+* target the published Pixonaut API 19.0.0 ([#124](https://github.com/pixonaut-app/pixonaut-php/issues/124)) ([9112b92](https://github.com/pixonaut-app/pixonaut-php/commit/9112b920782e4bca2c5f195bc5e9bdcdfc416ef2))
+
 ## [41.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v40.0.0...v41.0.0) (2026-11-29)
 
 Targets the Pixonaut API 18.2.0.
