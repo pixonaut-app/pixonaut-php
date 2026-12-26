@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated\Enum;
 
 /**
- * How the placement is printed: its own, else its blank category's. Absent when neither names one.
+ * How the placement's print is drawn on its photos: its own method, else the one it inherits (its blank category's or its printshop's), else the one its item's material is usually printed by (`dtg` on cloth, `sublimation` on a hard item, `digital` on paper). Absent when none of them says.
  *
  * The values this release knows. The field is a string, and the API may answer a value added after this release.
  *

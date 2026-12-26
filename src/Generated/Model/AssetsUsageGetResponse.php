@@ -22,7 +22,7 @@ final class AssetsUsageGetResponse implements Model
     private ?array $decoded = null;
 
     /**
-     * @param list<AssetsUsageGetResponseBlanksItem> $blanks Every blank mockup photo the asset is.
+     * @param list<AssetsUsageGetResponseBlanksItem> $blanks Every blank that holds the asset: once per photo of it the asset is, else once.
      * @param list<AssetsUsageGetResponseDesignsItem> $designs Every committed design that names the asset and has no order yet: it keeps the picture as an order does.
      * @param list<AssetsUsageGetResponseKeptForItem> $keptFor Every earlier published version that names the asset. They keep it stored, but do not refuse a delete: an asset only these name is archived out of the library instead.
      * @param bool $logo Whether the asset is the workspace logo.

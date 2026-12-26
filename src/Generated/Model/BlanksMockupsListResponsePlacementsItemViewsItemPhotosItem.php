@@ -25,11 +25,13 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
      * @param int|null $height The photo's height in pixels; null when `width` is.
      * @param string $id The photo's id: the `mockupId` a render names.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount|null $mount What the designer mounts this mockup with, as one of `mockups` with its view's `label`. Null when the photo has not finished uploading, its size is not known, or its view has no print area marked.
-     * @param list<string> $variantRefs The refs of the blank's variants the photo shows, so a designer picks a view's photo of the variant chosen. Empty when it names none: on a blank with no Color axis a photo shows every variant.
+     * @param list<string> $variantRefs The refs of the blank's variants the photo shows, so a designer picks a view's photo of the variant chosen, retired variants among them. A photo that shows no value in particular shows every variant no other photo of the view shows, of those the view is shown on (`variantRefs`).
      * @param int|null $width The photo's width in pixels, so a host reserves the preview's shape before it loads; null while the photo has not finished uploading or its size is not known.
-     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGeneratedDraw|null $generatedDraw On a photo of a generated view, how a design is drawn on it: the renderer's job and its pictures. A designer that draws it draws what the store's picture of the same variant shows. Absent on any other view, and while the view has no print area for the placement.
-     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene|null $photoScene On a view showing a setting, this photo's own picture and files: the product of the variants it names, drawn into the setting, with the print window of their own print area. A photo carrying it has no `mount`: it is drawn through these alone. Absent on every other photo.
-     * @param array<string, string>|null $row The option values a scene's photo is limited to, by option name: it shows only the variants in `variantRefs`, and no other variant has a photo on this view. Absent on a photo limited to none.
+     * @param list<string>|null $garment The colours (`#rrggbb`, two for a heather) of the colour the photo shows, as its swatch draws them: a print's ink is drawn on them, with white laid under it for a print method that lays white (DTG, screen), on any garment but a white one. Null when the photo shows a colour that has no swatch: its garment is then read from the photo. Absent when the photo shows no colour in particular: it then shows the colour of the variant drawn on it (`garments`).
+     * @param string|null $maskUrl The photo's own mask of the placement, its size, opened with no key: drawn through in place of the view's `maskUrl` on this photo. Absent, the view's.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx|null $rectPx Where the print lies on this photo, placed by a `piece` of the photo's own surface map (`uvPassUrls`): the box the piece spans on it, null where it marks none. Absent, `mount.placementRectPx`, the view's.
+     * @param array<string, string>|null $row The option values a photo is limited to, by option name: it shows only the variants in `variantRefs`, and no other variant has a photo on this view. Absent on a photo limited to none.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls|null $uvPassUrls The passes of the photo's own surface map, where it holds one that is not the view's (a colour's photo generated or replaced on its own): a print placed by a `piece` is read through these on this photo, in the box its piece spans on this map (the photo's `rectPx` on a view of one placement, its `regions[].rectPx` on a view of several). Absent, the view's `uvPassUrls`. A photo whose own map has a pass with no bytes is left out.
      */
     public function __construct(
         public readonly ?int $height,
@@ -38,9 +40,11 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
         public readonly string $thumbnailUrl,
         public readonly array $variantRefs,
         public readonly ?int $width,
-        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGeneratedDraw $generatedDraw = null,
-        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene $photoScene = null,
+        public readonly ?array $garment = null,
+        public readonly ?string $maskUrl = null,
+        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx $rectPx = null,
         public readonly ?array $row = null,
+        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls $uvPassUrls = null,
     ) {}
 
     /**
@@ -76,13 +80,27 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
                 $path . '.width',
                 static fn(mixed $v, string $p): int => Decode::int($v, $p),
             ),
-            generatedDraw: array_key_exists('generatedDraw', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGeneratedDraw::fromArray(Decode::object($data['generatedDraw'], $path . '.generatedDraw'), $path . '.generatedDraw') : null,
-            photoScene: array_key_exists('photoScene', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemPhotoScene::fromArray(Decode::object($data['photoScene'], $path . '.photoScene'), $path . '.photoScene') : null,
+            garment: array_key_exists('garment', $data) ? Decode::nullable(
+                $data['garment'],
+                $path . '.garment',
+                static fn(mixed $v, string $p): array => Decode::list(
+                    $v,
+                    $p,
+                    static fn(mixed $v, string $p): string => Decode::string($v, $p),
+                ),
+            ) : null,
+            maskUrl: array_key_exists('maskUrl', $data) ? Decode::string($data['maskUrl'], $path . '.maskUrl') : null,
+            rectPx: array_key_exists('rectPx', $data) ? Decode::nullable(
+                $data['rectPx'],
+                $path . '.rectPx',
+                static fn(mixed $v, string $p): BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx => BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             row: array_key_exists('row', $data) ? Decode::map(
                 $data['row'],
                 $path . '.row',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ) : null,
+            uvPassUrls: array_key_exists('uvPassUrls', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls::fromArray(Decode::object($data['uvPassUrls'], $path . '.uvPassUrls'), $path . '.uvPassUrls') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -108,14 +126,20 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
         $data['thumbnailUrl'] = $this->thumbnailUrl;
         $data['variantRefs'] = $this->variantRefs;
         $data['width'] = $this->width;
-        if ($this->generatedDraw !== null) {
-            $data['generatedDraw'] = Encode::model($this->generatedDraw);
+        if ($this->garment !== null) {
+            $data['garment'] = $this->garment;
         }
-        if ($this->photoScene !== null) {
-            $data['photoScene'] = Encode::model($this->photoScene);
+        if ($this->maskUrl !== null) {
+            $data['maskUrl'] = $this->maskUrl;
+        }
+        if ($this->rectPx !== null) {
+            $data['rectPx'] = Encode::model($this->rectPx);
         }
         if ($this->row !== null) {
             $data['row'] = Encode::object($this->row);
+        }
+        if ($this->uvPassUrls !== null) {
+            $data['uvPassUrls'] = Encode::model($this->uvPassUrls);
         }
         return $data;
     }

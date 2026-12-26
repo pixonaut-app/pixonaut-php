@@ -27,6 +27,8 @@ final class PixelConversationGetResponseConversationCardsValue implements Model
      * @param PixelConversationGetResponseConversationCardsValueChange|null $change
      * @param PixelConversationGetResponseConversationCardsValueCurrent|null $current
      * @param PixelConversationGetResponseConversationCardsValueEstimate|null $estimate
+     * @param PixelConversationGetResponseConversationCardsValueNotReady|null $notReady
+     * @param string|null $photoRequestId
      * @param list<PixelConversationGetResponseConversationCardsValuePicturesItem>|null $pictures
      * @param string|null $refusedWith
      * @param string|null $runId
@@ -45,6 +47,8 @@ final class PixelConversationGetResponseConversationCardsValue implements Model
         public readonly ?PixelConversationGetResponseConversationCardsValueCurrent $current = null,
         public readonly ?PixelConversationGetResponseConversationCardsValueEstimate $estimate = null,
         public readonly mixed $input = null,
+        public readonly ?PixelConversationGetResponseConversationCardsValueNotReady $notReady = null,
+        public readonly ?string $photoRequestId = null,
         public readonly ?array $pictures = null,
         public readonly ?string $refusedWith = null,
         public readonly ?string $runId = null,
@@ -74,6 +78,8 @@ final class PixelConversationGetResponseConversationCardsValue implements Model
             current: array_key_exists('current', $data) ? PixelConversationGetResponseConversationCardsValueCurrent::fromArray(Decode::object($data['current'], $path . '.current'), $path . '.current') : null,
             estimate: array_key_exists('estimate', $data) ? PixelConversationGetResponseConversationCardsValueEstimate::fromArray(Decode::object($data['estimate'], $path . '.estimate'), $path . '.estimate') : null,
             input: array_key_exists('input', $data) ? $data['input'] : null,
+            notReady: array_key_exists('notReady', $data) ? PixelConversationGetResponseConversationCardsValueNotReady::fromArray(Decode::object($data['notReady'], $path . '.notReady'), $path . '.notReady') : null,
+            photoRequestId: array_key_exists('photoRequestId', $data) ? Decode::string($data['photoRequestId'], $path . '.photoRequestId') : null,
             pictures: array_key_exists('pictures', $data) ? Decode::list(
                 $data['pictures'],
                 $path . '.pictures',
@@ -132,6 +138,12 @@ final class PixelConversationGetResponseConversationCardsValue implements Model
         }
         if ($this->input !== null) {
             $data['input'] = $this->input;
+        }
+        if ($this->notReady !== null) {
+            $data['notReady'] = Encode::model($this->notReady);
+        }
+        if ($this->photoRequestId !== null) {
+            $data['photoRequestId'] = $this->photoRequestId;
         }
         if ($this->pictures !== null) {
             $data['pictures'] = array_map(

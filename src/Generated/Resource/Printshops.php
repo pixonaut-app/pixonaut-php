@@ -7,9 +7,6 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated\Resource;
 
 use Pixonaut\Sdk\Exception\ApiException;
-use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsImportBlankRequest;
-use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsImportBlankResponse200;
-use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsImportBlankResponse202;
 use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsListResponse;
 use Pixonaut\Sdk\Generated\Model\PrintshopConnectionsListResponse;
 use Pixonaut\Sdk\Generated\Model\PrintshopConnectionsListResponseOption1;
@@ -29,7 +26,6 @@ final class Printshops
      */
     public const OPERATIONS = [
         'listCatalogueProducts' => 'printshopCatalogueProducts.list',
-        'importCatalogueProduct' => 'printshopCatalogueProducts.importBlank',
         'listConnections' => 'printshopConnections.list',
     ];
 
@@ -67,36 +63,6 @@ final class Printshops
         return $result->decode(
             static fn(mixed $json): PrintshopCatalogueProductsListResponse => PrintshopCatalogueProductsListResponse::fromArray(Decode::object($json, '$'), '$'),
         );
-    }
-
-    /**
-     * Import a catalogue product as a blank.
-     *
-     * `POST /v1/printshop-catalogue-products/{productId}/blank`
-     *
-     * @param string $productId
-     * @param string $connectionId
-     * @param PrintshopCatalogueProductsImportBlankRequest|null $body
-     *
-     * @throws ApiException When Pixonaut refuses the request (documented: `connection_not_found`, `db_error`, `duplicate_name`, `feature_disabled`, `forbidden`, `import_failed`, `invalid_input`, `lock_timeout`, `lookup_failed`, `no_credentials`, `no_printable_placement`, `no_printshop_photos`, `origin_forbidden`, `payload_too_large`, `sandbox_tenant`, `scene_not_found`, `scene_retired`, `scene_row_invalid`, `scene_view_repeated`, `stock_item_covers_no_placement`, `stock_item_not_found`, `unauthorized`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
-     */
-    public function importCatalogueProduct(string $productId, string $connectionId, ?PrintshopCatalogueProductsImportBlankRequest $body = null): PrintshopCatalogueProductsImportBlankResponse200|PrintshopCatalogueProductsImportBlankResponse202
-    {
-        $result = $this->pixonaut->call(
-            'printshopCatalogueProducts.importBlank',
-            path: ['productId' => $productId],
-            query: ['connectionId' => $connectionId],
-            body: $body?->toArray(),
-        );
-        return match ($result->status) {
-            200 => $result->decode(
-                static fn(mixed $json): PrintshopCatalogueProductsImportBlankResponse200 => PrintshopCatalogueProductsImportBlankResponse200::fromArray(Decode::object($json, '$'), '$'),
-            ),
-            202 => $result->decode(
-                static fn(mixed $json): PrintshopCatalogueProductsImportBlankResponse202 => PrintshopCatalogueProductsImportBlankResponse202::fromArray(Decode::object($json, '$'), '$'),
-            ),
-            default => throw $result->unexpected(),
-        };
     }
 
     /**

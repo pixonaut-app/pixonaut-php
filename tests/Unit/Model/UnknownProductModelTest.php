@@ -8,9 +8,6 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModel;
 use Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModel;
-use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsImportBlankResponse200BlankProductModelsItemModel;
-use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsImportBlankResponse202BlankProductModelsItemModel;
-use Pixonaut\Sdk\Generated\Model\ScenesListResponseStockItemsItemModel;
 use Pixonaut\Sdk\Model\Model;
 use Pixonaut\Sdk\Model\UnknownVariant;
 
@@ -30,9 +27,6 @@ final class UnknownProductModelTest extends TestCase
         return [
             'one blank' => [BlanksGetResponseProductModelsItemModel::decode(...)],
             'a list of blanks' => [BlanksListResponseBlanksItemProductModelsItemModel::decode(...)],
-            'an imported blank' => [PrintshopCatalogueProductsImportBlankResponse200BlankProductModelsItemModel::decode(...)],
-            'a blank being imported' => [PrintshopCatalogueProductsImportBlankResponse202BlankProductModelsItemModel::decode(...)],
-            'a stock item' => [ScenesListResponseStockItemsItemModel::decode(...)],
         ];
     }
 

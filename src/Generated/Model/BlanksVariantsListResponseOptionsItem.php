@@ -26,7 +26,7 @@ final class BlanksVariantsListResponseOptionsItem implements Model
      * @param array<string, string> $tones Whether a product in each value is light or dark, by value: the tone set on its appearance, else its colour fill's, else light. Every value of `values` is named. On a variant of a dark value a template's on-dark values are used.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksVariantsListResponseOptionsItemTonesValue}.
      * @param list<string> $values
-     * @param array<string, string>|null $textures The texture a stock photo's dye paints each value in, in place of its colour, by value: only the values that have one. Absent when none has one.
+     * @param array<string, string>|null $textures The texture of each value's finish, by value: only the values that have one. Absent when none has one.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksVariantsListResponseOptionsItemTexturesValue}.
      */
     public function __construct(

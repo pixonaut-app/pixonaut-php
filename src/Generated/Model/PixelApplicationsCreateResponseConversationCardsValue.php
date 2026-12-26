@@ -27,6 +27,8 @@ final class PixelApplicationsCreateResponseConversationCardsValue implements Mod
      * @param PixelApplicationsCreateResponseConversationCardsValueChange|null $change
      * @param PixelApplicationsCreateResponseConversationCardsValueCurrent|null $current
      * @param PixelApplicationsCreateResponseConversationCardsValueEstimate|null $estimate
+     * @param PixelApplicationsCreateResponseConversationCardsValueNotReady|null $notReady
+     * @param string|null $photoRequestId
      * @param list<PixelApplicationsCreateResponseConversationCardsValuePicturesItem>|null $pictures
      * @param string|null $refusedWith
      * @param string|null $runId
@@ -45,6 +47,8 @@ final class PixelApplicationsCreateResponseConversationCardsValue implements Mod
         public readonly ?PixelApplicationsCreateResponseConversationCardsValueCurrent $current = null,
         public readonly ?PixelApplicationsCreateResponseConversationCardsValueEstimate $estimate = null,
         public readonly mixed $input = null,
+        public readonly ?PixelApplicationsCreateResponseConversationCardsValueNotReady $notReady = null,
+        public readonly ?string $photoRequestId = null,
         public readonly ?array $pictures = null,
         public readonly ?string $refusedWith = null,
         public readonly ?string $runId = null,
@@ -74,6 +78,8 @@ final class PixelApplicationsCreateResponseConversationCardsValue implements Mod
             current: array_key_exists('current', $data) ? PixelApplicationsCreateResponseConversationCardsValueCurrent::fromArray(Decode::object($data['current'], $path . '.current'), $path . '.current') : null,
             estimate: array_key_exists('estimate', $data) ? PixelApplicationsCreateResponseConversationCardsValueEstimate::fromArray(Decode::object($data['estimate'], $path . '.estimate'), $path . '.estimate') : null,
             input: array_key_exists('input', $data) ? $data['input'] : null,
+            notReady: array_key_exists('notReady', $data) ? PixelApplicationsCreateResponseConversationCardsValueNotReady::fromArray(Decode::object($data['notReady'], $path . '.notReady'), $path . '.notReady') : null,
+            photoRequestId: array_key_exists('photoRequestId', $data) ? Decode::string($data['photoRequestId'], $path . '.photoRequestId') : null,
             pictures: array_key_exists('pictures', $data) ? Decode::list(
                 $data['pictures'],
                 $path . '.pictures',
@@ -132,6 +138,12 @@ final class PixelApplicationsCreateResponseConversationCardsValue implements Mod
         }
         if ($this->input !== null) {
             $data['input'] = $this->input;
+        }
+        if ($this->notReady !== null) {
+            $data['notReady'] = Encode::model($this->notReady);
+        }
+        if ($this->photoRequestId !== null) {
+            $data['photoRequestId'] = $this->photoRequestId;
         }
         if ($this->pictures !== null) {
             $data['pictures'] = array_map(

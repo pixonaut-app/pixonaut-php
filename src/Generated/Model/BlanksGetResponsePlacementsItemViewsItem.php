@@ -26,29 +26,19 @@ final class BlanksGetResponsePlacementsItemViewsItem implements Model
      * @param string $label What it is called, such as Flat or On model; unique among its placement's views of its kind, the printshop's or the merchant's, ignoring case.
      * @param BlanksGetResponsePlacementsItemViewsItemPhotoSizePx|null $photoSizePx Its photos' pixel size, unless one has its own; null with no photo.
      * @param list<BlanksGetResponsePlacementsItemViewsItemPhotosItem> $photos The view's product photos.
-     * @param BlanksGetResponsePlacementsItemViewsItemPlacementRectPx|null $placementRectPx Where the print area sits on its photos, unless one has its own, in the original photo's pixels; null until marked.
+     * @param BlanksGetResponsePlacementsItemViewsItemPlacementRectPx|null $placementRectPx Where the print area sits on its photos, unless one has its own, in the original photo's pixels; null until marked, and in a list of blanks for a print placed by a map's piece.
      * @param bool|null $fromPrintshop True on a view a printshop-bound blank took from its printshop: its photo size and print area are the printshop's, not changed by hand. Absent on the workspace's own; sending it is ignored.
-     * @param list<BlanksGetResponsePlacementsItemViewsItemLayersItem>|null $layers On a generated view, the layers drawn over its plate. Read only.
      * @param BlanksGetResponsePlacementsItemViewsItemLocalizedLabels|null $localizedLabels What it is called per customer-facing language, by code; a language left out reads `label`. No two views of its placement and kind read the same in one language, ignoring case.
-     * @param bool|null $marksFrame On a scene's view, whether its picture marks a frame round the print, which a variant's frame paints. A view that marks none is painted in the variant's colour, whatever frame it has. Absent, a variant's frame is painted as it always was.
      * @param string|null $maskAssetId A library asset of the view's photo size: where it is light the print shows, where it is dark the print is hidden, as behind a sleeve or a fold. Absent hides nothing.
      * @param BlanksGetResponsePlacementsItemViewsItemMesh|null $mesh Control points the print is laid through or, marked cut, cut to: rows from its top edge, points from its left, as [x, y] in the photo's original pixels; 2 to 33 along each side. Absent, the print is laid in the rect.
      * @param string|null $partnerStyleKey The printshop's own key for the view's photo style, such as a model or lifestyle style; absent on a view made by hand or imported with the product.
-     * @param list<BlanksGetResponsePlacementsItemViewsItemPhotoStatesItem>|null $photoStates On a generated view, where each colour photo stands, one per colour row, a colour with no photo yet among them. Read only.
      * @param int|null $piece A pattern piece of the view's UV pass, 1 to 253: the region's print is read through the pixels the pass marks with it, in place of a mesh.
-     * @param int|null $position The view's place in the blank's one list of views and scenes, from 0. The first with a photo is the blank's picture. Read only.
-     * @param BlanksGetResponsePlacementsItemViewsItemPrintAreaLook|null $printAreaLook Why the view's print area is held for a look: none could be found on its photo (`product-not-found`, `print-area-not-found`, `frame-parts-not-found`, `maps-not-made`), or one was placed that a person should check (`straight-wall`). A view with no area shows no design anywhere until the merchant draws it, fits it again or has it tried again. Read only.
-     * @param int|null $printAreaTriesLeft On a generated view, how many more times its print area may be looked for again on this photo, free. A redraw refunded for finding no print area spends one of the same tries. Read only.
+     * @param int|null $position The view's place in the blank's one list of views, from 0. The first with a photo is the blank's picture. Read only.
      * @param BlanksGetResponsePlacementsItemViewsItemPrintWindowMm|null $printWindowMm The part of the region's piece its print covers, in millimetres on the piece's unwrapped surface from its top-left corner, such as a square on a cup's side: the print fills it at the window's size, the product plain outside it. It lies inside its piece, whose size the view must give. Absent, the whole piece.
-     * @param string|null $sceneId The scene this view shows. A scene's view is built from the blank's chosen scenes and is read only.
-     * @param int|null $scenePosition On a scene's view, its `position`, for a reader that orders scenes by it.
-     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
+     * @param string|null $source Where the view's photos come from: `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksGetResponsePlacementsItemViewsItemSource}.
      * @param BlanksGetResponsePlacementsItemViewsItemSourceWindowMm|null $sourceWindowMm The piece of the placement's print the region shows, in millimetres from the print's top-left corner, such as a roll's window; clamped to the print when the print is smaller. Absent, the region shows the whole print at the size of the render's variant.
-     * @param bool|null $takesDye On a scene's view, whether a variant's colour recolours it. One that takes none shows only the variants of its colour.
-     * @param BlanksGetResponsePlacementsItemViewsItemUvPasses|null $uvPasses The maps the view was rendered with from a 3D model of the product, each the view's photo size; a region naming a piece is drawn through them. Absent, regions are laid in their rect or mesh.
-     * @param string|null $webPhotoAssetId On a scene's view, the photo a browser shows: the lighter file of the same picture.
-     * @param BlanksGetResponsePlacementsItemViewsItemZoomTier|null $zoomTier On a scene's view read at its preview tier, its files at the zoom tier.
+     * @param list<string>|null $variantRefs The variants the view is shown on, where it is shown on only some of them, such as a photo taken per size: a variant it does not list has no picture of the view, neither its own photo nor another's in its place. Views of one label and placement whose variantRefs share none are one view, one photo per size say: count them once. Absent on a view shown on every variant. Read only.
      */
     public function __construct(
         public readonly string $id,
@@ -57,26 +47,16 @@ final class BlanksGetResponsePlacementsItemViewsItem implements Model
         public readonly array $photos,
         public readonly ?BlanksGetResponsePlacementsItemViewsItemPlacementRectPx $placementRectPx,
         public readonly ?bool $fromPrintshop = null,
-        public readonly ?array $layers = null,
         public readonly ?BlanksGetResponsePlacementsItemViewsItemLocalizedLabels $localizedLabels = null,
-        public readonly ?bool $marksFrame = null,
         public readonly ?string $maskAssetId = null,
         public readonly ?BlanksGetResponsePlacementsItemViewsItemMesh $mesh = null,
         public readonly ?string $partnerStyleKey = null,
-        public readonly ?array $photoStates = null,
         public readonly ?int $piece = null,
         public readonly ?int $position = null,
-        public readonly ?BlanksGetResponsePlacementsItemViewsItemPrintAreaLook $printAreaLook = null,
-        public readonly ?int $printAreaTriesLeft = null,
         public readonly ?BlanksGetResponsePlacementsItemViewsItemPrintWindowMm $printWindowMm = null,
-        public readonly ?string $sceneId = null,
-        public readonly ?int $scenePosition = null,
         public readonly ?string $source = null,
         public readonly ?BlanksGetResponsePlacementsItemViewsItemSourceWindowMm $sourceWindowMm = null,
-        public readonly ?bool $takesDye = null,
-        public readonly ?BlanksGetResponsePlacementsItemViewsItemUvPasses $uvPasses = null,
-        public readonly ?string $webPhotoAssetId = null,
-        public readonly ?BlanksGetResponsePlacementsItemViewsItemZoomTier $zoomTier = null,
+        public readonly ?array $variantRefs = null,
     ) {}
 
     /**
@@ -108,34 +88,20 @@ final class BlanksGetResponsePlacementsItemViewsItem implements Model
                 static fn(mixed $v, string $p): BlanksGetResponsePlacementsItemViewsItemPlacementRectPx => BlanksGetResponsePlacementsItemViewsItemPlacementRectPx::fromArray(Decode::object($v, $p), $p),
             ),
             fromPrintshop: array_key_exists('fromPrintshop', $data) ? Decode::bool($data['fromPrintshop'], $path . '.fromPrintshop') : null,
-            layers: array_key_exists('layers', $data) ? Decode::list(
-                $data['layers'],
-                $path . '.layers',
-                static fn(mixed $v, string $p): BlanksGetResponsePlacementsItemViewsItemLayersItem => BlanksGetResponsePlacementsItemViewsItemLayersItem::fromArray(Decode::object($v, $p), $p),
-            ) : null,
             localizedLabels: array_key_exists('localizedLabels', $data) ? BlanksGetResponsePlacementsItemViewsItemLocalizedLabels::fromArray(Decode::object($data['localizedLabels'], $path . '.localizedLabels'), $path . '.localizedLabels') : null,
-            marksFrame: array_key_exists('marksFrame', $data) ? Decode::bool($data['marksFrame'], $path . '.marksFrame') : null,
             maskAssetId: array_key_exists('maskAssetId', $data) ? Decode::string($data['maskAssetId'], $path . '.maskAssetId') : null,
             mesh: array_key_exists('mesh', $data) ? BlanksGetResponsePlacementsItemViewsItemMesh::fromArray(Decode::object($data['mesh'], $path . '.mesh'), $path . '.mesh') : null,
             partnerStyleKey: array_key_exists('partnerStyleKey', $data) ? Decode::string($data['partnerStyleKey'], $path . '.partnerStyleKey') : null,
-            photoStates: array_key_exists('photoStates', $data) ? Decode::list(
-                $data['photoStates'],
-                $path . '.photoStates',
-                static fn(mixed $v, string $p): BlanksGetResponsePlacementsItemViewsItemPhotoStatesItem => BlanksGetResponsePlacementsItemViewsItemPhotoStatesItem::fromArray(Decode::object($v, $p), $p),
-            ) : null,
             piece: array_key_exists('piece', $data) ? Decode::int($data['piece'], $path . '.piece') : null,
             position: array_key_exists('position', $data) ? Decode::int($data['position'], $path . '.position') : null,
-            printAreaLook: array_key_exists('printAreaLook', $data) ? BlanksGetResponsePlacementsItemViewsItemPrintAreaLook::fromArray(Decode::object($data['printAreaLook'], $path . '.printAreaLook'), $path . '.printAreaLook') : null,
-            printAreaTriesLeft: array_key_exists('printAreaTriesLeft', $data) ? Decode::int($data['printAreaTriesLeft'], $path . '.printAreaTriesLeft') : null,
             printWindowMm: array_key_exists('printWindowMm', $data) ? BlanksGetResponsePlacementsItemViewsItemPrintWindowMm::fromArray(Decode::object($data['printWindowMm'], $path . '.printWindowMm'), $path . '.printWindowMm') : null,
-            sceneId: array_key_exists('sceneId', $data) ? Decode::string($data['sceneId'], $path . '.sceneId') : null,
-            scenePosition: array_key_exists('scenePosition', $data) ? Decode::int($data['scenePosition'], $path . '.scenePosition') : null,
             source: array_key_exists('source', $data) ? Decode::string($data['source'], $path . '.source') : null,
             sourceWindowMm: array_key_exists('sourceWindowMm', $data) ? BlanksGetResponsePlacementsItemViewsItemSourceWindowMm::fromArray(Decode::object($data['sourceWindowMm'], $path . '.sourceWindowMm'), $path . '.sourceWindowMm') : null,
-            takesDye: array_key_exists('takesDye', $data) ? Decode::bool($data['takesDye'], $path . '.takesDye') : null,
-            uvPasses: array_key_exists('uvPasses', $data) ? BlanksGetResponsePlacementsItemViewsItemUvPasses::fromArray(Decode::object($data['uvPasses'], $path . '.uvPasses'), $path . '.uvPasses') : null,
-            webPhotoAssetId: array_key_exists('webPhotoAssetId', $data) ? Decode::string($data['webPhotoAssetId'], $path . '.webPhotoAssetId') : null,
-            zoomTier: array_key_exists('zoomTier', $data) ? BlanksGetResponsePlacementsItemViewsItemZoomTier::fromArray(Decode::object($data['zoomTier'], $path . '.zoomTier'), $path . '.zoomTier') : null,
+            variantRefs: array_key_exists('variantRefs', $data) ? Decode::list(
+                $data['variantRefs'],
+                $path . '.variantRefs',
+                static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
         );
         $model->decoded = $data;
         return $model;
@@ -166,17 +132,8 @@ final class BlanksGetResponsePlacementsItemViewsItem implements Model
         if ($this->fromPrintshop !== null) {
             $data['fromPrintshop'] = $this->fromPrintshop;
         }
-        if ($this->layers !== null) {
-            $data['layers'] = array_map(
-                static fn(BlanksGetResponsePlacementsItemViewsItemLayersItem $v): mixed => Encode::model($v),
-                $this->layers,
-            );
-        }
         if ($this->localizedLabels !== null) {
             $data['localizedLabels'] = Encode::model($this->localizedLabels);
-        }
-        if ($this->marksFrame !== null) {
-            $data['marksFrame'] = $this->marksFrame;
         }
         if ($this->maskAssetId !== null) {
             $data['maskAssetId'] = $this->maskAssetId;
@@ -187,32 +144,14 @@ final class BlanksGetResponsePlacementsItemViewsItem implements Model
         if ($this->partnerStyleKey !== null) {
             $data['partnerStyleKey'] = $this->partnerStyleKey;
         }
-        if ($this->photoStates !== null) {
-            $data['photoStates'] = array_map(
-                static fn(BlanksGetResponsePlacementsItemViewsItemPhotoStatesItem $v): mixed => Encode::model($v),
-                $this->photoStates,
-            );
-        }
         if ($this->piece !== null) {
             $data['piece'] = $this->piece;
         }
         if ($this->position !== null) {
             $data['position'] = $this->position;
         }
-        if ($this->printAreaLook !== null) {
-            $data['printAreaLook'] = Encode::model($this->printAreaLook);
-        }
-        if ($this->printAreaTriesLeft !== null) {
-            $data['printAreaTriesLeft'] = $this->printAreaTriesLeft;
-        }
         if ($this->printWindowMm !== null) {
             $data['printWindowMm'] = Encode::model($this->printWindowMm);
-        }
-        if ($this->sceneId !== null) {
-            $data['sceneId'] = $this->sceneId;
-        }
-        if ($this->scenePosition !== null) {
-            $data['scenePosition'] = $this->scenePosition;
         }
         if ($this->source !== null) {
             $data['source'] = $this->source;
@@ -220,17 +159,8 @@ final class BlanksGetResponsePlacementsItemViewsItem implements Model
         if ($this->sourceWindowMm !== null) {
             $data['sourceWindowMm'] = Encode::model($this->sourceWindowMm);
         }
-        if ($this->takesDye !== null) {
-            $data['takesDye'] = $this->takesDye;
-        }
-        if ($this->uvPasses !== null) {
-            $data['uvPasses'] = Encode::model($this->uvPasses);
-        }
-        if ($this->webPhotoAssetId !== null) {
-            $data['webPhotoAssetId'] = $this->webPhotoAssetId;
-        }
-        if ($this->zoomTier !== null) {
-            $data['zoomTier'] = Encode::model($this->zoomTier);
+        if ($this->variantRefs !== null) {
+            $data['variantRefs'] = $this->variantRefs;
         }
         return $data;
     }

@@ -224,9 +224,9 @@ final class Templates
      * @param string $id A template id, `baseId@version`.
      * @param string|null $blankId
      * @param string|null $placementId
-     * @param int|null $pageCount The item's page count, on a blank with a placement printed as pages: a placement whose area changes with it, such as a photo book's cover, is answered at that count.
+     * @param int|null $pageCount The item's page count, on a blank with a placement printed as pages. A print area that changes with it, such as a photo book's cover, is read at the band holding it; one no band holds has no print area there, refused `unknown_placement`. Absent, such an area is read at its widest band.
      *
-     * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `not_found`, `origin_forbidden`, `print_box_unavailable`, `rate_limited`, `unauthorized`, `unknown_placement`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
+     * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `not_found`, `origin_forbidden`, `print_area_unsized`, `print_box_unavailable`, `rate_limited`, `unauthorized`, `unknown_placement`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
      */
     public function getConstraints(string $id, ?string $blankId = null, ?string $placementId = null, ?int $pageCount = null): TemplatesConstraintsGetResponse
     {
@@ -271,14 +271,16 @@ final class Templates
      *
      * @param string $id A template id, `baseId@version`.
      * @param TemplatesPrintSizeValidateRequestOption1|TemplatesPrintSizeValidateRequestOption2 $body
+     * @param int|null $pageCount The item's page count, on a blank with a placement printed as pages. A print area that changes with it, such as a photo book's cover, is read at the band holding it; one no band holds has no print area there, refused `unknown_placement`. Absent, such an area is read at its widest band.
      *
-     * @throws ApiException When Pixonaut refuses the request (documented: `bad_json`, `db_error`, `feature_disabled`, `forbidden`, `invalid_body`, `not_found`, `origin_forbidden`, `payload_too_large`, `rate_limited`, `unauthorized`, `unknown_placement`, `variant_not_of_blank`, `variant_row_invalid`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
+     * @throws ApiException When Pixonaut refuses the request (documented: `bad_json`, `db_error`, `feature_disabled`, `forbidden`, `invalid_body`, `invalid_query`, `not_found`, `origin_forbidden`, `payload_too_large`, `print_area_unsized`, `rate_limited`, `unauthorized`, `unknown_placement`, `variant_not_of_blank`, `variant_row_invalid`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
      */
-    public function validatePrintSize(string $id, TemplatesPrintSizeValidateRequestOption1|TemplatesPrintSizeValidateRequestOption2 $body): TemplatesPrintSizeValidateResponseFalse|TemplatesPrintSizeValidateResponseTrue|TemplatesPrintSizeValidateResponseOption3
+    public function validatePrintSize(string $id, TemplatesPrintSizeValidateRequestOption1|TemplatesPrintSizeValidateRequestOption2 $body, ?int $pageCount = null): TemplatesPrintSizeValidateResponseFalse|TemplatesPrintSizeValidateResponseTrue|TemplatesPrintSizeValidateResponseOption3
     {
         $result = $this->pixonaut->call(
             'templates.printSize.validate',
             path: ['id' => $id],
+            query: ['pageCount' => $pageCount],
             body: $body->toArray(),
         );
         return $result->decode(
