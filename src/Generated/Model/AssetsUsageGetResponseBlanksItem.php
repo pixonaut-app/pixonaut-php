@@ -21,9 +21,9 @@ final class AssetsUsageGetResponseBlanksItem implements Model
     private ?array $decoded = null;
 
     /**
-     * @param string|null $mockupId
-     * @param string|null $photo The mockup photo's label, such as the colour it shows.
-     * @param string|null $placementId
+     * @param string|null $mockupId The blank's photo the asset is, or null for another of its pictures: a mask, a light, a map, a value's picture, a reference or a photo still being generated.
+     * @param string|null $photo The label of the view the photo is on, such as Front.
+     * @param string|null $placementId Always null: a blank has no placements. Kept for readers that name it.
      */
     public function __construct(
         public readonly string $blankId,

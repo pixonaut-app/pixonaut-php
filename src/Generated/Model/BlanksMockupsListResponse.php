@@ -22,10 +22,16 @@ final class BlanksMockupsListResponse implements Model
     private ?array $decoded = null;
 
     /**
+     * @param bool $cloth Whether the item is cloth, such as a t-shirt or a bag: a print on it is lit as cloth, its folds and weave apart from the photo's broad light, as Pixonaut's own pictures light it.
+     * @param array<string, list<string>> $garments The colours (`#rrggbb`, two for a heather) of each variant's colour, by variant ref, as its swatch draws them: a photo that shows no colour in particular (`garment` absent) shows these for the variant drawn on it. White is laid under a print's ink for a print method that lays white (DTG, screen), on any garment but a white one. A variant whose colour has no swatch is left out, and its photo read for the garment instead.
+     * @param bool $glazed Whether the item is glazed, such as a mug or a bottle: a print on it keeps its own colours whatever the print method, as Pixonaut's own pictures draw it. An item whose blank names no kind yet is drawn the same, its print readable rather than soaked into a dark item; one of a kind of cloth or paper is not glazed.
      * @param list<BlanksMockupsListResponsePlacementsItem> $placements
-     * @param list<BlanksMockupsListResponseViewsItem> $views The blank's views of several placements, in order: each region with its placement, rect, mesh, window and mask, and each photo with its variants and its looks per region.
+     * @param list<BlanksMockupsListResponseViewsItem> $views The blank's views of several placements, in order: each region with its placement, rect, mesh, window and mask, and each photo with its variants.
      */
     public function __construct(
+        public readonly bool $cloth,
+        public readonly array $garments,
+        public readonly bool $glazed,
         public readonly array $placements,
         public readonly array $views,
     ) {}
@@ -41,6 +47,17 @@ final class BlanksMockupsListResponse implements Model
     public static function fromArray(array $data, string $path = '$'): self
     {
         $model = new self(
+            cloth: Decode::bool(Decode::required($data, 'cloth', $path), $path . '.cloth'),
+            garments: Decode::map(
+                Decode::required($data, 'garments', $path),
+                $path . '.garments',
+                static fn(mixed $v, string $p): array => Decode::list(
+                    $v,
+                    $p,
+                    static fn(mixed $v, string $p): string => Decode::string($v, $p),
+                ),
+            ),
+            glazed: Decode::bool(Decode::required($data, 'glazed', $path), $path . '.glazed'),
             placements: Decode::list(
                 Decode::required($data, 'placements', $path),
                 $path . '.placements',
@@ -70,6 +87,9 @@ final class BlanksMockupsListResponse implements Model
     public function toArray(): array
     {
         $data = [];
+        $data['cloth'] = $this->cloth;
+        $data['garments'] = Encode::object($this->garments);
+        $data['glazed'] = $this->glazed;
         $data['placements'] = array_map(
             static fn(BlanksMockupsListResponsePlacementsItem $v): mixed => Encode::model($v),
             $this->placements,

@@ -23,23 +23,27 @@ final class BlanksMockupsListResponseViewsItemRegionsItem implements Model
 
     /**
      * @param string $placementId The placement whose print the region shows.
-     * @param BlanksMockupsListResponseViewsItemRegionsItemRectPx|null $rectPx Where the region's print sits on every photo, in the photo's original pixels; null while it is not marked, and on a view showing a setting, whose photos each say where under `photoScene`.
+     * @param BlanksMockupsListResponseViewsItemRegionsItemRectPx|null $rectPx Where the region's print sits on every photo, in the photo's original pixels: for a region printed through a `piece` of the surface map, the box the piece spans on the map. Null while it is not marked, or its piece is not on the map or the map cannot be read.
      * @param string|null $maskUrl The region's mask, the view's photo size, opened with no key: where it is light the print shows, where it is dark the print is hidden. Absent hides nothing. Valid as long as a photo's `url`.
      * @param BlanksMockupsListResponseViewsItemRegionsItemMesh|null $mesh Control points the print is laid through or, marked cut, cut to: rows from its top edge, points from its left, as [x, y] in the photo's original pixels; 2 to 33 along each side. Absent, the print is laid in the rect.
+     * @param BlanksMockupsListResponseViewsItemRegionsItemOddPageWindowMm|null $oddPageWindowMm On a book lying open at a spread, the window of the spread's odd page, on the same piece: `printWindowMm` is then the even page's. A spread shows an even page and the odd page after it, so the first printed on both sides is pages 2 and 3. A reader that knows none of it draws the print in `printWindowMm` alone.
      * @param int|null $piece A pattern piece of the view's UV pass, 1 to 253: the region's print is read through the pixels the pass marks with it, in place of a mesh.
-     * @param BlanksMockupsListResponseViewsItemRegionsItemPieceSizeMm|null $pieceSizeMm The print size on the model of the piece the region's `printWindowMm` lies on, in mm. Present with a print window only.
+     * @param BlanksMockupsListResponseViewsItemRegionsItemPieceSizeMm|null $pieceSizeMm The print size on the product of the piece the region's `printWindowMm` lies on, in mm: the window is placed on it. Present with a print window only.
      * @param BlanksMockupsListResponseViewsItemRegionsItemPrintWindowMm|null $printWindowMm The part of the region's piece its print covers, in millimetres on the piece's unwrapped surface from its top-left corner, such as a square on a cup's side: the print fills it at the window's size, the product plain outside it. It lies inside its piece, whose size the view must give. Absent, the whole piece.
      * @param BlanksMockupsListResponseViewsItemRegionsItemSourceWindowMm|null $sourceWindowMm The piece of the placement's print the region shows, in millimetres from the print's top-left corner, such as a roll's window; clamped to the print when the print is smaller. Absent, the region shows the whole print at the size of the render's variant.
+     * @param BlanksMockupsListResponseViewsItemRegionsItemSpread|null $spread On a book lying open at a spread, where each of its two pages lies in the region's print, as shares of its width and height: the even page, then the odd page after it. Answered where the pages have no window of their own on a piece (`printWindowMm` and `oddPageWindowMm`): a region laid in a box or a mesh, or on a piece of no known size, and never with `oddPageWindowMm`. A reader that knows none of it draws one print across both pages.
      */
     public function __construct(
         public readonly string $placementId,
         public readonly ?BlanksMockupsListResponseViewsItemRegionsItemRectPx $rectPx,
         public readonly ?string $maskUrl = null,
         public readonly ?BlanksMockupsListResponseViewsItemRegionsItemMesh $mesh = null,
+        public readonly ?BlanksMockupsListResponseViewsItemRegionsItemOddPageWindowMm $oddPageWindowMm = null,
         public readonly ?int $piece = null,
         public readonly ?BlanksMockupsListResponseViewsItemRegionsItemPieceSizeMm $pieceSizeMm = null,
         public readonly ?BlanksMockupsListResponseViewsItemRegionsItemPrintWindowMm $printWindowMm = null,
         public readonly ?BlanksMockupsListResponseViewsItemRegionsItemSourceWindowMm $sourceWindowMm = null,
+        public readonly ?BlanksMockupsListResponseViewsItemRegionsItemSpread $spread = null,
     ) {}
 
     /**
@@ -61,10 +65,12 @@ final class BlanksMockupsListResponseViewsItemRegionsItem implements Model
             ),
             maskUrl: array_key_exists('maskUrl', $data) ? Decode::string($data['maskUrl'], $path . '.maskUrl') : null,
             mesh: array_key_exists('mesh', $data) ? BlanksMockupsListResponseViewsItemRegionsItemMesh::fromArray(Decode::object($data['mesh'], $path . '.mesh'), $path . '.mesh') : null,
+            oddPageWindowMm: array_key_exists('oddPageWindowMm', $data) ? BlanksMockupsListResponseViewsItemRegionsItemOddPageWindowMm::fromArray(Decode::object($data['oddPageWindowMm'], $path . '.oddPageWindowMm'), $path . '.oddPageWindowMm') : null,
             piece: array_key_exists('piece', $data) ? Decode::int($data['piece'], $path . '.piece') : null,
             pieceSizeMm: array_key_exists('pieceSizeMm', $data) ? BlanksMockupsListResponseViewsItemRegionsItemPieceSizeMm::fromArray(Decode::object($data['pieceSizeMm'], $path . '.pieceSizeMm'), $path . '.pieceSizeMm') : null,
             printWindowMm: array_key_exists('printWindowMm', $data) ? BlanksMockupsListResponseViewsItemRegionsItemPrintWindowMm::fromArray(Decode::object($data['printWindowMm'], $path . '.printWindowMm'), $path . '.printWindowMm') : null,
             sourceWindowMm: array_key_exists('sourceWindowMm', $data) ? BlanksMockupsListResponseViewsItemRegionsItemSourceWindowMm::fromArray(Decode::object($data['sourceWindowMm'], $path . '.sourceWindowMm'), $path . '.sourceWindowMm') : null,
+            spread: array_key_exists('spread', $data) ? BlanksMockupsListResponseViewsItemRegionsItemSpread::fromArray(Decode::object($data['spread'], $path . '.spread'), $path . '.spread') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -92,6 +98,9 @@ final class BlanksMockupsListResponseViewsItemRegionsItem implements Model
         if ($this->mesh !== null) {
             $data['mesh'] = Encode::model($this->mesh);
         }
+        if ($this->oddPageWindowMm !== null) {
+            $data['oddPageWindowMm'] = Encode::model($this->oddPageWindowMm);
+        }
         if ($this->piece !== null) {
             $data['piece'] = $this->piece;
         }
@@ -103,6 +112,9 @@ final class BlanksMockupsListResponseViewsItemRegionsItem implements Model
         }
         if ($this->sourceWindowMm !== null) {
             $data['sourceWindowMm'] = Encode::model($this->sourceWindowMm);
+        }
+        if ($this->spread !== null) {
+            $data['spread'] = Encode::model($this->spread);
         }
         return $data;
     }

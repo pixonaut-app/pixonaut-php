@@ -14,8 +14,8 @@ use stdClass;
 
 /**
  * A blank as the API answers it: no blank-wide `photoSource`, each view
- * saying its own `source` and `position`, one blank's `order` mixing stored
- * views and scenes, placements and print areas that fold, print areas with a
+ * saying its own `source` and `position`, one blank's `order` mixing the
+ * views of each source, placements and print areas that fold, print areas with a
  * shape. Every answer is one the spec allows (the fake checks it), and the SDK
  * reads it.
  */
@@ -29,12 +29,6 @@ final class BlankAnswersTest extends TestCase
 
     /** A print method no release names yet: the field stays a string. */
     private const UNKNOWN_PRINT_METHOD = 'foil-transfer';
-
-    /** The highest pattern piece the spec lets a UV pass mark. */
-    private const LAST_PIECE = 253;
-
-    /** The hash a folding box's flat layout is known by. */
-    private const FLAT_LAYOUT_KEY = '9f2c4e1a7b3d5f60';
 
     /** An outline in fractions of the print area, with one cut-out. */
     private const ROUNDED_SHAPE = 'M0.1 0C0 0 0 0.1 0 0.1V0.9C0 1 0.1 1 0.1 1H0.9C1 1 1 0.9 1 0.9V0.1C1 0 0.9 0 0.9 0Z M0.4 0.4H0.6V0.6H0.4Z';
@@ -51,7 +45,7 @@ final class BlankAnswersTest extends TestCase
         self::assertSame([], $client->fake()->violations());
         $blank = $blanks->blanks[0];
         self::assertArrayNotHasKey('photoSource', $blank->raw());
-        self::assertSame(['own', 'stock'], array_map(static fn(object $view): ?string => $view->source, $blank->placements[0]->views));
+        self::assertSame(['own', 'generated'], array_map(static fn(object $view): ?string => $view->source, $blank->placements[0]->views));
         self::assertSame([0, 1], array_map(static fn(object $view): ?int => $view->position, $blank->placements[0]->views));
         self::assertSame(self::UNKNOWN_PRINT_METHOD, $blank->placements[0]->printMethod);
         self::assertSame(20.0, $blank->placements[0]->foldMm);
@@ -64,7 +58,7 @@ final class BlankAnswersTest extends TestCase
         self::withPhotoSources($answer);
         $answer->order = [
             (object) ['source' => 'own', 'viewId' => 'view-front-flat'],
-            (object) ['source' => 'stock', 'sceneId' => 'scene_kitchen', 'row' => (object) ['Color' => 'White']],
+            (object) ['source' => 'generated', 'viewId' => 'view-front-generated'],
             (object) ['source' => 'catalogue', 'viewId' => 'view-front-model'],
         ];
         $client->fake()->answer('blanks.get', self::HTTP_OK, $answer);
@@ -74,7 +68,7 @@ final class BlankAnswersTest extends TestCase
         self::assertSame([], $client->fake()->violations());
         self::assertArrayNotHasKey('photoSource', $blank->raw());
         self::assertSame(
-            ['own', 'stock', 'catalogue'],
+            ['own', 'generated', 'catalogue'],
             array_map(static fn(object $entry): string => $entry->source, $blank->order ?? []),
         );
         self::assertSame(20.0, $blank->placements[0]->foldMm);
@@ -232,56 +226,13 @@ final class BlankAnswersTest extends TestCase
         self::assertSame([], $client->fake()->violations());
     }
 
-    public function testAViewRenderedFromAFoldingBoxsFlatLayoutIsRead(): void
-    {
-        $client = new ContractClient();
-        $answer = self::example('blanks.get');
-        self::withPhotoSources($answer);
-        $view = self::items(self::items($answer->placements)[0]->views)[0];
-        $view->uvPasses = (object) [
-            'fromFlatLayout' => (object) ['angle' => 'three_quarter', 'layoutKey' => self::FLAT_LAYOUT_KEY],
-            'multiplyAssetId' => 'asset_box_multiply',
-            'pieces' => [1, self::LAST_PIECE],
-            'screenAssetId' => 'asset_box_screen',
-            'uvAssetId' => 'asset_box_uv',
-        ];
-        $client->fake()->answer('blanks.get', self::HTTP_OK, $answer);
-
-        $blank = $client->pixonaut->blanks()->get('blank_tshirt');
-
-        self::assertSame([], $client->fake()->violations());
-        $uvPasses = $blank->placements[0]->views[0]->uvPasses;
-        self::assertSame('three_quarter', $uvPasses?->fromFlatLayout?->angle);
-        self::assertSame(self::FLAT_LAYOUT_KEY, $uvPasses->fromFlatLayout->layoutKey);
-        self::assertSame([1, self::LAST_PIECE], $uvPasses->pieces);
-        self::assertNull($blank->placements[0]->views[1]->uvPasses?->fromFlatLayout);
-    }
-
-    public function testAPieceBeyondTheLastAUvPassMarksIsNotAnAnswerTheSpecAllows(): void
-    {
-        $client = new ContractClient();
-        $answer = self::example('blanks.get');
-        $view = self::items(self::items($answer->placements)[0]->views)[0];
-        $view->uvPasses = (object) [
-            'multiplyAssetId' => 'asset_box_multiply',
-            'pieces' => [self::LAST_PIECE + 1],
-            'screenAssetId' => 'asset_box_screen',
-            'uvAssetId' => 'asset_box_uv',
-        ];
-        $client->fake()->answer('blanks.get', self::HTTP_OK, $answer);
-
-        $client->pixonaut->blanks()->get('blank_tshirt');
-
-        self::assertNotSame([], $client->fake()->violations());
-    }
-
     public function testMockupViewsEachWithTheirSourceAreRead(): void
     {
         $client = new ContractClient();
         $answer = self::example('blanks.mockups.list');
         $placement = self::items($answer->placements)[0];
         foreach (self::items($placement->views) as $position => $view) {
-            $view->source = $position === 0 ? 'stock' : 'own';
+            $view->source = $position === 0 ? 'generated' : 'own';
             $view->position = $position;
         }
         $placement->foldMm = 20;
@@ -290,23 +241,23 @@ final class BlankAnswersTest extends TestCase
         $mockups = $client->pixonaut->blanks()->listMockups('blank_tshirt');
 
         self::assertSame([], $client->fake()->violations());
-        self::assertSame('stock', $mockups->placements[0]->views[0]->source);
+        self::assertSame('generated', $mockups->placements[0]->views[0]->source);
     }
 
     /**
-     * `$blank` with a second view on its first placement, from a scene, and a
+     * `$blank` with a second, generated view on its first placement, and a
      * print area on that placement; the placement and the area fold, and the
      * placement prints by a method the SDK does not know.
      */
     private static function withPhotoSources(stdClass $blank): void
     {
-        unset($blank->photoSource, $blank->scenes);
+        unset($blank->photoSource);
         $placement = self::items($blank->placements)[0];
         $views = self::items($placement->views);
         $view = clone $views[0];
-        $view->id = 'view-kitchen';
-        $view->label = 'Kitchen';
-        $view->source = 'stock';
+        $view->id = 'view-generated';
+        $view->label = 'Generated';
+        $view->source = 'generated';
         $view->position = 1;
         $placement->views = [...$views, $view];
         $placement->foldMm = 20;

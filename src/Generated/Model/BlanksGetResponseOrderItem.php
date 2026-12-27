@@ -8,38 +8,62 @@ namespace Pixonaut\Sdk\Generated\Model;
 
 use Pixonaut\Sdk\Exception\UnexpectedResponse;
 use Pixonaut\Sdk\Model\Decode;
+use Pixonaut\Sdk\Model\Model;
 
 /**
  * Schema: `GET /v1/blanks/{id} answer 200: $.order[]`.
  */
-final class BlanksGetResponseOrderItem
+final class BlanksGetResponseOrderItem implements Model
 {
     /**
-     * Decodes the first variant the value matches, the most specific first.
-     *
-     * @param string $path Where the value is in the document, for the error.
-     *
-     * @return BlanksGetResponseOrderItemOption1|BlanksGetResponseOrderItemOption2
-     *
-     * @throws UnexpectedResponse When no variant matches, or a `oneOf` matches two.
+     * @var array<string, mixed>|null The object as decoded, unknown fields included.
      */
-    public static function decode(mixed $data, string $path = '$'): BlanksGetResponseOrderItemOption1|BlanksGetResponseOrderItemOption2
+    private ?array $decoded = null;
+
+    /**
+     * @param string $source `catalogue` for the printshop's photos, `own` for the merchant's, `generated` for a generated view's.
+     *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksGetResponseOrderItemSource}.
+     * @param string $viewId The stored view's id.
+     */
+    public function __construct(
+        public readonly string $source,
+        public readonly string $viewId,
+    ) {}
+
+    /**
+     * Decodes the object, checking every field this release knows.
+     *
+     * @param array<string, mixed> $data
+     * @param string $path Where the object is in the document, for the error.
+     *
+     * @throws UnexpectedResponse When a required field is missing or a field has the wrong type.
+     */
+    public static function fromArray(array $data, string $path = '$'): self
     {
-        return Decode::anyOf(
-            $data,
-            $path,
-            [
-                [
-                    static fn(mixed $v, string $p): BlanksGetResponseOrderItemOption1 => BlanksGetResponseOrderItemOption1::fromArray(Decode::object($v, $p), $p),
-                    2,
-                    [],
-                ],
-                [
-                    static fn(mixed $v, string $p): BlanksGetResponseOrderItemOption2 => BlanksGetResponseOrderItemOption2::fromArray(Decode::object($v, $p), $p),
-                    2,
-                    [],
-                ],
-            ],
+        $model = new self(
+            source: Decode::string(Decode::required($data, 'source', $path), $path . '.source'),
+            viewId: Decode::string(Decode::required($data, 'viewId', $path), $path . '.viewId'),
         );
+        $model->decoded = $data;
+        return $model;
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    public function raw(): array
+    {
+        return $this->decoded ?? $this->toArray();
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    public function toArray(): array
+    {
+        $data = [];
+        $data['source'] = $this->source;
+        $data['viewId'] = $this->viewId;
+        return $data;
     }
 }

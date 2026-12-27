@@ -11,7 +11,7 @@ use Pixonaut\Sdk\Model\Decode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
- * Where on the product a print may go on the row, such as one phone model's camera opening, as the placement's `shape` is. A preview of a variant at this row clips the print to it and draws it as a guide. Absent, the placement's.
+ * Where on the product a print may go on the row, such as one phone model's camera opening, or the cut line of the row's own sheet. A preview of a variant at this row clips the print to it and draws it as a guide. Absent, the placement's.
  *
  * Schema: `GET /v1/blanks/{id}/mockups answer 200: $.placements[].areas[].shape`.
  */

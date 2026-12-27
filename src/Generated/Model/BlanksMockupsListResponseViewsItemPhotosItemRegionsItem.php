@@ -24,6 +24,8 @@ final class BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements M
     /**
      * @param string $placementId The region, by its placement.
      * @param float|null $displacementStrength How far the photo's folds move the design, more than 0 and at most 1. null moves nothing. Omitted, its category's, else nothing.
+     * @param string|null $maskUrl The photo's own mask of the region's placement, its size, opened with no key: drawn through in place of the region's `maskUrl` on this photo. Absent, the region's.
+     * @param BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx|null $rectPx Where the region's print lies on this photo, placed by a `piece` of the photo's own surface map (`uvPassUrls`): the box the piece spans on it, null where it marks none. Absent, the region's `rectPx`.
      * @param float|null $shadingStrength How strongly the photo's light and shade carry onto the design, 0 (none) to 1 (all). Omitted, its category's, else the default strength.
      * @param float|null $textureStrength How strongly the photo's fine detail, such as a weave or a grain, shows through the print, 0 (none) to 1 (all). Omitted, its category's, else, as for null, the default strength.
      * @param BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp|null $warp How the design wraps round the product. null lies it flat. Omitted, its category's, else flat.
@@ -31,6 +33,8 @@ final class BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements M
     public function __construct(
         public readonly string $placementId,
         public readonly ?float $displacementStrength = null,
+        public readonly ?string $maskUrl = null,
+        public readonly ?BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx $rectPx = null,
         public readonly ?float $shadingStrength = null,
         public readonly ?float $textureStrength = null,
         public readonly ?BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp $warp = null,
@@ -52,6 +56,12 @@ final class BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements M
                 $data['displacementStrength'],
                 $path . '.displacementStrength',
                 static fn(mixed $v, string $p): float => Decode::float($v, $p),
+            ) : null,
+            maskUrl: array_key_exists('maskUrl', $data) ? Decode::string($data['maskUrl'], $path . '.maskUrl') : null,
+            rectPx: array_key_exists('rectPx', $data) ? Decode::nullable(
+                $data['rectPx'],
+                $path . '.rectPx',
+                static fn(mixed $v, string $p): BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx => BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx::fromArray(Decode::object($v, $p), $p),
             ) : null,
             shadingStrength: array_key_exists('shadingStrength', $data) ? Decode::float($data['shadingStrength'], $path . '.shadingStrength') : null,
             textureStrength: array_key_exists('textureStrength', $data) ? Decode::nullable(
@@ -86,6 +96,12 @@ final class BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements M
         $data['placementId'] = $this->placementId;
         if ($this->displacementStrength !== null) {
             $data['displacementStrength'] = $this->displacementStrength;
+        }
+        if ($this->maskUrl !== null) {
+            $data['maskUrl'] = $this->maskUrl;
+        }
+        if ($this->rectPx !== null) {
+            $data['rectPx'] = Encode::model($this->rectPx);
         }
         if ($this->shadingStrength !== null) {
             $data['shadingStrength'] = $this->shadingStrength;

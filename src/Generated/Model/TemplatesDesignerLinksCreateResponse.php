@@ -34,6 +34,7 @@ final class TemplatesDesignerLinksCreateResponse implements Model
      * @param string $token The link's token. Shown in this response only.
      * @param string $url The hosted designer the link opens, with `?lang=<locale>` when the link names a `locale`. A store sending every customer to one link adds `state=<value>` to it for each trip, 1 to 200 characters of `A–Z a–z 0–9 . _ ~ -`: the page returns that value as `state`, on approve and on cancel, in place of the link's own, and ignores one outside that form.
      * @param list<TemplatesDesignerLinksCreateResponseLowResolutionItem>|null $lowResolution Each size a side offers that prints an image the workspace put in its template below its recommended resolution, for the merchant to see. Absent when there is none, and when the workspace turned these warnings off.
+     * @param list<TemplatesDesignerLinksCreateResponseRowMisfitsItem>|null $rowMisfits Each size a side offers on a print area whose size changes with an option that some of the rows the blank sells do not take, with those rows. A shopper's print is judged at their own row, so the hosted page disables the size on them; a size no row takes is refused. A row with no print size yet takes none, so it is named with every size. Absent when every size fits every row.
      * @param list<TemplatesDesignerLinksCreateResponseWarningsItem>|null $warnings What the link was made with that it is not built for, for whoever builds it; the shopper is shown none. `sides_over_recommended`: the link holds more than 4 sides. Each side is one more step on the hosted page, one more designer, canvas and photo set in the shopper's browser, and one more `proofToken[<key>]` on the return address. Absent when there is nothing to warn of.
      */
     public function __construct(
@@ -48,6 +49,7 @@ final class TemplatesDesignerLinksCreateResponse implements Model
         public readonly string $token,
         public readonly string $url,
         public readonly ?array $lowResolution = null,
+        public readonly ?array $rowMisfits = null,
         public readonly ?array $warnings = null,
     ) {}
 
@@ -97,6 +99,11 @@ final class TemplatesDesignerLinksCreateResponse implements Model
                 $path . '.lowResolution',
                 static fn(mixed $v, string $p): TemplatesDesignerLinksCreateResponseLowResolutionItem => TemplatesDesignerLinksCreateResponseLowResolutionItem::fromArray(Decode::object($v, $p), $p),
             ) : null,
+            rowMisfits: array_key_exists('rowMisfits', $data) ? Decode::list(
+                $data['rowMisfits'],
+                $path . '.rowMisfits',
+                static fn(mixed $v, string $p): TemplatesDesignerLinksCreateResponseRowMisfitsItem => TemplatesDesignerLinksCreateResponseRowMisfitsItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             warnings: array_key_exists('warnings', $data) ? Decode::list(
                 $data['warnings'],
                 $path . '.warnings',
@@ -135,6 +142,12 @@ final class TemplatesDesignerLinksCreateResponse implements Model
             $data['lowResolution'] = array_map(
                 static fn(TemplatesDesignerLinksCreateResponseLowResolutionItem $v): mixed => Encode::model($v),
                 $this->lowResolution,
+            );
+        }
+        if ($this->rowMisfits !== null) {
+            $data['rowMisfits'] = array_map(
+                static fn(TemplatesDesignerLinksCreateResponseRowMisfitsItem $v): mixed => Encode::model($v),
+                $this->rowMisfits,
             );
         }
         if ($this->warnings !== null) {

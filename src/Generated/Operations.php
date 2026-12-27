@@ -12,7 +12,7 @@ use Pixonaut\Sdk\Http\Catalogue;
 use Pixonaut\Sdk\Http\Operation;
 
 /**
- * The operations of the API 19.0.0 spec, as the client sends them.
+ * The operations of the API 19.0.1 spec, as the client sends them.
  */
 final class Operations
 {
@@ -568,10 +568,30 @@ final class Operations
                 sensitive: false,
             ),
             new Operation(
+                id: 'blanks.fromCatalogue',
+                method: 'POST',
+                path: '/v1/blanks/from-catalogue',
+                credentials: [Credential::IntegrationKey],
+                anonymous: false,
+                idempotent: false,
+                accept: 'application/json',
+                sensitive: false,
+            ),
+            new Operation(
                 id: 'blanks.get',
                 method: 'GET',
                 path: '/v1/blanks/{id}',
                 credentials: [Credential::SecretKey, Credential::IntegrationKey],
+                anonymous: false,
+                idempotent: false,
+                accept: 'application/json',
+                sensitive: false,
+            ),
+            new Operation(
+                id: 'blanks.import.get',
+                method: 'GET',
+                path: '/v1/blanks/{id}/import',
+                credentials: [Credential::IntegrationKey],
                 anonymous: false,
                 idempotent: false,
                 accept: 'application/json',
@@ -1351,16 +1371,6 @@ final class Operations
                 sensitive: false,
             ),
             new Operation(
-                id: 'printshopCatalogueProducts.importBlank',
-                method: 'POST',
-                path: '/v1/printshop-catalogue-products/{productId}/blank',
-                credentials: [Credential::IntegrationKey],
-                anonymous: false,
-                idempotent: false,
-                accept: 'application/json',
-                sensitive: false,
-            ),
-            new Operation(
                 id: 'printshopConnections.list',
                 method: 'GET',
                 path: '/v1/printshop-connections',
@@ -1411,16 +1421,6 @@ final class Operations
                 accept: 'application/json',
                 sensitive: false,
                 headers: ['x-pixonaut-session'],
-            ),
-            new Operation(
-                id: 'scenes.list',
-                method: 'GET',
-                path: '/v1/scenes',
-                credentials: [Credential::SecretKey, Credential::IntegrationKey],
-                anonymous: false,
-                idempotent: false,
-                accept: 'application/json',
-                sensitive: false,
             ),
             new Operation(
                 id: 'customerSessions.delete',

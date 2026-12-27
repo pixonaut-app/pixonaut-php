@@ -24,26 +24,21 @@ final class BlanksMockupsListResponsePlacementsItemViewsItem implements Model
     /**
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotoSizePx|null $photoSizePx The pixel size every photo of the view has; null while it has none.
      * @param list<BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem> $photos
-     * @param BlanksMockupsListResponsePlacementsItemViewsItemPlacementRectPx|null $placementRectPx Where the print sits on every photo of the view, in the photo's pixels; null while it is not marked.
-     * @param string|null $camera On a studio style's view, the camera of the style it is seen from: a blank shows one style once for each camera, and this says which this view is.
-     *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksMockupsListResponsePlacementsItemViewsItemCamera}.
-     * @param BlanksMockupsListResponsePlacementsItemViewsItemFacets|null $facets On a scene's view, the setting, person and pose its scene is chosen by, which a reader groups a product's views with.
-     * @param bool|null $marksFrame On a scene's view, whether its picture marks a frame round the print, which a variant's frame paints. A view that marks none is painted in the variant's colour, whatever frame it has. Absent, a variant's frame is painted as it always was.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemPlacementRectPx|null $placementRectPx Where the print sits on every photo of the view, in the photo's pixels: on a view printed through a `piece` of its surface map, the box the piece spans on the map. Null while it is not marked, or its piece is not on the map or the map cannot be read.
      * @param string|null $maskUrl The region's mask, the view's photo size, opened with no key: where it is light the print shows, where it is dark the print is hidden. Absent hides nothing. Valid as long as a photo's `url`.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemMesh|null $mesh Control points the print is laid through or, marked cut, cut to: rows from its top edge, points from its left, as [x, y] in the photo's original pixels; 2 to 33 along each side. Absent, the print is laid in the rect.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemOddPageWindowMm|null $oddPageWindowMm On a book lying open at a spread, the window of the spread's odd page, on the same piece: `printWindowMm` is then the even page's. A spread shows an even page and the odd page after it, so the first printed on both sides is pages 2 and 3. A reader that knows none of it draws the print in `printWindowMm` alone.
      * @param int|null $piece A pattern piece of the view's UV pass, 1 to 253: the region's print is read through the pixels the pass marks with it, in place of a mesh.
-     * @param BlanksMockupsListResponsePlacementsItemViewsItemPieceSizeMm|null $pieceSizeMm The print size on the model of the piece the region's `printWindowMm` lies on, in mm. Present with a print window only.
-     * @param int|null $position The view's place in the blank's one list of views and scenes, from 0. The first with a photo is the blank's picture. Read only.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemPieceSizeMm|null $pieceSizeMm The print size on the product of the piece the region's `printWindowMm` lies on, in mm: the window is placed on it. Present with a print window only.
+     * @param int|null $position The view's place in the blank's one list of views, from 0. The first with a photo is the blank's picture. Read only.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPrintWindowMm|null $printWindowMm The part of the region's piece its print covers, in millimetres on the piece's unwrapped surface from its top-left corner, such as a square on a cup's side: the print fills it at the window's size, the product plain outside it. It lies inside its piece, whose size the view must give. Absent, the whole piece.
-     * @param string|null $sceneId The scene this view shows. A scene's view is built from the blank's chosen scenes and is read only.
-     * @param int|null $scenePosition On a scene's view, its `position`, for a reader that orders scenes by it.
-     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
+     * @param string|null $source Where the view's photos come from: `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksMockupsListResponsePlacementsItemViewsItemSource}.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemSourceWindowMm|null $sourceWindowMm The piece of the placement's print the region shows, in millimetres from the print's top-left corner, such as a roll's window; clamped to the print when the print is smaller. Absent, the region shows the whole print at the size of the render's variant.
-     * @param bool|null $takesDye On a scene's view, whether a variant's colour recolours it. One that takes none shows only the variants of its colour.
-     * @param bool|null $turned On a setting's view, true where it shows the product turned half round on its axis: a mug with its handle on the right and the other half of its wrap to the camera. A blank shows a setting once each way round.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemSpread|null $spread On a book lying open at a spread, where each of its two pages lies in the region's print, as shares of its width and height: the even page, then the odd page after it. Answered where the pages have no window of their own on a piece (`printWindowMm` and `oddPageWindowMm`): a region laid in a box or a mesh, or on a piece of no known size, and never with `oddPageWindowMm`. A reader that knows none of it draws one print across both pages.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemStandIn|null $standIn The photo the view shows for the variants it is shown on and has no photo of their own for, and which values that photo really shows, so a designer can say the colour on screen is another's. These variants are in no photo's `variantRefs`. Absent when every variant has its own photo on the view.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemUvPassUrls|null $uvPassUrls The maps the view was rendered with from a 3D model of the product, each the view's photo size, opened with no key: a region naming a `piece` is read through them. Absent on a view of photos. Valid as long as a photo's `url`.
-     * @param BlanksMockupsListResponsePlacementsItemViewsItemZoomTier|null $zoomTier On a scene's view, its files at the zoom tier: the same view with more pixels, for a preview zoomed past this one's. Each is as large as `photoSizePx`, and a region covers the whole of it.
+     * @param list<string>|null $variantRefs The variants the view is shown on, where it is shown on only some of them, such as a photo taken per size: a variant it does not list has no picture of the view, neither its own photo nor another's in its place. Views of one label and placement whose variantRefs share none are one view, one photo per size say: count them once. Absent on a view shown on every variant. Read only.
      */
     public function __construct(
         public readonly string $id,
@@ -51,23 +46,19 @@ final class BlanksMockupsListResponsePlacementsItemViewsItem implements Model
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotoSizePx $photoSizePx,
         public readonly array $photos,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPlacementRectPx $placementRectPx,
-        public readonly ?string $camera = null,
-        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemFacets $facets = null,
-        public readonly ?bool $marksFrame = null,
         public readonly ?string $maskUrl = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemMesh $mesh = null,
+        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemOddPageWindowMm $oddPageWindowMm = null,
         public readonly ?int $piece = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPieceSizeMm $pieceSizeMm = null,
         public readonly ?int $position = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPrintWindowMm $printWindowMm = null,
-        public readonly ?string $sceneId = null,
-        public readonly ?int $scenePosition = null,
         public readonly ?string $source = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemSourceWindowMm $sourceWindowMm = null,
-        public readonly ?bool $takesDye = null,
-        public readonly ?bool $turned = null,
+        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemSpread $spread = null,
+        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemStandIn $standIn = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemUvPassUrls $uvPassUrls = null,
-        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemZoomTier $zoomTier = null,
+        public readonly ?array $variantRefs = null,
     ) {}
 
     /**
@@ -98,23 +89,23 @@ final class BlanksMockupsListResponsePlacementsItemViewsItem implements Model
                 $path . '.placementRectPx',
                 static fn(mixed $v, string $p): BlanksMockupsListResponsePlacementsItemViewsItemPlacementRectPx => BlanksMockupsListResponsePlacementsItemViewsItemPlacementRectPx::fromArray(Decode::object($v, $p), $p),
             ),
-            camera: array_key_exists('camera', $data) ? Decode::string($data['camera'], $path . '.camera') : null,
-            facets: array_key_exists('facets', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemFacets::fromArray(Decode::object($data['facets'], $path . '.facets'), $path . '.facets') : null,
-            marksFrame: array_key_exists('marksFrame', $data) ? Decode::bool($data['marksFrame'], $path . '.marksFrame') : null,
             maskUrl: array_key_exists('maskUrl', $data) ? Decode::string($data['maskUrl'], $path . '.maskUrl') : null,
             mesh: array_key_exists('mesh', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemMesh::fromArray(Decode::object($data['mesh'], $path . '.mesh'), $path . '.mesh') : null,
+            oddPageWindowMm: array_key_exists('oddPageWindowMm', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemOddPageWindowMm::fromArray(Decode::object($data['oddPageWindowMm'], $path . '.oddPageWindowMm'), $path . '.oddPageWindowMm') : null,
             piece: array_key_exists('piece', $data) ? Decode::int($data['piece'], $path . '.piece') : null,
             pieceSizeMm: array_key_exists('pieceSizeMm', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPieceSizeMm::fromArray(Decode::object($data['pieceSizeMm'], $path . '.pieceSizeMm'), $path . '.pieceSizeMm') : null,
             position: array_key_exists('position', $data) ? Decode::int($data['position'], $path . '.position') : null,
             printWindowMm: array_key_exists('printWindowMm', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPrintWindowMm::fromArray(Decode::object($data['printWindowMm'], $path . '.printWindowMm'), $path . '.printWindowMm') : null,
-            sceneId: array_key_exists('sceneId', $data) ? Decode::string($data['sceneId'], $path . '.sceneId') : null,
-            scenePosition: array_key_exists('scenePosition', $data) ? Decode::int($data['scenePosition'], $path . '.scenePosition') : null,
             source: array_key_exists('source', $data) ? Decode::string($data['source'], $path . '.source') : null,
             sourceWindowMm: array_key_exists('sourceWindowMm', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemSourceWindowMm::fromArray(Decode::object($data['sourceWindowMm'], $path . '.sourceWindowMm'), $path . '.sourceWindowMm') : null,
-            takesDye: array_key_exists('takesDye', $data) ? Decode::bool($data['takesDye'], $path . '.takesDye') : null,
-            turned: array_key_exists('turned', $data) ? Decode::bool($data['turned'], $path . '.turned') : null,
+            spread: array_key_exists('spread', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemSpread::fromArray(Decode::object($data['spread'], $path . '.spread'), $path . '.spread') : null,
+            standIn: array_key_exists('standIn', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemStandIn::fromArray(Decode::object($data['standIn'], $path . '.standIn'), $path . '.standIn') : null,
             uvPassUrls: array_key_exists('uvPassUrls', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemUvPassUrls::fromArray(Decode::object($data['uvPassUrls'], $path . '.uvPassUrls'), $path . '.uvPassUrls') : null,
-            zoomTier: array_key_exists('zoomTier', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemZoomTier::fromArray(Decode::object($data['zoomTier'], $path . '.zoomTier'), $path . '.zoomTier') : null,
+            variantRefs: array_key_exists('variantRefs', $data) ? Decode::list(
+                $data['variantRefs'],
+                $path . '.variantRefs',
+                static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
         );
         $model->decoded = $data;
         return $model;
@@ -142,20 +133,14 @@ final class BlanksMockupsListResponsePlacementsItemViewsItem implements Model
             $this->photos,
         );
         $data['placementRectPx'] = $this->placementRectPx === null ? null : Encode::model($this->placementRectPx);
-        if ($this->camera !== null) {
-            $data['camera'] = $this->camera;
-        }
-        if ($this->facets !== null) {
-            $data['facets'] = Encode::model($this->facets);
-        }
-        if ($this->marksFrame !== null) {
-            $data['marksFrame'] = $this->marksFrame;
-        }
         if ($this->maskUrl !== null) {
             $data['maskUrl'] = $this->maskUrl;
         }
         if ($this->mesh !== null) {
             $data['mesh'] = Encode::model($this->mesh);
+        }
+        if ($this->oddPageWindowMm !== null) {
+            $data['oddPageWindowMm'] = Encode::model($this->oddPageWindowMm);
         }
         if ($this->piece !== null) {
             $data['piece'] = $this->piece;
@@ -169,29 +154,23 @@ final class BlanksMockupsListResponsePlacementsItemViewsItem implements Model
         if ($this->printWindowMm !== null) {
             $data['printWindowMm'] = Encode::model($this->printWindowMm);
         }
-        if ($this->sceneId !== null) {
-            $data['sceneId'] = $this->sceneId;
-        }
-        if ($this->scenePosition !== null) {
-            $data['scenePosition'] = $this->scenePosition;
-        }
         if ($this->source !== null) {
             $data['source'] = $this->source;
         }
         if ($this->sourceWindowMm !== null) {
             $data['sourceWindowMm'] = Encode::model($this->sourceWindowMm);
         }
-        if ($this->takesDye !== null) {
-            $data['takesDye'] = $this->takesDye;
+        if ($this->spread !== null) {
+            $data['spread'] = Encode::model($this->spread);
         }
-        if ($this->turned !== null) {
-            $data['turned'] = $this->turned;
+        if ($this->standIn !== null) {
+            $data['standIn'] = Encode::model($this->standIn);
         }
         if ($this->uvPassUrls !== null) {
             $data['uvPassUrls'] = Encode::model($this->uvPassUrls);
         }
-        if ($this->zoomTier !== null) {
-            $data['zoomTier'] = Encode::model($this->zoomTier);
+        if ($this->variantRefs !== null) {
+            $data['variantRefs'] = $this->variantRefs;
         }
         return $data;
     }
