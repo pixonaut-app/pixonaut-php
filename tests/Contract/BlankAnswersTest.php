@@ -14,8 +14,8 @@ use stdClass;
 
 /**
  * A blank as the API answers it: no blank-wide `photoSource`, each view
- * saying its own `source` and `position`, one blank's `order` mixing stored
- * views and scenes, placements and print areas that fold, print areas with a
+ * saying its own `source` and `position`, one blank's `order` mixing the
+ * views of each source, placements and print areas that fold, print areas with a
  * shape. Every answer is one the spec allows (the fake checks it), and the SDK
  * reads it.
  */
@@ -45,7 +45,7 @@ final class BlankAnswersTest extends TestCase
         self::assertSame([], $client->fake()->violations());
         $blank = $blanks->blanks[0];
         self::assertArrayNotHasKey('photoSource', $blank->raw());
-        self::assertSame(['own', 'stock'], array_map(static fn(object $view): ?string => $view->source, $blank->placements[0]->views));
+        self::assertSame(['own', 'generated'], array_map(static fn(object $view): ?string => $view->source, $blank->placements[0]->views));
         self::assertSame([0, 1], array_map(static fn(object $view): ?int => $view->position, $blank->placements[0]->views));
         self::assertSame(self::UNKNOWN_PRINT_METHOD, $blank->placements[0]->printMethod);
         self::assertSame(20.0, $blank->placements[0]->foldMm);
@@ -232,7 +232,7 @@ final class BlankAnswersTest extends TestCase
         $answer = self::example('blanks.mockups.list');
         $placement = self::items($answer->placements)[0];
         foreach (self::items($placement->views) as $position => $view) {
-            $view->source = $position === 0 ? 'stock' : 'own';
+            $view->source = $position === 0 ? 'generated' : 'own';
             $view->position = $position;
         }
         $placement->foldMm = 20;
@@ -241,23 +241,23 @@ final class BlankAnswersTest extends TestCase
         $mockups = $client->pixonaut->blanks()->listMockups('blank_tshirt');
 
         self::assertSame([], $client->fake()->violations());
-        self::assertSame('stock', $mockups->placements[0]->views[0]->source);
+        self::assertSame('generated', $mockups->placements[0]->views[0]->source);
     }
 
     /**
-     * `$blank` with a second view on its first placement, from a scene, and a
+     * `$blank` with a second, generated view on its first placement, and a
      * print area on that placement; the placement and the area fold, and the
      * placement prints by a method the SDK does not know.
      */
     private static function withPhotoSources(stdClass $blank): void
     {
-        unset($blank->photoSource, $blank->scenes);
+        unset($blank->photoSource);
         $placement = self::items($blank->placements)[0];
         $views = self::items($placement->views);
         $view = clone $views[0];
-        $view->id = 'view-kitchen';
-        $view->label = 'Kitchen';
-        $view->source = 'stock';
+        $view->id = 'view-generated';
+        $view->label = 'Generated';
+        $view->source = 'generated';
         $view->position = 1;
         $placement->views = [...$views, $view];
         $placement->foldMm = 20;
