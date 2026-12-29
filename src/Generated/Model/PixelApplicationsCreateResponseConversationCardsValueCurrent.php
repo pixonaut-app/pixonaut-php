@@ -24,6 +24,7 @@ final class PixelApplicationsCreateResponseConversationCardsValueCurrent impleme
     /**
      * @param string|null $name
      * @param list<string>|null $names
+     * @param list<string>|null $notFollowed
      * @param PixelApplicationsCreateResponseConversationCardsValueCurrentPhotoKinds|null $photoKinds
      * @param list<string>|null $photos
      * @param list<string>|null $templates
@@ -31,6 +32,7 @@ final class PixelApplicationsCreateResponseConversationCardsValueCurrent impleme
     public function __construct(
         public readonly ?string $name = null,
         public readonly ?array $names = null,
+        public readonly ?array $notFollowed = null,
         public readonly ?PixelApplicationsCreateResponseConversationCardsValueCurrentPhotoKinds $photoKinds = null,
         public readonly ?array $photos = null,
         public readonly ?array $templates = null,
@@ -51,6 +53,11 @@ final class PixelApplicationsCreateResponseConversationCardsValueCurrent impleme
             names: array_key_exists('names', $data) ? Decode::list(
                 $data['names'],
                 $path . '.names',
+                static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
+            notFollowed: array_key_exists('notFollowed', $data) ? Decode::list(
+                $data['notFollowed'],
+                $path . '.notFollowed',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ) : null,
             photoKinds: array_key_exists('photoKinds', $data) ? PixelApplicationsCreateResponseConversationCardsValueCurrentPhotoKinds::fromArray(Decode::object($data['photoKinds'], $path . '.photoKinds'), $path . '.photoKinds') : null,
@@ -88,6 +95,9 @@ final class PixelApplicationsCreateResponseConversationCardsValueCurrent impleme
         }
         if ($this->names !== null) {
             $data['names'] = $this->names;
+        }
+        if ($this->notFollowed !== null) {
+            $data['notFollowed'] = $this->notFollowed;
         }
         if ($this->photoKinds !== null) {
             $data['photoKinds'] = Encode::model($this->photoKinds);

@@ -25,6 +25,7 @@ final class PixelApplicationsCreateResponseConversationCardsValue implements Mod
      * @param string $status Values: {@see \Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueStatus}.
      * @param string $tool Values: {@see \Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool}.
      * @param PixelApplicationsCreateResponseConversationCardsValueChange|null $change
+     * @param PixelApplicationsCreateResponseConversationCardsValueCosts|null $costs
      * @param PixelApplicationsCreateResponseConversationCardsValueCurrent|null $current
      * @param PixelApplicationsCreateResponseConversationCardsValueEstimate|null $estimate
      * @param PixelApplicationsCreateResponseConversationCardsValueNotReady|null $notReady
@@ -44,6 +45,7 @@ final class PixelApplicationsCreateResponseConversationCardsValue implements Mod
         public readonly string $status,
         public readonly string $tool,
         public readonly ?PixelApplicationsCreateResponseConversationCardsValueChange $change = null,
+        public readonly ?PixelApplicationsCreateResponseConversationCardsValueCosts $costs = null,
         public readonly ?PixelApplicationsCreateResponseConversationCardsValueCurrent $current = null,
         public readonly ?PixelApplicationsCreateResponseConversationCardsValueEstimate $estimate = null,
         public readonly mixed $input = null,
@@ -75,6 +77,7 @@ final class PixelApplicationsCreateResponseConversationCardsValue implements Mod
             status: Decode::string(Decode::required($data, 'status', $path), $path . '.status'),
             tool: Decode::string(Decode::required($data, 'tool', $path), $path . '.tool'),
             change: array_key_exists('change', $data) ? PixelApplicationsCreateResponseConversationCardsValueChange::fromArray(Decode::object($data['change'], $path . '.change'), $path . '.change') : null,
+            costs: array_key_exists('costs', $data) ? PixelApplicationsCreateResponseConversationCardsValueCosts::fromArray(Decode::object($data['costs'], $path . '.costs'), $path . '.costs') : null,
             current: array_key_exists('current', $data) ? PixelApplicationsCreateResponseConversationCardsValueCurrent::fromArray(Decode::object($data['current'], $path . '.current'), $path . '.current') : null,
             estimate: array_key_exists('estimate', $data) ? PixelApplicationsCreateResponseConversationCardsValueEstimate::fromArray(Decode::object($data['estimate'], $path . '.estimate'), $path . '.estimate') : null,
             input: array_key_exists('input', $data) ? $data['input'] : null,
@@ -129,6 +132,9 @@ final class PixelApplicationsCreateResponseConversationCardsValue implements Mod
         $data['tool'] = $this->tool;
         if ($this->change !== null) {
             $data['change'] = Encode::model($this->change);
+        }
+        if ($this->costs !== null) {
+            $data['costs'] = Encode::model($this->costs);
         }
         if ($this->current !== null) {
             $data['current'] = Encode::model($this->current);

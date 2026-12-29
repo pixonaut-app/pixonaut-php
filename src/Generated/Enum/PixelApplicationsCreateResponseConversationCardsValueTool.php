@@ -161,6 +161,8 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
 
     public const EDIT_BLANK_VARIANTS = 'edit_blank_variants';
 
+    public const SET_BLANK_COSTS = 'set_blank_costs';
+
     public const RENAME_BLANK_CATEGORY = 'rename_blank_category';
 
     public const SET_BLANK_CATEGORY_DEFAULTS = 'set_blank_category_defaults';
@@ -201,6 +203,8 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
 
     public const DELETE_BLANK_VIEW = 'delete_blank_view';
 
+    public const MOVE_BLANK_PHOTO_TO_OWN_VIEW = 'move_blank_photo_to_own_view';
+
     public const UPDATE_PANEL_LAYOUT = 'update_panel_layout';
 
     public const DELETE_PANEL_LAYOUT = 'delete_panel_layout';
@@ -219,6 +223,8 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
 
     public const DISMISS_BLANK_PHOTO = 'dismiss_blank_photo';
 
+    public const STRENGTHEN_BLANK_COLOUR_PHOTOS = 'strengthen_blank_colour_photos';
+
     public const GENERATE_FIRST_PHOTOS = 'generate_first_photos';
 
     public const FIT_PRINT_AREA = 'fit_print_area';
@@ -232,6 +238,8 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
     public const REPLACE_PHOTO_STYLE_WORDS = 'replace_photo_style_words';
 
     public const SET_PHOTO_STYLE_ITEM_OFFERED = 'set_photo_style_item_offered';
+
+    public const GENERATE_PHOTO_STYLE_PICTURE = 'generate_photo_style_picture';
 
     public const DELETE_PHOTO_SETTING = 'delete_photo_setting';
 
@@ -463,6 +471,7 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
         self::CANCEL_RUN,
         self::UPDATE_BLANK_VARIANT,
         self::EDIT_BLANK_VARIANTS,
+        self::SET_BLANK_COSTS,
         self::RENAME_BLANK_CATEGORY,
         self::SET_BLANK_CATEGORY_DEFAULTS,
         self::DELETE_BLANK_CATEGORY,
@@ -483,6 +492,7 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
         self::SET_BLANK_VIEW_ORDER,
         self::UPDATE_BLANK_VIEW,
         self::DELETE_BLANK_VIEW,
+        self::MOVE_BLANK_PHOTO_TO_OWN_VIEW,
         self::UPDATE_PANEL_LAYOUT,
         self::DELETE_PANEL_LAYOUT,
         self::DELETE_KEPT_PANEL_LAYOUT,
@@ -492,6 +502,7 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
         self::DISCARD_BLANK_PHOTO,
         self::CANCEL_BLANK_PHOTO,
         self::DISMISS_BLANK_PHOTO,
+        self::STRENGTHEN_BLANK_COLOUR_PHOTOS,
         self::GENERATE_FIRST_PHOTOS,
         self::FIT_PRINT_AREA,
         self::CREATE_BLANK_FROM_DRAFT,
@@ -499,6 +510,7 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
         self::RENAME_PHOTO_STYLE_ITEM,
         self::REPLACE_PHOTO_STYLE_WORDS,
         self::SET_PHOTO_STYLE_ITEM_OFFERED,
+        self::GENERATE_PHOTO_STYLE_PICTURE,
         self::DELETE_PHOTO_SETTING,
         self::DELETE_PHOTO_PERSON,
         self::UPDATE_MACHINE_PROFILES,

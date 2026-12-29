@@ -26,6 +26,7 @@ final class BlanksVariantsListResponseOptionsItem implements Model
      * @param array<string, string> $tones Whether a product in each value is light or dark, by value: the tone set on its appearance, else its colour fill's, else light. Every value of `values` is named. On a variant of a dark value a template's on-dark values are used.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksVariantsListResponseOptionsItemTonesValue}.
      * @param list<string> $values
+     * @param array<string, string>|null $insides The colour of each value's inside, by value, where the blank's rows give it one other than the item's outside, such as a white mug with a pink inside: its chip is drawn as the outside's colour and this one, half and half. Only values whose look is one colour are named. Absent when none has one.
      * @param array<string, string>|null $textures The texture of each value's finish, by value: only the values that have one. Absent when none has one.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksVariantsListResponseOptionsItemTexturesValue}.
      */
@@ -34,6 +35,7 @@ final class BlanksVariantsListResponseOptionsItem implements Model
         public readonly string $name,
         public readonly array $tones,
         public readonly array $values,
+        public readonly ?array $insides = null,
         public readonly ?array $textures = null,
     ) {}
 
@@ -68,6 +70,11 @@ final class BlanksVariantsListResponseOptionsItem implements Model
                 $path . '.values',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ),
+            insides: array_key_exists('insides', $data) ? Decode::map(
+                $data['insides'],
+                $path . '.insides',
+                static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
             textures: array_key_exists('textures', $data) ? Decode::map(
                 $data['textures'],
                 $path . '.textures',
@@ -101,6 +108,9 @@ final class BlanksVariantsListResponseOptionsItem implements Model
         $data['name'] = $this->name;
         $data['tones'] = Encode::object($this->tones);
         $data['values'] = $this->values;
+        if ($this->insides !== null) {
+            $data['insides'] = Encode::object($this->insides);
+        }
         if ($this->textures !== null) {
             $data['textures'] = Encode::object($this->textures);
         }

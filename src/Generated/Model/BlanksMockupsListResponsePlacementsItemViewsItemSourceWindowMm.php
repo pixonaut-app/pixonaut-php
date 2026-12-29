@@ -25,7 +25,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemSourceWindowMm imple
     /**
      * @param float $heightMm The window's height, in mm.
      * @param float $widthMm The window's width, in mm.
-     * @param float $xMm The window's left edge, in mm from the print's left.
+     * @param float $xMm The window's left edge, in mm from the print's left: below 0 where the window starts before the print, as a wrap shorter than its round item shows the bare strip beside the handle. The window draws bare where it lies past the print.
      * @param float $yMm The window's top edge, in mm from the print's top.
      */
     public function __construct(
