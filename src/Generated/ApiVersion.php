@@ -19,5 +19,5 @@ final class ApiVersion
     /**
      * The sha256 of that release's `openapi.json`.
      */
-    public const SPEC_SHA256 = '32b9a0b0a1c3c24a5467026c3137fddf229cba13e09a5925b7dbdcead4580460';
+    public const SPEC_SHA256 = 'bf265ad5fb130cfd2afcd9916fb19dfeaa98ab382279aa9abe1ec29708266e05';
 }

@@ -4559,11 +4559,13 @@ Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValu
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::GENERATE_FIRST_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::GENERATE_IMAGE const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::GENERATE_LAYER_IMAGE const
+Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::GENERATE_PHOTO_STYLE_PICTURE const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::GENERATE_STORE_PRODUCT_VARIATIONS const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::KNOWN const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::LINK_STORE_PRODUCT const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::MARK_NOTIFICATIONS_HANDLED const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::MASK_PICTURE const
+Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::MOVE_BLANK_PHOTO_TO_OWN_VIEW const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::MUTE_AUTOMATION const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::PLACE_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::PRICE_STORE_PRODUCT const
@@ -4600,6 +4602,7 @@ Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValu
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SAVE_UPLOAD const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SEND_ORDER_NOW const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_BLANK_CATEGORY_DEFAULTS const
+Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_BLANK_COSTS const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_BLANK_VIEW_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_DEFAULT_BRAND const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_DESIGN_DELIVERY const
@@ -4633,6 +4636,7 @@ Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValu
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_TEMPLATE_SHOWCASES const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::START_RUN const
+Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::STRENGTHEN_BLANK_COLOUR_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPDATE_ASSET const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPDATE_ASSETS const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPDATE_AUTOMATION const
@@ -4797,11 +4801,13 @@ Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTo
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::GENERATE_FIRST_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::GENERATE_IMAGE const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::GENERATE_LAYER_IMAGE const
+Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::GENERATE_PHOTO_STYLE_PICTURE const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::GENERATE_STORE_PRODUCT_VARIATIONS const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::KNOWN const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::LINK_STORE_PRODUCT const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::MARK_NOTIFICATIONS_HANDLED const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::MASK_PICTURE const
+Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::MOVE_BLANK_PHOTO_TO_OWN_VIEW const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::MUTE_AUTOMATION const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::PLACE_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::PRICE_STORE_PRODUCT const
@@ -4838,6 +4844,7 @@ Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTo
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SAVE_UPLOAD const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SEND_ORDER_NOW const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_BLANK_CATEGORY_DEFAULTS const
+Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_BLANK_COSTS const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_BLANK_VIEW_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_DEFAULT_BRAND const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_DESIGN_DELIVERY const
@@ -4871,6 +4878,7 @@ Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTo
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_TEMPLATE_SHOWCASES const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::START_RUN const
+Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::STRENGTHEN_BLANK_COLOUR_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPDATE_ASSET const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPDATE_ASSETS const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPDATE_AUTOMATION const
@@ -5044,11 +5052,13 @@ Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueT
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::GENERATE_FIRST_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::GENERATE_IMAGE const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::GENERATE_LAYER_IMAGE const
+Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::GENERATE_PHOTO_STYLE_PICTURE const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::GENERATE_STORE_PRODUCT_VARIATIONS const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::KNOWN const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::LINK_STORE_PRODUCT const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::MARK_NOTIFICATIONS_HANDLED const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::MASK_PICTURE const
+Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::MOVE_BLANK_PHOTO_TO_OWN_VIEW const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::MUTE_AUTOMATION const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::PLACE_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::PRICE_STORE_PRODUCT const
@@ -5085,6 +5095,7 @@ Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueT
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SAVE_UPLOAD const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SEND_ORDER_NOW const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_BLANK_CATEGORY_DEFAULTS const
+Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_BLANK_COSTS const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_BLANK_VIEW_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_DEFAULT_BRAND const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_DESIGN_DELIVERY const
@@ -5118,6 +5129,7 @@ Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueT
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_TEMPLATE_SHOWCASES const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::START_RUN const
+Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::STRENGTHEN_BLANK_COLOUR_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPDATE_ASSET const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPDATE_ASSETS const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPDATE_AUTOMATION const
@@ -13161,17 +13173,26 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPho
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$height readonly ?int
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$id readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$maskUrl readonly ?string
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$mesh readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$mount readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$rectPx readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$row readonly ?array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$sourceWindowMm readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$thumbnailUrl readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$uvPassUrls readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$variantRefs readonly array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$width readonly ?int
-Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::__construct(?int $height, string $id, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount $mount, string $thumbnailUrl, array $variantRefs, ?int $width, ?array $garment = null, ?string $maskUrl = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx $rectPx = null, ?array $row = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls $uvPassUrls = null)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::__construct(?int $height, string $id, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount $mount, string $thumbnailUrl, array $variantRefs, ?int $width, ?array $garment = null, ?string $maskUrl = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh $mesh = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx $rectPx = null, ?array $row = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm $sourceWindowMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls $uvPassUrls = null)
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::$cut readonly ?bool
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::$points readonly array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::__construct(array $points, ?bool $cut = null)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh static
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::raw(): array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount::$displacementStrength readonly ?float
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount::$photoSizePx readonly Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMountPhotoSizePx
@@ -13217,6 +13238,15 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPho
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::$xMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::$yMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::__construct(float $heightMm, float $widthMm, float $xMm, float $yMm)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm static
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::raw(): array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls::$multiply readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls::$occluder readonly ?string
@@ -13341,15 +13371,24 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::toArr
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$displacementStrength readonly ?float
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$maskUrl readonly ?string
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$mesh readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$placementId readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$rectPx readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$shadingStrength readonly ?float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$sourceWindowMm readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$textureStrength readonly ?float
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$warp readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp
-Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::__construct(string $placementId, ?float $displacementStrength = null, ?string $maskUrl = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx $rectPx = null, ?float $shadingStrength = null, ?float $textureStrength = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp $warp = null)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::__construct(string $placementId, ?float $displacementStrength = null, ?string $maskUrl = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh $mesh = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx $rectPx = null, ?float $shadingStrength = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm $sourceWindowMm = null, ?float $textureStrength = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp $warp = null)
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh::$cut readonly ?bool
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh::$points readonly array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh::__construct(array $points, ?bool $cut = null)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh static
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh::raw(): array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx::$h readonly int
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx::$w readonly int
@@ -13359,6 +13398,15 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegions
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::$xMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::$yMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::__construct(float $heightMm, float $widthMm, float $xMm, float $yMm)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm static
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::raw(): array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp::$curvature readonly float
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp::$edgeFalloff readonly ?float
@@ -13709,11 +13757,12 @@ Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponse::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::$appearances readonly array
+Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::$insides readonly ?array
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::$name readonly string
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::$textures readonly ?array
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::$tones readonly array
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::$values readonly array
-Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::__construct(array $appearances, string $name, array $tones, array $values, ?array $textures = null)
+Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::__construct(array $appearances, string $name, array $tones, array $values, ?array $insides = null, ?array $textures = null)
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem static
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseOptionsItem::toArray(): array
@@ -22608,6 +22657,7 @@ Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversation::raw():
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversation::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::$change readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueChange
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::$costs readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::$current readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::$estimate readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueEstimate
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::$input readonly mixed
@@ -22625,7 +22675,7 @@ Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsVal
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::$upscaleId readonly ?string
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::$upscaleIds readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::$variations readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueVariations
-Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::__construct(string $status, string $tool, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueChange $change = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent $current = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueEstimate $estimate = null, mixed $input = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueNotReady $notReady = null, ?string $photoRequestId = null, ?array $pictures = null, ?string $refusedWith = null, ?string $runId = null, ?array $savedRevisions = null, ?array $showcases = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueStorage $storage = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueStoreRefusal $storeRefusal = null, ?string $upscaleId = null, ?array $upscaleIds = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueVariations $variations = null)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::__construct(string $status, string $tool, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueChange $change = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts $costs = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent $current = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueEstimate $estimate = null, mixed $input = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueNotReady $notReady = null, ?string $photoRequestId = null, ?array $pictures = null, ?string $refusedWith = null, ?string $runId = null, ?array $savedRevisions = null, ?array $showcases = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueStorage $storage = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueStoreRefusal $storeRefusal = null, ?string $upscaleId = null, ?array $upscaleIds = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueVariations $variations = null)
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue static
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValue::toArray(): array
@@ -22665,13 +22715,105 @@ Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsVal
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueChangeRemovedItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueChangeRemovedItem static
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueChangeRemovedItem::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueChangeRemovedItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts::$changed readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts::$currency readonly string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts::$moves readonly array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts::$variants readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts::__construct(int $changed, string $currency, array $moves, int $variants)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCosts::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::$pages readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::$product readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::$productionDays readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::$shipping readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::$variant readonly string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::__construct(string $variant, ?array $pages = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct $product = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays $productionDays = null, ?array $shipping = null)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem::$pages readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem::__construct(?string $after, ?string $before, int $pages)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemPagesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct::__construct(?string $after, ?string $before)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProduct::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays::$after readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays::$before readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays::__construct(?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter $after, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore $before)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDays::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem::$amount readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem::$days readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem::$region readonly string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem::__construct(string $region, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount $amount = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays $days = null)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::__construct(?string $after, ?string $before)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::$after readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::$before readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::__construct(?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter $after, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore $before)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore static
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::$name readonly ?string
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::$names readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::$notFollowed readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::$photoKinds readonly ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrentPhotoKinds
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::$photos readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::$templates readonly ?array
-Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::__construct(?string $name = null, ?array $names = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrentPhotoKinds $photoKinds = null, ?array $photos = null, ?array $templates = null)
+Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::__construct(?string $name = null, ?array $names = null, ?array $notFollowed = null, ?Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrentPhotoKinds $photoKinds = null, ?array $photos = null, ?array $templates = null)
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent static
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelApplicationsCreateResponseConversationCardsValueCurrent::toArray(): array
@@ -22997,6 +23139,7 @@ Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversation::raw(): ar
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversation::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::$change readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueChange
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::$costs readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::$current readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::$estimate readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueEstimate
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::$input readonly mixed
@@ -23014,7 +23157,7 @@ Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue:
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::$upscaleId readonly ?string
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::$upscaleIds readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::$variations readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueVariations
-Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::__construct(string $status, string $tool, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueChange $change = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent $current = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueEstimate $estimate = null, mixed $input = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueNotReady $notReady = null, ?string $photoRequestId = null, ?array $pictures = null, ?string $refusedWith = null, ?string $runId = null, ?array $savedRevisions = null, ?array $showcases = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueStorage $storage = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueStoreRefusal $storeRefusal = null, ?string $upscaleId = null, ?array $upscaleIds = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueVariations $variations = null)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::__construct(string $status, string $tool, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueChange $change = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts $costs = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent $current = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueEstimate $estimate = null, mixed $input = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueNotReady $notReady = null, ?string $photoRequestId = null, ?array $pictures = null, ?string $refusedWith = null, ?string $runId = null, ?array $savedRevisions = null, ?array $showcases = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueStorage $storage = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueStoreRefusal $storeRefusal = null, ?string $upscaleId = null, ?array $upscaleIds = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueVariations $variations = null)
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue static
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValue::toArray(): array
@@ -23054,13 +23197,105 @@ Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueC
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueChangeRemovedItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueChangeRemovedItem static
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueChangeRemovedItem::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueChangeRemovedItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts::$changed readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts::$currency readonly string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts::$moves readonly array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts::$variants readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts::__construct(int $changed, string $currency, array $moves, int $variants)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCosts::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::$pages readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::$product readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::$productionDays readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::$shipping readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::$variant readonly string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::__construct(string $variant, ?array $pages = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct $product = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays $productionDays = null, ?array $shipping = null)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem::$pages readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem::__construct(?string $after, ?string $before, int $pages)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemPagesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct::__construct(?string $after, ?string $before)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProduct::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays::$after readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays::$before readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays::__construct(?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter $after, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore $before)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDays::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysAfter::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemProductionDaysBefore::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem::$amount readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem::$days readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem::$region readonly string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem::__construct(string $region, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount $amount = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays $days = null)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount::__construct(?string $after, ?string $before)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemAmount::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays::$after readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays::$before readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays::__construct(?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter $after, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore $before)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDays::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore static
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::$name readonly ?string
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::$names readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::$notFollowed readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::$photoKinds readonly ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrentPhotoKinds
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::$photos readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::$templates readonly ?array
-Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::__construct(?string $name = null, ?array $names = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrentPhotoKinds $photoKinds = null, ?array $photos = null, ?array $templates = null)
+Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::__construct(?string $name = null, ?array $names = null, ?array $notFollowed = null, ?Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrentPhotoKinds $photoKinds = null, ?array $photos = null, ?array $templates = null)
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent static
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelConversationGetResponseConversationCardsValueCurrent::toArray(): array
@@ -23437,6 +23672,7 @@ Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversation::raw(): a
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversation::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::$change readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueChange
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::$costs readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::$current readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::$estimate readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueEstimate
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::$input readonly mixed
@@ -23454,7 +23690,7 @@ Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::$upscaleId readonly ?string
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::$upscaleIds readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::$variations readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueVariations
-Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::__construct(string $status, string $tool, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueChange $change = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent $current = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueEstimate $estimate = null, mixed $input = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueNotReady $notReady = null, ?string $photoRequestId = null, ?array $pictures = null, ?string $refusedWith = null, ?string $runId = null, ?array $savedRevisions = null, ?array $showcases = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueStorage $storage = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueStoreRefusal $storeRefusal = null, ?string $upscaleId = null, ?array $upscaleIds = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueVariations $variations = null)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::__construct(string $status, string $tool, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueChange $change = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts $costs = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent $current = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueEstimate $estimate = null, mixed $input = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueNotReady $notReady = null, ?string $photoRequestId = null, ?array $pictures = null, ?string $refusedWith = null, ?string $runId = null, ?array $savedRevisions = null, ?array $showcases = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueStorage $storage = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueStoreRefusal $storeRefusal = null, ?string $upscaleId = null, ?array $upscaleIds = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueVariations $variations = null)
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue static
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue::toArray(): array
@@ -23494,13 +23730,105 @@ Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValue
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueChangeRemovedItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueChangeRemovedItem static
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueChangeRemovedItem::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueChangeRemovedItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts::$changed readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts::$currency readonly string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts::$moves readonly array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts::$variants readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts::__construct(int $changed, string $currency, array $moves, int $variants)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCosts::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::$pages readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::$product readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::$productionDays readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::$shipping readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::$variant readonly string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::__construct(string $variant, ?array $pages = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct $product = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays $productionDays = null, ?array $shipping = null)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem::$pages readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem::__construct(?string $after, ?string $before, int $pages)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemPagesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct::__construct(?string $after, ?string $before)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProduct::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays::$after readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays::$before readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays::__construct(?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter $after, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore $before)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDays::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysAfter::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemProductionDaysBefore::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem::$amount readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem::$days readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem::$region readonly string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem::__construct(string $region, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount $amount = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays $days = null)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::$after readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::$before readonly ?string
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::__construct(?string $after, ?string $before)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemAmount::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::$after readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::$before readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::__construct(?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter $after, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore $before)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDays::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysAfter::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::$maxDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::$minDays readonly int
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::__construct(int $maxDays, int $minDays)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore static
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::raw(): array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCostsMovesItemShippingItemDaysBefore::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::$name readonly ?string
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::$names readonly ?array
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::$notFollowed readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::$photoKinds readonly ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrentPhotoKinds
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::$photos readonly ?array
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::$templates readonly ?array
-Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::__construct(?string $name = null, ?array $names = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrentPhotoKinds $photoKinds = null, ?array $photos = null, ?array $templates = null)
+Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::__construct(?string $name = null, ?array $names = null, ?array $notFollowed = null, ?Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrentPhotoKinds $photoKinds = null, ?array $photos = null, ?array $templates = null)
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent static
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::raw(): array
 Pixonaut\Sdk\Generated\Model\PixelDismissalsCreateResponseConversationCardsValueCurrent::toArray(): array

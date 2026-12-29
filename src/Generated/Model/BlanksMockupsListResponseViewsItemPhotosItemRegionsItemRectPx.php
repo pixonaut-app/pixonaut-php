@@ -11,7 +11,7 @@ use Pixonaut\Sdk\Model\Decode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
- * Where the region's print lies on this photo, placed by a `piece` of the photo's own surface map (`uvPassUrls`): the box the piece spans on it, null where it marks none. Absent, the region's `rectPx`.
+ * Where the region's print lies on this photo, where that is not where it lies on the view: placed by a `piece` of the photo's own surface map (`uvPassUrls`), the box the piece spans on it, null where it marks none; or, on a photo framed otherwise than its view, its own place. Absent, the region's `rectPx`.
  *
  * Schema: `GET /v1/blanks/{id}/mockups answer 200: $.views[].photos[].regions[].rectPx`.
  */

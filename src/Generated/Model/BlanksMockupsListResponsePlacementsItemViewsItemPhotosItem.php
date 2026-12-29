@@ -29,8 +29,10 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
      * @param int|null $width The photo's width in pixels, so a host reserves the preview's shape before it loads; null while the photo has not finished uploading or its size is not known.
      * @param list<string>|null $garment The colours (`#rrggbb`, two for a heather) of the colour the photo shows, as its swatch draws them: a print's ink is drawn on them, with white laid under it for a print method that lays white (DTG, screen), on any garment but a white one. Null when the photo shows a colour that has no swatch: its garment is then read from the photo. Absent when the photo shows no colour in particular: it then shows the colour of the variant drawn on it (`garments`).
      * @param string|null $maskUrl The photo's own mask of the placement, its size, opened with no key: drawn through in place of the view's `maskUrl` on this photo. Absent, the view's.
-     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx|null $rectPx Where the print lies on this photo, placed by a `piece` of the photo's own surface map (`uvPassUrls`): the box the piece spans on it, null where it marks none. Absent, `mount.placementRectPx`, the view's.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh|null $mesh On a photo framed otherwise than its view, the mesh the print is laid through at its own place, in the photo's pixels. Absent, the view's, unless `rectPx` is given, which lays it flat there.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx|null $rectPx Where the print lies on this photo, where that is not where it lies on the view: placed by a `piece` of the photo's own surface map (`uvPassUrls`), the box the piece spans on it, null where it marks none; or, on a photo framed otherwise than its view, its own place. Absent, `mount.placementRectPx`, the view's.
      * @param array<string, string>|null $row The option values a photo is limited to, by option name: it shows only the variants in `variantRefs`, and no other variant has a photo on this view. Absent on a photo limited to none.
+     * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm|null $sourceWindowMm On a photo framed otherwise than its view, the part of the print it shows. Absent, the view's.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls|null $uvPassUrls The passes of the photo's own surface map, where it holds one that is not the view's (a colour's photo generated or replaced on its own): a print placed by a `piece` is read through these on this photo, in the box its piece spans on this map (the photo's `rectPx` on a view of one placement, its `regions[].rectPx` on a view of several). Absent, the view's `uvPassUrls`. A photo whose own map has a pass with no bytes is left out.
      */
     public function __construct(
@@ -42,8 +44,10 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
         public readonly ?int $width,
         public readonly ?array $garment = null,
         public readonly ?string $maskUrl = null,
+        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh $mesh = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx $rectPx = null,
         public readonly ?array $row = null,
+        public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm $sourceWindowMm = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls $uvPassUrls = null,
     ) {}
 
@@ -90,6 +94,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
                 ),
             ) : null,
             maskUrl: array_key_exists('maskUrl', $data) ? Decode::string($data['maskUrl'], $path . '.maskUrl') : null,
+            mesh: array_key_exists('mesh', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::fromArray(Decode::object($data['mesh'], $path . '.mesh'), $path . '.mesh') : null,
             rectPx: array_key_exists('rectPx', $data) ? Decode::nullable(
                 $data['rectPx'],
                 $path . '.rectPx',
@@ -100,6 +105,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
                 $path . '.row',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ) : null,
+            sourceWindowMm: array_key_exists('sourceWindowMm', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm::fromArray(Decode::object($data['sourceWindowMm'], $path . '.sourceWindowMm'), $path . '.sourceWindowMm') : null,
             uvPassUrls: array_key_exists('uvPassUrls', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls::fromArray(Decode::object($data['uvPassUrls'], $path . '.uvPassUrls'), $path . '.uvPassUrls') : null,
         );
         $model->decoded = $data;
@@ -132,11 +138,17 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
         if ($this->maskUrl !== null) {
             $data['maskUrl'] = $this->maskUrl;
         }
+        if ($this->mesh !== null) {
+            $data['mesh'] = Encode::model($this->mesh);
+        }
         if ($this->rectPx !== null) {
             $data['rectPx'] = Encode::model($this->rectPx);
         }
         if ($this->row !== null) {
             $data['row'] = Encode::object($this->row);
+        }
+        if ($this->sourceWindowMm !== null) {
+            $data['sourceWindowMm'] = Encode::model($this->sourceWindowMm);
         }
         if ($this->uvPassUrls !== null) {
             $data['uvPassUrls'] = Encode::model($this->uvPassUrls);
