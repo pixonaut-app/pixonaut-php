@@ -27,6 +27,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount|null $mount What the designer mounts this mockup with, as one of `mockups` with its view's `label`. Null when the photo has not finished uploading, its size is not known, or its view has no print area marked.
      * @param list<string> $variantRefs The refs of the blank's variants the photo shows, so a designer picks a view's photo of the variant chosen, retired variants among them. A photo that shows no value in particular shows every variant no other photo of the view shows, of those the view is shown on (`variantRefs`).
      * @param int|null $width The photo's width in pixels, so a host reserves the preview's shape before it loads; null while the photo has not finished uploading or its size is not known.
+     * @param bool|null $cloth Whether a print on this photo is lit as cloth, where that differs from the item's `cloth`: false on a photo of a cloth item of no kind that Pixonaut has not read, such as a tote laid flat, whose print is lit by the photo's own light and folds as on any item, and still printed as on cloth. Absent, the item's `cloth`.
      * @param list<string>|null $garment The colours (`#rrggbb`, two for a heather) of the colour the photo shows, as its swatch draws them: a print's ink is drawn on them, with white laid under it for a print method that lays white (DTG, screen), on any garment but a white one. Null when the photo shows a colour that has no swatch: its garment is then read from the photo. Absent when the photo shows no colour in particular: it then shows the colour of the variant drawn on it (`garments`).
      * @param string|null $maskUrl The photo's own mask of the placement, its size, opened with no key: drawn through in place of the view's `maskUrl` on this photo. Absent, the view's.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh|null $mesh On a photo framed otherwise than its view, the mesh the print is laid through at its own place, in the photo's pixels. Absent, the view's, unless `rectPx` is given, which lays it flat there.
@@ -42,6 +43,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
         public readonly string $thumbnailUrl,
         public readonly array $variantRefs,
         public readonly ?int $width,
+        public readonly ?bool $cloth = null,
         public readonly ?array $garment = null,
         public readonly ?string $maskUrl = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh $mesh = null,
@@ -84,6 +86,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
                 $path . '.width',
                 static fn(mixed $v, string $p): int => Decode::int($v, $p),
             ),
+            cloth: array_key_exists('cloth', $data) ? Decode::bool($data['cloth'], $path . '.cloth') : null,
             garment: array_key_exists('garment', $data) ? Decode::nullable(
                 $data['garment'],
                 $path . '.garment',
@@ -132,6 +135,9 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
         $data['thumbnailUrl'] = $this->thumbnailUrl;
         $data['variantRefs'] = $this->variantRefs;
         $data['width'] = $this->width;
+        if ($this->cloth !== null) {
+            $data['cloth'] = $this->cloth;
+        }
         if ($this->garment !== null) {
             $data['garment'] = $this->garment;
         }
