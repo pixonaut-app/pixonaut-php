@@ -1,5 +1,16 @@
 # Changelog
 
+## [43.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v42.0.0...v43.0.0) (2026-12-30)
+
+
+### ⚠ BREAKING CHANGES
+
+* new optional constructor arguments sort before existing ones on the mockup photo and region models (mesh, sourceWindowMm, cloth), BlanksVariantsListResponseOptionsItem (insides), and the Pixel*ConversationCardsValue models and their Current models (costs, notFollowed). A view's sourceWindowMm.xMm is no longer held to be at least 0.
+
+### Features
+
+* target the published Pixonaut API 20.0.0 ([96f9f6b](https://github.com/pixonaut-app/pixonaut-php/commit/96f9f6b34e29e222b9ed4e1ed71b32e3e62d9b08))
+
 ## [42.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v41.0.0...v42.0.0) (2026-12-22)
 
 Targets the Pixonaut API 19.0.0.
