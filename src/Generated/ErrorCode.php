@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated;
 
 /**
- * The error codes the API 19.0.0 spec names: its refusals (`x-refusals`), and the `error`
+ * The error codes the API 20.0.0 spec names: its refusals (`x-refusals`), and the `error`
  * values of every error answer. The client's own codes are on `ApiException`.
  */
 final class ErrorCode
@@ -121,6 +121,16 @@ final class ErrorCode
      * Documented with status 409.
      */
     public const BASE_ID_DELETED = 'base_id_deleted';
+
+    /**
+     * Documented with status 409.
+     */
+    public const BLANK_NOT_CONVERTED = 'blank_not_converted';
+
+    /**
+     * Documented with status 422.
+     */
+    public const BLANK_NOT_READY = 'blank_not_ready';
 
     /**
      * Documented with status 422.
@@ -358,11 +368,6 @@ final class ErrorCode
     public const DUPLICATE_CATEGORY = 'duplicate_category';
 
     /**
-     * Documented with status 409.
-     */
-    public const DUPLICATE_NAME = 'duplicate_name';
-
-    /**
      * Documented with status 422.
      */
     public const DUPLICATE_PAGE = 'duplicate_page';
@@ -473,7 +478,7 @@ final class ErrorCode
     public const IDEMPOTENCY_KEY_REUSED = 'idempotency_key_reused';
 
     /**
-     * Documented with status 500, 502, 503.
+     * Documented with status 500.
      */
     public const IMPORT_FAILED = 'import_failed';
 
@@ -793,16 +798,6 @@ final class ErrorCode
     public const NO_PREVIEW_TABLES = 'no_preview_tables';
 
     /**
-     * Documented with status 422.
-     */
-    public const NO_PRINTABLE_PLACEMENT = 'no_printable_placement';
-
-    /**
-     * Documented with status 422.
-     */
-    public const NO_PRINTSHOP_PHOTOS = 'no_printshop_photos';
-
-    /**
      * Documented with status 400.
      */
     public const NO_SESSION = 'no_session';
@@ -1076,6 +1071,11 @@ final class ErrorCode
      * Documented with status 400.
      */
     public const PRINT_AREA_FRAME_NOT_ALLOWED = 'print_area_frame_not_allowed';
+
+    /**
+     * Documented with status 422.
+     */
+    public const PRINT_AREA_UNSIZED = 'print_area_unsized';
 
     /**
      * Documented with status 503.
@@ -1363,26 +1363,6 @@ final class ErrorCode
     public const SAVED_ADDRESS_NOT_FOUND = 'saved_address_not_found';
 
     /**
-     * Documented with status 422.
-     */
-    public const SCENE_NOT_FOUND = 'scene_not_found';
-
-    /**
-     * Documented with status 422.
-     */
-    public const SCENE_RETIRED = 'scene_retired';
-
-    /**
-     * Documented with status 422.
-     */
-    public const SCENE_ROW_INVALID = 'scene_row_invalid';
-
-    /**
-     * Documented with status 422.
-     */
-    public const SCENE_VIEW_REPEATED = 'scene_view_repeated';
-
-    /**
      * Documented with status 409.
      */
     public const SDK_OUTDATED = 'sdk_outdated';
@@ -1461,16 +1441,6 @@ final class ErrorCode
      * Documented with status 400.
      */
     public const STATE_NEEDS_RETURN_URL = 'state_needs_return_url';
-
-    /**
-     * Documented with status 422.
-     */
-    public const STOCK_ITEM_COVERS_NO_PLACEMENT = 'stock_item_covers_no_placement';
-
-    /**
-     * Documented with status 422.
-     */
-    public const STOCK_ITEM_NOT_FOUND = 'stock_item_not_found';
 
     /**
      * Documented with status 507.
@@ -1698,6 +1668,11 @@ final class ErrorCode
     public const VARIANT_ROW_INVALID = 'variant_row_invalid';
 
     /**
+     * Documented with status 422.
+     */
+    public const VARIANT_VALUE_UNNAMED = 'variant_value_unnamed';
+
+    /**
      * Documented with status 409.
      */
     public const VERSION_EXISTS = 'version_exists';
@@ -1740,6 +1715,8 @@ final class ErrorCode
         'bad_json' => [400],
         'bad_request' => [400],
         'base_id_deleted' => [409],
+        'blank_not_converted' => [409],
+        'blank_not_ready' => [422],
         'blank_photo_uncategorised' => [422],
         'blank_referenced' => [409],
         'bleed_not_compositable' => [400],
@@ -1787,7 +1764,6 @@ final class ErrorCode
         'draft_invalid' => [422],
         'draft_refused' => [422],
         'duplicate_category' => [409],
-        'duplicate_name' => [409],
         'duplicate_page' => [422],
         'duplicate_placement' => [422],
         'embroidery_fee_unacknowledged' => [422],
@@ -1810,7 +1786,7 @@ final class ErrorCode
         'forbidden' => [403],
         'idempotency_key_in_use' => [409],
         'idempotency_key_reused' => [422],
-        'import_failed' => [500, 502, 503],
+        'import_failed' => [500],
         'ink_changed' => [409],
         'ink_mask_missing' => [422],
         'input_too_large' => [500],
@@ -1874,8 +1850,6 @@ final class ErrorCode
         'no_credentials' => [409],
         'no_photos' => [422],
         'no_preview_tables' => [404],
-        'no_printable_placement' => [422],
-        'no_printshop_photos' => [422],
         'no_session' => [400],
         'not_a_layout_proof' => [422],
         'not_a_picture' => [422],
@@ -1931,6 +1905,7 @@ final class ErrorCode
         'preview_failed' => [500],
         'preview_unavailable' => [503],
         'print_area_frame_not_allowed' => [400],
+        'print_area_unsized' => [422],
         'print_box_unavailable' => [503],
         'print_committed_elsewhere' => [422],
         'print_exceeds_machine' => [422],
@@ -1988,10 +1963,6 @@ final class ErrorCode
         'revision_changed' => [409],
         'sandbox_tenant' => [409],
         'saved_address_not_found' => [422],
-        'scene_not_found' => [422],
-        'scene_retired' => [422],
-        'scene_row_invalid' => [422],
-        'scene_view_repeated' => [422],
         'sdk_outdated' => [409],
         'sdk_version_invalid' => [400],
         'secret_key_required' => [403],
@@ -2008,8 +1979,6 @@ final class ErrorCode
         'spot_plate_required' => [422],
         'stale_update' => [409],
         'state_needs_return_url' => [400],
-        'stock_item_covers_no_placement' => [422],
-        'stock_item_not_found' => [422],
         'storage_quota_exceeded' => [507],
         'store_access_request_stale' => [409],
         'store_order_not_waiting' => [409],
@@ -2055,6 +2024,7 @@ final class ErrorCode
         'variant_required' => [422],
         'variant_retired' => [422],
         'variant_row_invalid' => [422],
+        'variant_value_unnamed' => [422],
         'version_exists' => [409],
         'window_refused' => [422],
         'workspace_suspended' => [403],

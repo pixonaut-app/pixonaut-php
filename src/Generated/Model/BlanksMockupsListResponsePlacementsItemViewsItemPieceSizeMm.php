@@ -11,7 +11,7 @@ use Pixonaut\Sdk\Model\Decode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
- * The print size on the model of the piece the region's `printWindowMm` lies on, in mm. Present with a print window only.
+ * The print size on the product of the piece the region's `printWindowMm` lies on, in mm: the window is placed on it. Present with a print window only.
  *
  * Schema: `GET /v1/blanks/{id}/mockups answer 200: $.placements[].views[].pieceSizeMm`.
  */

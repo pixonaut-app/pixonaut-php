@@ -8,6 +8,7 @@ namespace Pixonaut\Sdk\Generated\Model;
 
 use Pixonaut\Sdk\Exception\UnexpectedResponse;
 use Pixonaut\Sdk\Model\Decode;
+use Pixonaut\Sdk\Model\Encode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
@@ -23,11 +24,17 @@ final class PixelConversationGetResponseConversationCardsValueCurrent implements
     /**
      * @param string|null $name
      * @param list<string>|null $names
+     * @param list<string>|null $notFollowed
+     * @param PixelConversationGetResponseConversationCardsValueCurrentPhotoKinds|null $photoKinds
+     * @param list<string>|null $photos
      * @param list<string>|null $templates
      */
     public function __construct(
         public readonly ?string $name = null,
         public readonly ?array $names = null,
+        public readonly ?array $notFollowed = null,
+        public readonly ?PixelConversationGetResponseConversationCardsValueCurrentPhotoKinds $photoKinds = null,
+        public readonly ?array $photos = null,
         public readonly ?array $templates = null,
     ) {}
 
@@ -46,6 +53,17 @@ final class PixelConversationGetResponseConversationCardsValueCurrent implements
             names: array_key_exists('names', $data) ? Decode::list(
                 $data['names'],
                 $path . '.names',
+                static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
+            notFollowed: array_key_exists('notFollowed', $data) ? Decode::list(
+                $data['notFollowed'],
+                $path . '.notFollowed',
+                static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
+            photoKinds: array_key_exists('photoKinds', $data) ? PixelConversationGetResponseConversationCardsValueCurrentPhotoKinds::fromArray(Decode::object($data['photoKinds'], $path . '.photoKinds'), $path . '.photoKinds') : null,
+            photos: array_key_exists('photos', $data) ? Decode::list(
+                $data['photos'],
+                $path . '.photos',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ) : null,
             templates: array_key_exists('templates', $data) ? Decode::list(
@@ -77,6 +95,15 @@ final class PixelConversationGetResponseConversationCardsValueCurrent implements
         }
         if ($this->names !== null) {
             $data['names'] = $this->names;
+        }
+        if ($this->notFollowed !== null) {
+            $data['notFollowed'] = $this->notFollowed;
+        }
+        if ($this->photoKinds !== null) {
+            $data['photoKinds'] = Encode::model($this->photoKinds);
+        }
+        if ($this->photos !== null) {
+            $data['photos'] = $this->photos;
         }
         if ($this->templates !== null) {
             $data['templates'] = $this->templates;

@@ -7,14 +7,16 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated\Resource;
 
 use Pixonaut\Sdk\Exception\ApiException;
+use Pixonaut\Sdk\Generated\Model\BlanksFromCatalogueRequest;
+use Pixonaut\Sdk\Generated\Model\BlanksFromCatalogueResponse;
 use Pixonaut\Sdk\Generated\Model\BlanksGetResponse;
+use Pixonaut\Sdk\Generated\Model\BlanksImportGetResponse;
 use Pixonaut\Sdk\Generated\Model\BlanksListResponse;
 use Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse;
 use Pixonaut\Sdk\Generated\Model\BlanksPlacementsFittingTemplatesListResponse;
 use Pixonaut\Sdk\Generated\Model\BlanksPreviewTablesGetResponse;
 use Pixonaut\Sdk\Generated\Model\BlanksVariantsCostsResponse;
 use Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponse;
-use Pixonaut\Sdk\Generated\Model\ScenesListResponse;
 use Pixonaut\Sdk\Http\Binary;
 use Pixonaut\Sdk\Model\Decode;
 use Pixonaut\Sdk\Pixonaut;
@@ -31,14 +33,15 @@ final class Blanks
      */
     public const OPERATIONS = [
         'list' => 'blanks.list',
+        'importFromCatalogue' => 'blanks.fromCatalogue',
         'get' => 'blanks.get',
+        'getImport' => 'blanks.import.get',
         'listMockups' => 'blanks.mockups.list',
         'listPlacementFittingTemplates' => 'blanks.placements.fittingTemplates.list',
         'getPreviewTables' => 'blanks.previewTables.get',
         'listVariants' => 'blanks.variants.list',
         'listVariantCosts' => 'blanks.variants.costs',
         'getViewMockup' => 'blanks.views.mockup.get',
-        'listScenes' => 'scenes.list',
     ];
 
     public function __construct(
@@ -84,6 +87,26 @@ final class Blanks
     }
 
     /**
+     * Import a printshop's products as blanks.
+     *
+     * `POST /v1/blanks/from-catalogue`
+     *
+     * @param BlanksFromCatalogueRequest $body
+     *
+     * @throws ApiException When Pixonaut refuses the request (documented: `connection_not_found`, `db_error`, `feature_disabled`, `forbidden`, `invalid_body`, `no_credentials`, `origin_forbidden`, `payload_too_large`, `sandbox_tenant`, `unauthorized`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
+     */
+    public function importFromCatalogue(BlanksFromCatalogueRequest $body): BlanksFromCatalogueResponse
+    {
+        $result = $this->pixonaut->call(
+            'blanks.fromCatalogue',
+            body: $body->toArray(),
+        );
+        return $result->decode(
+            static fn(mixed $json): BlanksFromCatalogueResponse => BlanksFromCatalogueResponse::fromArray(Decode::object($json, '$'), '$'),
+        );
+    }
+
+    /**
      * Read a blank.
      *
      * `GET /v1/blanks/{id}`
@@ -104,6 +127,26 @@ final class Blanks
     }
 
     /**
+     * Read how a blank's import stands.
+     *
+     * `GET /v1/blanks/{id}/import`
+     *
+     * @param string $id
+     *
+     * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `not_found`, `origin_forbidden`, `unauthorized`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
+     */
+    public function getImport(string $id): BlanksImportGetResponse
+    {
+        $result = $this->pixonaut->call(
+            'blanks.import.get',
+            path: ['id' => $id],
+        );
+        return $result->decode(
+            static fn(mixed $json): BlanksImportGetResponse => BlanksImportGetResponse::fromArray(Decode::object($json, '$'), '$'),
+        );
+    }
+
+    /**
      * List a blank's placements, views and mockups.
      *
      * `GET /v1/blanks/{id}/mockups`
@@ -111,7 +154,7 @@ final class Blanks
      * @param string $id
      * @param string|null $lang The language the blank's options, their values and its views are named in, one of `en`, `sv`, `de`, `fr`, `es`, `nl`, `da`, `nb`, `fi`: each name the blank has in it, else its own. Absent, every name is its own.
      *
-     * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `not_found`, `origin_forbidden`, `print_box_unavailable`, `rate_limited`, `unauthorized`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
+     * @throws ApiException When Pixonaut refuses the request (documented: `blank_not_converted`, `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `not_found`, `origin_forbidden`, `print_box_unavailable`, `rate_limited`, `unauthorized`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
      */
     public function listMockups(string $id, ?string $lang = null): BlanksMockupsListResponse
     {
@@ -228,7 +271,7 @@ final class Blanks
      * @param string|null $prints What each region shows: `placementId:templateId@version` pairs, comma-separated, each a published template. A region left out shows its placement's fill colour, or the photo alone.
      * @param string|null $size The long edge in pixels, clamped to the sizes the api renders.
      *
-     * @throws ApiException When Pixonaut refuses the request (documented: `artwork_decode_failed`, `asset_store_unavailable`, `assets_unavailable`, `composite_failed`, `db_error`, `downscale_size_overflow`, `encode_failed`, `feature_disabled`, `input_too_large`, `invalid_query`, `mockup_cut_unreadable`, `mockup_cut_unusable`, `mockup_mask_decode_failed`, `mockup_mask_unreadable`, `mockup_mesh_unreadable`, `mockup_mesh_unusable`, `mockup_placed_box_empty`, `mockup_rect_outside_photo`, `mockup_rect_unusable`, `mockup_uv_decode_failed`, `mockup_uv_pass_mismatch`, `mockup_uv_unreadable`, `mockup_uv_view_missing`, `mockup_warp_unreadable`, `origin_forbidden`, `photo_decode_failed`, `print_box_unavailable`, `prints_invalid`, `rate_limited`, `template_defaults_invalid`, `unauthorized`, `unknown_variant`, `variant_has_no_photo`, `variant_retired`), or cannot be reached.
+     * @throws ApiException When Pixonaut refuses the request (documented: `artwork_decode_failed`, `asset_store_unavailable`, `assets_unavailable`, `blank_not_converted`, `composite_failed`, `db_error`, `downscale_size_overflow`, `encode_failed`, `feature_disabled`, `input_too_large`, `invalid_query`, `mockup_cut_unreadable`, `mockup_cut_unusable`, `mockup_mask_decode_failed`, `mockup_mask_unreadable`, `mockup_mesh_unreadable`, `mockup_mesh_unusable`, `mockup_placed_box_empty`, `mockup_rect_outside_photo`, `mockup_rect_unusable`, `mockup_uv_decode_failed`, `mockup_uv_pass_mismatch`, `mockup_uv_unreadable`, `mockup_uv_view_missing`, `mockup_warp_unreadable`, `origin_forbidden`, `photo_decode_failed`, `print_box_unavailable`, `prints_invalid`, `rate_limited`, `template_defaults_invalid`, `unauthorized`, `unknown_variant`, `variant_has_no_photo`, `variant_retired`), or cannot be reached.
      */
     public function getViewMockup(string $id, string $viewId, ?string $variant = null, ?string $prints = null, ?string $size = null): Binary
     {
@@ -238,45 +281,5 @@ final class Blanks
             query: ['variant' => $variant, 'prints' => $prints, 'size' => $size],
         );
         return $result->binary();
-    }
-
-    /**
-     * List the library's scenes.
-     *
-     * `GET /v1/scenes`
-     *
-     * @param string|null $stockItem Only this stock item's scenes, by its key: no setting, which shows none.
-     * @param string|null $kind Only scenes of this kind.
-     * @param string|null $setting Only scenes of this setting, by its key as `facets` answers it. A value no scene has answers no scenes.
-     * @param string|null $person Only scenes of this person, by its key as `facets` answers it. A value no scene has answers no scenes.
-     * @param string|null $pose Only scenes of this pose, by its key as `facets` answers it. A value no scene has answers no scenes.
-     * @param string|null $accepts Only scenes with an anchor a product may sit at this way.
-     * @param string|null $forBlank A blank's id: each scene then says, in `offers`, which of that blank's rows it can show. It narrows nothing.
-     * @param string|null $forKind A product kind, for a product that is no blank yet or to list only what fits a blank's: only scenes that can show a product of this kind (a setting with an anchor it sits at, a studio style with a camera it is drawn from, a garment's cut-out and a scene photographing a stock item of the kind), each saying where in `offers`. Sizes are judged only with `forBlank`.
-     * @param string|null $forCut With `forKind=garment-cut`, the garment's cut: only scenes and cut-outs of that garment. Left out, every garment's.
-     * @param string|null $view `picker`: the list as a picker reads it once, to narrow by product, setting, person and pose itself with no further request. It is lighter: no scene says its `geometry` or its `layerUrls` (both null) and no refused row its `reason`. `forKind` then narrows nothing: every scene is listed with every place it can show a product, each place saying in `fitsKind` whether a product of that kind fits there, and `makeCredits` says what composing a scene would cost. Left out, the whole list.
-     *
-     * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `not_found`, `origin_forbidden`, `unauthorized`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
-     */
-    public function listScenes(?string $stockItem = null, ?string $kind = null, ?string $setting = null, ?string $person = null, ?string $pose = null, ?string $accepts = null, ?string $forBlank = null, ?string $forKind = null, ?string $forCut = null, ?string $view = null): ScenesListResponse
-    {
-        $result = $this->pixonaut->call(
-            'scenes.list',
-            query: [
-                'stockItem' => $stockItem,
-                'kind' => $kind,
-                'setting' => $setting,
-                'person' => $person,
-                'pose' => $pose,
-                'accepts' => $accepts,
-                'forBlank' => $forBlank,
-                'forKind' => $forKind,
-                'forCut' => $forCut,
-                'view' => $view,
-            ],
-        );
-        return $result->decode(
-            static fn(mixed $json): ScenesListResponse => ScenesListResponse::fromArray(Decode::object($json, '$'), '$'),
-        );
     }
 }

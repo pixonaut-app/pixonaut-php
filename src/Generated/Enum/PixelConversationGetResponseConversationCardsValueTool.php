@@ -143,44 +143,6 @@ final class PixelConversationGetResponseConversationCardsValueTool
 
     public const GENERATE_LAYER_IMAGE = 'generate_layer_image';
 
-    public const DELETE_PHOTO_PERSON = 'delete_photo_person';
-
-    public const DELETE_PHOTO_SETTING = 'delete_photo_setting';
-
-    public const GENERATE_BLANK_VIEW = 'generate_blank_view';
-
-    public const ADD_BLANK_VIEW_CANDIDATES = 'add_blank_view_candidates';
-
-    public const CHANGE_BLANK_VIEW_CANDIDATE = 'change_blank_view_candidate';
-
-    public const APPROVE_BLANK_VIEW_CANDIDATE = 'approve_blank_view_candidate';
-
-    public const DISCARD_BLANK_VIEW_GENERATION = 'discard_blank_view_generation';
-
-    public const CANCEL_BLANK_VIEW_GENERATION = 'cancel_blank_view_generation';
-
-    public const BUY_BLANK_VIEW_COLOURS = 'buy_blank_view_colours';
-
-    public const CANCEL_BLANK_VIEW_COLOURS = 'cancel_blank_view_colours';
-
-    public const KEEP_BLANK_VIEW_COLOUR = 'keep_blank_view_colour';
-
-    public const BUY_BLANK_VIEW_SIZES = 'buy_blank_view_sizes';
-
-    public const FIT_BLANK_VIEW = 'fit_blank_view';
-
-    public const RETRY_BLANK_VIEW_PRINT_AREA = 'retry_blank_view_print_area';
-
-    public const SET_BLANK_VIEW_PRINT_AREA = 'set_blank_view_print_area';
-
-    public const COMPOSE_SCENE = 'compose_scene';
-
-    public const KEEP_SCENE_CANDIDATE = 'keep_scene_candidate';
-
-    public const DISCARD_SCENE_COMPOSITION = 'discard_scene_composition';
-
-    public const REPLACE_SCENE_PHOTO = 'replace_scene_photo';
-
     public const UPDATE_CREDIT_CONFIRMATION = 'update_credit_confirmation';
 
     public const RESTORE_TEMPLATE_REVISION = 'restore_template_revision';
@@ -198,6 +160,8 @@ final class PixelConversationGetResponseConversationCardsValueTool
     public const UPDATE_BLANK_VARIANT = 'update_blank_variant';
 
     public const EDIT_BLANK_VARIANTS = 'edit_blank_variants';
+
+    public const SET_BLANK_COSTS = 'set_blank_costs';
 
     public const RENAME_BLANK_CATEGORY = 'rename_blank_category';
 
@@ -233,17 +197,53 @@ final class PixelConversationGetResponseConversationCardsValueTool
 
     public const APPLY_AUTOMATION_TO_PAST_EVENTS = 'apply_automation_to_past_events';
 
-    public const BIND_SCENES = 'bind_scenes';
-
     public const SET_BLANK_VIEW_ORDER = 'set_blank_view_order';
 
     public const UPDATE_BLANK_VIEW = 'update_blank_view';
 
     public const DELETE_BLANK_VIEW = 'delete_blank_view';
 
+    public const MOVE_BLANK_PHOTO_TO_OWN_VIEW = 'move_blank_photo_to_own_view';
+
     public const UPDATE_PANEL_LAYOUT = 'update_panel_layout';
 
     public const DELETE_PANEL_LAYOUT = 'delete_panel_layout';
+
+    public const DELETE_KEPT_PANEL_LAYOUT = 'delete_kept_panel_layout';
+
+    public const GENERATE_BLANK_PHOTOS = 'generate_blank_photos';
+
+    public const APPROVE_BLANK_PHOTO = 'approve_blank_photo';
+
+    public const APPROVE_BLANK_PHOTOS = 'approve_blank_photos';
+
+    public const DISCARD_BLANK_PHOTO = 'discard_blank_photo';
+
+    public const CANCEL_BLANK_PHOTO = 'cancel_blank_photo';
+
+    public const DISMISS_BLANK_PHOTO = 'dismiss_blank_photo';
+
+    public const STRENGTHEN_BLANK_COLOUR_PHOTOS = 'strengthen_blank_colour_photos';
+
+    public const GENERATE_FIRST_PHOTOS = 'generate_first_photos';
+
+    public const FIT_PRINT_AREA = 'fit_print_area';
+
+    public const CREATE_BLANK_FROM_DRAFT = 'create_blank_from_draft';
+
+    public const SET_STUDIO_BACKDROP = 'set_studio_backdrop';
+
+    public const RENAME_PHOTO_STYLE_ITEM = 'rename_photo_style_item';
+
+    public const REPLACE_PHOTO_STYLE_WORDS = 'replace_photo_style_words';
+
+    public const SET_PHOTO_STYLE_ITEM_OFFERED = 'set_photo_style_item_offered';
+
+    public const GENERATE_PHOTO_STYLE_PICTURE = 'generate_photo_style_picture';
+
+    public const DELETE_PHOTO_SETTING = 'delete_photo_setting';
+
+    public const DELETE_PHOTO_PERSON = 'delete_photo_person';
 
     public const UPDATE_MACHINE_PROFILES = 'update_machine_profiles';
 
@@ -462,25 +462,6 @@ final class PixelConversationGetResponseConversationCardsValueTool
         self::MASK_PICTURE,
         self::ESTIMATE_DEPTH,
         self::GENERATE_LAYER_IMAGE,
-        self::DELETE_PHOTO_PERSON,
-        self::DELETE_PHOTO_SETTING,
-        self::GENERATE_BLANK_VIEW,
-        self::ADD_BLANK_VIEW_CANDIDATES,
-        self::CHANGE_BLANK_VIEW_CANDIDATE,
-        self::APPROVE_BLANK_VIEW_CANDIDATE,
-        self::DISCARD_BLANK_VIEW_GENERATION,
-        self::CANCEL_BLANK_VIEW_GENERATION,
-        self::BUY_BLANK_VIEW_COLOURS,
-        self::CANCEL_BLANK_VIEW_COLOURS,
-        self::KEEP_BLANK_VIEW_COLOUR,
-        self::BUY_BLANK_VIEW_SIZES,
-        self::FIT_BLANK_VIEW,
-        self::RETRY_BLANK_VIEW_PRINT_AREA,
-        self::SET_BLANK_VIEW_PRINT_AREA,
-        self::COMPOSE_SCENE,
-        self::KEEP_SCENE_CANDIDATE,
-        self::DISCARD_SCENE_COMPOSITION,
-        self::REPLACE_SCENE_PHOTO,
         self::UPDATE_CREDIT_CONFIRMATION,
         self::RESTORE_TEMPLATE_REVISION,
         self::DELETE_TEMPLATE,
@@ -490,6 +471,7 @@ final class PixelConversationGetResponseConversationCardsValueTool
         self::CANCEL_RUN,
         self::UPDATE_BLANK_VARIANT,
         self::EDIT_BLANK_VARIANTS,
+        self::SET_BLANK_COSTS,
         self::RENAME_BLANK_CATEGORY,
         self::SET_BLANK_CATEGORY_DEFAULTS,
         self::DELETE_BLANK_CATEGORY,
@@ -507,12 +489,30 @@ final class PixelConversationGetResponseConversationCardsValueTool
         self::RESUME_AUTOMATION_FIRING,
         self::RETRY_AUTOMATION_FIRING,
         self::APPLY_AUTOMATION_TO_PAST_EVENTS,
-        self::BIND_SCENES,
         self::SET_BLANK_VIEW_ORDER,
         self::UPDATE_BLANK_VIEW,
         self::DELETE_BLANK_VIEW,
+        self::MOVE_BLANK_PHOTO_TO_OWN_VIEW,
         self::UPDATE_PANEL_LAYOUT,
         self::DELETE_PANEL_LAYOUT,
+        self::DELETE_KEPT_PANEL_LAYOUT,
+        self::GENERATE_BLANK_PHOTOS,
+        self::APPROVE_BLANK_PHOTO,
+        self::APPROVE_BLANK_PHOTOS,
+        self::DISCARD_BLANK_PHOTO,
+        self::CANCEL_BLANK_PHOTO,
+        self::DISMISS_BLANK_PHOTO,
+        self::STRENGTHEN_BLANK_COLOUR_PHOTOS,
+        self::GENERATE_FIRST_PHOTOS,
+        self::FIT_PRINT_AREA,
+        self::CREATE_BLANK_FROM_DRAFT,
+        self::SET_STUDIO_BACKDROP,
+        self::RENAME_PHOTO_STYLE_ITEM,
+        self::REPLACE_PHOTO_STYLE_WORDS,
+        self::SET_PHOTO_STYLE_ITEM_OFFERED,
+        self::GENERATE_PHOTO_STYLE_PICTURE,
+        self::DELETE_PHOTO_SETTING,
+        self::DELETE_PHOTO_PERSON,
         self::UPDATE_MACHINE_PROFILES,
         self::SET_TEMPLATE_SHOWCASES,
         self::CREATE_ORDER,

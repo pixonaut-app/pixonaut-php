@@ -27,20 +27,13 @@ final class BlanksMockupsListResponseViewsItem implements Model
      * @param string $id The view's id, unique within the blank.
      * @param BlanksMockupsListResponseViewsItemPhotoSizePx|null $photoSizePx The pixel size every photo of the view has; null while it has none.
      * @param list<BlanksMockupsListResponseViewsItemPhotosItem> $photos The view's photos whose upload has finished, in stored order.
-     * @param list<BlanksMockupsListResponseViewsItemRegionsItem> $regions The view's print regions, in the order they are drawn.
-     * @param string|null $camera On a studio style's view, the camera of the style it is seen from: a blank shows one style once for each camera, and this says which this view is.
-     *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksMockupsListResponseViewsItemCamera}.
-     * @param BlanksMockupsListResponseViewsItemFacets|null $facets On a scene's view, the setting, person and pose its scene is chosen by, which a reader groups a product's views with.
-     * @param bool|null $marksFrame On a scene's view, whether its picture marks a frame round the print, which a variant's frame paints. A view that marks none is painted in the variant's colour, whatever frame it has. Absent, a variant's frame is painted as it always was.
-     * @param int|null $position The view's place in the blank's one list of views and scenes, from 0. The first with a photo is the blank's picture. Read only.
-     * @param string|null $sceneId The scene this view shows. A scene's view is built from the blank's chosen scenes and is read only.
-     * @param int|null $scenePosition On a scene's view, its `position`, for a reader that orders scenes by it.
-     * @param string|null $source Where the view's photos come from: `stock` (a scene from the library), `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
+     * @param list<BlanksMockupsListResponseViewsItemRegionsItem> $regions The view's print regions, in the order they are drawn. A placement left out of `placements` is left out here too.
+     * @param int|null $position The view's place in the blank's one list of views, from 0. The first with a photo is the blank's picture. Read only.
+     * @param string|null $source Where the view's photos come from: `catalogue` (the printshop's), `own` (the merchant's) or `generated` (generated for the blank, with colour photos and layers). Read only.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksMockupsListResponseViewsItemSource}.
-     * @param bool|null $takesDye On a scene's view, whether a variant's colour recolours it. One that takes none shows only the variants of its colour.
-     * @param bool|null $turned On a setting's view, true where it shows the product turned half round on its axis: a mug with its handle on the right and the other half of its wrap to the camera. A blank shows a setting once each way round.
+     * @param BlanksMockupsListResponseViewsItemStandIn|null $standIn The photo the view shows for the variants it is shown on and has no photo of their own for, and which values that photo really shows, so a designer can say the colour on screen is another's. These variants are in no photo's `variantRefs`. Absent when every variant has its own photo on the view.
      * @param BlanksMockupsListResponseViewsItemUvPassUrls|null $uvPassUrls The maps the view was rendered with from a 3D model of the product, each the view's photo size, opened with no key: a region naming a `piece` is read through them. Absent on a view of photos. Valid as long as a photo's `url`.
-     * @param BlanksMockupsListResponseViewsItemZoomTier|null $zoomTier On a scene's view, its files at the zoom tier: the same view with more pixels, for a preview zoomed past this one's. Each is as large as `photoSizePx`, and a region covers the whole of it.
+     * @param list<string>|null $variantRefs The variants the view is shown on, where it is shown on only some of them, such as a photo taken per size: a variant it does not list has no picture of the view, neither its own photo nor another's in its place. Views of one label and placement whose variantRefs share none are one view, one photo per size say: count them once. Absent on a view shown on every variant. Read only.
      */
     public function __construct(
         public readonly string $id,
@@ -48,17 +41,11 @@ final class BlanksMockupsListResponseViewsItem implements Model
         public readonly ?BlanksMockupsListResponseViewsItemPhotoSizePx $photoSizePx,
         public readonly array $photos,
         public readonly array $regions,
-        public readonly ?string $camera = null,
-        public readonly ?BlanksMockupsListResponseViewsItemFacets $facets = null,
-        public readonly ?bool $marksFrame = null,
         public readonly ?int $position = null,
-        public readonly ?string $sceneId = null,
-        public readonly ?int $scenePosition = null,
         public readonly ?string $source = null,
-        public readonly ?bool $takesDye = null,
-        public readonly ?bool $turned = null,
+        public readonly ?BlanksMockupsListResponseViewsItemStandIn $standIn = null,
         public readonly ?BlanksMockupsListResponseViewsItemUvPassUrls $uvPassUrls = null,
-        public readonly ?BlanksMockupsListResponseViewsItemZoomTier $zoomTier = null,
+        public readonly ?array $variantRefs = null,
     ) {}
 
     /**
@@ -89,17 +76,15 @@ final class BlanksMockupsListResponseViewsItem implements Model
                 $path . '.regions',
                 static fn(mixed $v, string $p): BlanksMockupsListResponseViewsItemRegionsItem => BlanksMockupsListResponseViewsItemRegionsItem::fromArray(Decode::object($v, $p), $p),
             ),
-            camera: array_key_exists('camera', $data) ? Decode::string($data['camera'], $path . '.camera') : null,
-            facets: array_key_exists('facets', $data) ? BlanksMockupsListResponseViewsItemFacets::fromArray(Decode::object($data['facets'], $path . '.facets'), $path . '.facets') : null,
-            marksFrame: array_key_exists('marksFrame', $data) ? Decode::bool($data['marksFrame'], $path . '.marksFrame') : null,
             position: array_key_exists('position', $data) ? Decode::int($data['position'], $path . '.position') : null,
-            sceneId: array_key_exists('sceneId', $data) ? Decode::string($data['sceneId'], $path . '.sceneId') : null,
-            scenePosition: array_key_exists('scenePosition', $data) ? Decode::int($data['scenePosition'], $path . '.scenePosition') : null,
             source: array_key_exists('source', $data) ? Decode::string($data['source'], $path . '.source') : null,
-            takesDye: array_key_exists('takesDye', $data) ? Decode::bool($data['takesDye'], $path . '.takesDye') : null,
-            turned: array_key_exists('turned', $data) ? Decode::bool($data['turned'], $path . '.turned') : null,
+            standIn: array_key_exists('standIn', $data) ? BlanksMockupsListResponseViewsItemStandIn::fromArray(Decode::object($data['standIn'], $path . '.standIn'), $path . '.standIn') : null,
             uvPassUrls: array_key_exists('uvPassUrls', $data) ? BlanksMockupsListResponseViewsItemUvPassUrls::fromArray(Decode::object($data['uvPassUrls'], $path . '.uvPassUrls'), $path . '.uvPassUrls') : null,
-            zoomTier: array_key_exists('zoomTier', $data) ? BlanksMockupsListResponseViewsItemZoomTier::fromArray(Decode::object($data['zoomTier'], $path . '.zoomTier'), $path . '.zoomTier') : null,
+            variantRefs: array_key_exists('variantRefs', $data) ? Decode::list(
+                $data['variantRefs'],
+                $path . '.variantRefs',
+                static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
         );
         $model->decoded = $data;
         return $model;
@@ -130,38 +115,20 @@ final class BlanksMockupsListResponseViewsItem implements Model
             static fn(BlanksMockupsListResponseViewsItemRegionsItem $v): mixed => Encode::model($v),
             $this->regions,
         );
-        if ($this->camera !== null) {
-            $data['camera'] = $this->camera;
-        }
-        if ($this->facets !== null) {
-            $data['facets'] = Encode::model($this->facets);
-        }
-        if ($this->marksFrame !== null) {
-            $data['marksFrame'] = $this->marksFrame;
-        }
         if ($this->position !== null) {
             $data['position'] = $this->position;
-        }
-        if ($this->sceneId !== null) {
-            $data['sceneId'] = $this->sceneId;
-        }
-        if ($this->scenePosition !== null) {
-            $data['scenePosition'] = $this->scenePosition;
         }
         if ($this->source !== null) {
             $data['source'] = $this->source;
         }
-        if ($this->takesDye !== null) {
-            $data['takesDye'] = $this->takesDye;
-        }
-        if ($this->turned !== null) {
-            $data['turned'] = $this->turned;
+        if ($this->standIn !== null) {
+            $data['standIn'] = Encode::model($this->standIn);
         }
         if ($this->uvPassUrls !== null) {
             $data['uvPassUrls'] = Encode::model($this->uvPassUrls);
         }
-        if ($this->zoomTier !== null) {
-            $data['zoomTier'] = Encode::model($this->zoomTier);
+        if ($this->variantRefs !== null) {
+            $data['variantRefs'] = $this->variantRefs;
         }
         return $data;
     }

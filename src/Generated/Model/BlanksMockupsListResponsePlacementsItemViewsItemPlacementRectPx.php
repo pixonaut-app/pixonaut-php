@@ -11,7 +11,7 @@ use Pixonaut\Sdk\Model\Decode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
- * Where the print sits on every photo of the view, in the photo's pixels; null while it is not marked.
+ * Where the print sits on every photo of the view, in the photo's pixels: on a view printed through a `piece` of its surface map, the box the piece spans on the map. Null while it is not marked, or its piece is not on the map or the map cannot be read.
  *
  * Schema: `GET /v1/blanks/{id}/mockups answer 200: $.placements[].views[].placementRectPx`.
  */

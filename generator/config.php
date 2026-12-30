@@ -89,7 +89,8 @@ return [
         'blanks.variants.costs' => 'listVariantCosts',
         // The printshop's catalogue is on its resource, beside its connections.
         'printshopCatalogueProducts.list' => 'listCatalogueProducts',
-        'printshopCatalogueProducts.importBlank' => 'importCatalogueProduct',
+        // The operation id names where the blanks come from, not what the method does.
+        'blanks.fromCatalogue' => 'importFromCatalogue',
         // `createPrintOrder` would read as making a print.
         'prints.orders.create' => 'createForPrint',
         // Every round shape the picture holds; a status, not a verb.
@@ -116,7 +117,6 @@ return [
     // `UnknownVariant`, where a closed union refuses the whole answer.
     'openUnions' => [
         '.productModels[].model' => 'A product kind added later must not stop a store reading its other blanks.',
-        '.stockItems[].model' => 'A stock item is of the same kinds as a blank; one added later must not stop the scenes being read.',
     ],
 
     // Fields of an answer named like a secret (`key`, `secret`, `token`)
@@ -124,12 +124,6 @@ return [
     'notSecret' => [
         'automations.placeholders' => [
             '$.namespaces[].placeholders[].token' => 'The placeholder as a text writes it, e.g. `{order.id}`.',
-        ],
-        'blanks.mockups.list' => [
-            '$.placements[].views[].facets.person.key' => 'The person facet\'s value, the same on every scene that names it.',
-            '$.placements[].views[].facets.setting.key' => 'The setting facet\'s value, the same on every scene that names it.',
-            '$.views[].facets.person.key' => 'The person facet\'s value, the same on every scene that names it.',
-            '$.views[].facets.setting.key' => 'The setting facet\'s value, the same on every scene that names it.',
         ],
         'designs.correctionProofs.create' => [
             '$.proofToken' => 'Names the proof; redeeming it takes a secret or integration key.',
@@ -146,15 +140,6 @@ return [
         'proofSets.get' => [
             '$.proofs[].key' => 'The side\'s key on the designer link, e.g. `cover`.',
             '$.proofs[].proofToken' => 'Names the proof; redeeming it takes a secret or integration key.',
-        ],
-        'scenes.list' => [
-            '$.facets.people[].key' => 'The person facet\'s value, as a scene holds it.',
-            '$.facets.poses[].key' => 'The pose facet\'s value, as a scene holds it.',
-            '$.facets.settings[].key' => 'The setting facet\'s value, as a scene holds it.',
-            '$.scenes[].geometry.anchors[].key' => 'The anchor\'s name within its scene.',
-            '$.scenes[].geometry.studio.cameras[].key' => 'The studio camera\'s name.',
-            '$.stockItems[].areas[].key' => 'The print area\'s name.',
-            '$.stockItems[].key' => 'The stock item\'s name.',
         ],
         'shareLinks.designer.get' => [
             '$.sides[].key' => 'The side\'s short name, such as `front`.',

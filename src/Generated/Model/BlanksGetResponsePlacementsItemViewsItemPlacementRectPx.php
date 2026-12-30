@@ -11,7 +11,7 @@ use Pixonaut\Sdk\Model\Decode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
- * Where the print area sits on its photos, unless one has its own, in the original photo's pixels; null until marked.
+ * Where the print area sits on its photos, unless one has its own, in the original photo's pixels; null until marked, and in a list of blanks for a print placed by a map's piece.
  *
  * Schema: `GET /v1/blanks/{id} answer 200: $.placements[].views[].placementRectPx`.
  */

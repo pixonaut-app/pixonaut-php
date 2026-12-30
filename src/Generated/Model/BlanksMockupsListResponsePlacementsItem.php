@@ -22,15 +22,16 @@ final class BlanksMockupsListResponsePlacementsItem implements Model
     private ?array $decoded = null;
 
     /**
-     * @param list<BlanksMockupsListResponsePlacementsItemAreasItem> $areas The placement's print area per row of the options the blank's print areas change with (`areasVaryBy` on the variants read): a design on a variant is printed at the area of that variant's row, at its usual size when none is chosen, and cut to the row's shape. Empty when the area is the same at every size.
+     * @param list<BlanksMockupsListResponsePlacementsItemAreasItem> $areas The placement's print area per row of the options the blank's print areas change with (`areasVaryBy` on the variants read): a design on a variant is printed at the area of that variant's row, at its usual size when none is chosen, and cut to the row's shape. Empty when the area is the same at every size and printed as it lies.
      * @param string $coverage `full` when a print covers the placement's whole area, `within` when it is placed inside it.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksMockupsListResponsePlacementsItemCoverage}.
+     * @param string $name The placement's name: in `lang` where it has one, else its own.
      * @param list<BlanksMockupsListResponsePlacementsItemViewsItem> $views
      * @param string|null $fillColour The colour, `#rrggbb`, a view of several placements shows in this placement's region while it has no print. Absent when the placement names none.
      * @param float|null $foldMm How far in from the print's edge the product folds, in millimetres, on one that folds, such as a canvas round its frame: a designer draws the fold over the design. Absent on a product that does not fold.
      * @param BlanksMockupsListResponsePlacementsItemLinkWith|null $linkWith The placement it is linked with by default, and whether its print is mirrored then: a designer linking the blank's suggested groups joins the two. Absent when it suggests none.
      * @param BlanksMockupsListResponsePlacementsItemPages|null $pages The page counts it is printed at, each page this placement's print area, such as a notebook's inner pages: a designer designs each page. Absent on a placement of one page.
-     * @param string|null $printMethod How the placement is printed: its own, else its blank category's. Absent when neither names one.
+     * @param string|null $printMethod How the placement's print is drawn on its photos: its own method, else the one it inherits (its blank category's or its printshop's), else the one its item's material is usually printed by (`dtg` on cloth, `sublimation` on a hard item, `digital` on paper). Absent when none of them says.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksMockupsListResponsePlacementsItemPrintMethod}.
      * @param BlanksMockupsListResponsePlacementsItemShape|null $shape Where on the product a print may go: the outline, then each cut-out, in fractions of the print area, filled even-odd. A preview clips the print to it and draws it as a guide. Absent when the whole rectangle is printed.
      */

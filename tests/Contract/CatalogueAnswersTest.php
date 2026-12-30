@@ -5,22 +5,20 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Tests\Contract;
 
 use PHPUnit\Framework\TestCase;
-use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsImportBlankRequest;
-use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsImportBlankResponse200;
-use Pixonaut\Sdk\Generated\Model\PrintshopCatalogueProductsImportBlankResponse202;
+use Pixonaut\Sdk\Generated\Model\BlanksFromCatalogueRequest;
+use Pixonaut\Sdk\Generated\Model\BlanksFromCatalogueRequestProductsItem;
+use Pixonaut\Sdk\Generated\Model\BlanksFromCatalogueResponseResultsItemStarted;
 use Pixonaut\Sdk\Tests\Contract\Support\ContractClient;
 
 /**
- * A printshop's catalogue as the API answers it: its products, and a product
- * imported as a blank, either still being filled in by a job or imported
- * before. Every answer is the spec's own example (the fake checks it), and the
+ * A printshop's catalogue as the API answers it: its products, the products
+ * imported as blanks, each answered its own result, and how an import
+ * stands. Every answer is the spec's own example (the fake checks it), and the
  * SDK reads it.
  */
 final class CatalogueAnswersTest extends TestCase
 {
     private const HTTP_OK = 200;
-
-    private const HTTP_ACCEPTED = 202;
 
     private const CONNECTION_ID = 'psc_printful';
 
@@ -42,32 +40,34 @@ final class CatalogueAnswersTest extends TestCase
         self::assertNotNull($product->importedBlankId);
     }
 
-    public function testAProductBeingImportedIsReadWithItsJob(): void
+    public function testEachProductOfAnImportIsAnsweredItsOwnResult(): void
     {
         $client = new ContractClient();
-        $client->fake()->answerExample('printshopCatalogueProducts.importBlank', self::HTTP_ACCEPTED);
+        $client->fake()->answerExample('blanks.fromCatalogue', self::HTTP_OK);
 
-        $import = $client->pixonaut->printshops()->importCatalogueProduct(
-            self::PRODUCT_ID,
-            self::CONNECTION_ID,
-            new PrintshopCatalogueProductsImportBlankRequest(name: 'Bella 3001'),
-        );
+        $import = $client->pixonaut->blanks()->importFromCatalogue(new BlanksFromCatalogueRequest(
+            connectionId: self::CONNECTION_ID,
+            products: [
+                new BlanksFromCatalogueRequestProductsItem(productId: self::PRODUCT_ID, name: 'Bella 3001'),
+            ],
+        ));
 
         self::assertSame([], $client->fake()->violations());
-        self::assertInstanceOf(PrintshopCatalogueProductsImportBlankResponse202::class, $import);
-        self::assertSame('blank_bella_3001', $import->blank->id);
-        self::assertNotSame('', $import->job->id);
+        self::assertNotSame([], $import->results);
+        $first = $import->results[0];
+        self::assertInstanceOf(BlanksFromCatalogueResponseResultsItemStarted::class, $first);
+        self::assertSame(self::PRODUCT_ID, $first->productId);
+        self::assertNotSame('', $first->blankId);
     }
 
-    public function testAProductImportedBeforeAnswersItsBlank(): void
+    public function testAnImportsProgressIsRead(): void
     {
         $client = new ContractClient();
-        $client->fake()->answerExample('printshopCatalogueProducts.importBlank', self::HTTP_OK);
+        $client->fake()->answerExample('blanks.import.get', self::HTTP_OK);
 
-        $import = $client->pixonaut->printshops()->importCatalogueProduct(self::PRODUCT_ID, self::CONNECTION_ID);
+        $import = $client->pixonaut->blanks()->getImport('blank_bella_3001');
 
         self::assertSame([], $client->fake()->violations());
-        self::assertInstanceOf(PrintshopCatalogueProductsImportBlankResponse200::class, $import);
-        self::assertSame('blank_bella_3001', $import->blank->id);
+        self::assertSame('ready', $import->status);
     }
 }

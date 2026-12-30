@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated;
 
 /**
- * The event types the API 19.0.0 spec delivers to webhooks. The API may send a type
+ * The event types the API 20.0.0 spec delivers to webhooks. The API may send a type
  * added after this release: it decodes to `UnknownEvent`.
  */
 final class EventType
@@ -61,6 +61,11 @@ final class EventType
      * Delivered as `blank.variant_cost_changed`.
      */
     public const BLANK_VARIANT_COST_CHANGED = 'blank.variant_cost_changed';
+
+    /**
+     * Delivered as `blank_photo_firsts.ended`.
+     */
+    public const BLANK_PHOTO_FIRSTS_ENDED = 'blank_photo_firsts.ended';
 
     /**
      * Delivered as `credits.low`.
@@ -393,6 +398,7 @@ final class EventType
         self::BLANK_RESTORED,
         self::BLANK_UPDATED,
         self::BLANK_VARIANT_COST_CHANGED,
+        self::BLANK_PHOTO_FIRSTS_ENDED,
         self::CREDITS_LOW,
         self::DESIGN_APPROVAL_SCHEDULED,
         self::DESIGN_APPROVED,

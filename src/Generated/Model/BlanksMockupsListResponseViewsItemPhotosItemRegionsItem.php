@@ -24,14 +24,22 @@ final class BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements M
     /**
      * @param string $placementId The region, by its placement.
      * @param float|null $displacementStrength How far the photo's folds move the design, more than 0 and at most 1. null moves nothing. Omitted, its category's, else nothing.
+     * @param string|null $maskUrl The photo's own mask of the region's placement, its size, opened with no key: drawn through in place of the region's `maskUrl` on this photo. Absent, the region's.
+     * @param BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh|null $mesh On a photo framed otherwise than its view, the mesh the print is laid through at its own place, in the photo's pixels. Absent, the view's, unless `rectPx` is given, which lays it flat there.
+     * @param BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx|null $rectPx Where the region's print lies on this photo, where that is not where it lies on the view: placed by a `piece` of the photo's own surface map (`uvPassUrls`), the box the piece spans on it, null where it marks none; or, on a photo framed otherwise than its view, its own place. Absent, the region's `rectPx`.
      * @param float|null $shadingStrength How strongly the photo's light and shade carry onto the design, 0 (none) to 1 (all). Omitted, its category's, else the default strength.
+     * @param BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm|null $sourceWindowMm On a photo framed otherwise than its view, the part of the print it shows. Absent, the view's.
      * @param float|null $textureStrength How strongly the photo's fine detail, such as a weave or a grain, shows through the print, 0 (none) to 1 (all). Omitted, its category's, else, as for null, the default strength.
      * @param BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp|null $warp How the design wraps round the product. null lies it flat. Omitted, its category's, else flat.
      */
     public function __construct(
         public readonly string $placementId,
         public readonly ?float $displacementStrength = null,
+        public readonly ?string $maskUrl = null,
+        public readonly ?BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh $mesh = null,
+        public readonly ?BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx $rectPx = null,
         public readonly ?float $shadingStrength = null,
+        public readonly ?BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm $sourceWindowMm = null,
         public readonly ?float $textureStrength = null,
         public readonly ?BlanksMockupsListResponseViewsItemPhotosItemRegionsItemWarp $warp = null,
     ) {}
@@ -53,7 +61,15 @@ final class BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements M
                 $path . '.displacementStrength',
                 static fn(mixed $v, string $p): float => Decode::float($v, $p),
             ) : null,
+            maskUrl: array_key_exists('maskUrl', $data) ? Decode::string($data['maskUrl'], $path . '.maskUrl') : null,
+            mesh: array_key_exists('mesh', $data) ? BlanksMockupsListResponseViewsItemPhotosItemRegionsItemMesh::fromArray(Decode::object($data['mesh'], $path . '.mesh'), $path . '.mesh') : null,
+            rectPx: array_key_exists('rectPx', $data) ? Decode::nullable(
+                $data['rectPx'],
+                $path . '.rectPx',
+                static fn(mixed $v, string $p): BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx => BlanksMockupsListResponseViewsItemPhotosItemRegionsItemRectPx::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             shadingStrength: array_key_exists('shadingStrength', $data) ? Decode::float($data['shadingStrength'], $path . '.shadingStrength') : null,
+            sourceWindowMm: array_key_exists('sourceWindowMm', $data) ? BlanksMockupsListResponseViewsItemPhotosItemRegionsItemSourceWindowMm::fromArray(Decode::object($data['sourceWindowMm'], $path . '.sourceWindowMm'), $path . '.sourceWindowMm') : null,
             textureStrength: array_key_exists('textureStrength', $data) ? Decode::nullable(
                 $data['textureStrength'],
                 $path . '.textureStrength',
@@ -87,8 +103,20 @@ final class BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements M
         if ($this->displacementStrength !== null) {
             $data['displacementStrength'] = $this->displacementStrength;
         }
+        if ($this->maskUrl !== null) {
+            $data['maskUrl'] = $this->maskUrl;
+        }
+        if ($this->mesh !== null) {
+            $data['mesh'] = Encode::model($this->mesh);
+        }
+        if ($this->rectPx !== null) {
+            $data['rectPx'] = Encode::model($this->rectPx);
+        }
         if ($this->shadingStrength !== null) {
             $data['shadingStrength'] = $this->shadingStrength;
+        }
+        if ($this->sourceWindowMm !== null) {
+            $data['sourceWindowMm'] = Encode::model($this->sourceWindowMm);
         }
         if ($this->textureStrength !== null) {
             $data['textureStrength'] = $this->textureStrength;

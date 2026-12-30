@@ -29,7 +29,7 @@ final class BlanksListResponseBlanksItemOptionsItem implements Model
      * @param BlanksListResponseBlanksItemOptionsItemLocalizedNames|null $localizedNames The option's name per customer-facing language, by code: only the languages it has one in. A language left out reads `name`.
      * @param array<string, BlanksListResponseBlanksItemOptionsItemLocalizedValuesValue>|null $localizedValues Each value's name per customer-facing language, by value: only the values that have one. A language left out reads the value itself.
      * @param list<string>|null $newValues The values the printshop newly offered at a re-sync of the blank, which arrived off sale: marked new until the blank's options are next saved. Absent when there is none.
-     * @param array<string, string>|null $textures The texture a stock photo's dye paints each value in, in place of its colour, by value: only the values that have one, such as a wooden frame's oak. Absent when none has one.
+     * @param array<string, string>|null $textures The texture of each value's finish, by value: only the values that have one, such as a wooden frame's oak. Absent when none has one.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksListResponseBlanksItemOptionsItemTexturesValue}.
      */
     public function __construct(

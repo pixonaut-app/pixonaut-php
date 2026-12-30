@@ -23,11 +23,13 @@ final class BlanksMockupsListResponseViewsItemPhotosItem implements Model
 
     /**
      * @param string $id The photo's id, unique within the blank.
-     * @param list<BlanksMockupsListResponseViewsItemPhotosItemRegionsItem> $regions The photo's looks in each region it sets any for; a region left out takes the defaults.
+     * @param list<BlanksMockupsListResponseViewsItemPhotosItemRegionsItem> $regions The photo's looks, own mask and own place in each region it has any for; a region left out takes the defaults, the region's mask and its rect.
      * @param string $url The photo, opened with no key. It stays valid for at least 30 days and at most 60, and any cache may keep it that long; it stops opening once the view no longer shows that photo.
-     * @param list<string> $variantRefs The refs of the blank's variants the photo shows. Empty when it names none: on a blank with no Color axis a photo shows every variant.
-     * @param BlanksMockupsListResponseViewsItemPhotosItemPhotoScene|null $photoScene On a view showing a setting, this photo's own picture and files: the product of the variants it names, drawn into the setting, with a print window per placement. The view's own `regions` then mark no rect, and each is drawn through these alone. Absent on every other photo.
-     * @param array<string, string>|null $row The option values a scene's photo is limited to, by option name: it shows only the variants in `variantRefs`, and no other variant has a photo on this view. Absent on a photo limited to none.
+     * @param list<string> $variantRefs The refs of the blank's variants the photo shows, retired variants among them. A photo that shows no value in particular shows every variant no other photo of the view shows, of those the view is shown on (`variantRefs`).
+     * @param bool|null $cloth Whether a print on this photo is lit as cloth, where that differs from the item's `cloth`: false on a photo of a cloth item of no kind that Pixonaut has not read, such as a tote laid flat, whose print is lit by the photo's own light and folds as on any item, and still printed as on cloth. Absent, the item's `cloth`.
+     * @param list<string>|null $garment The colours (`#rrggbb`, two for a heather) of the colour the photo shows, as its swatch draws them: a print's ink is drawn on them, with white laid under it for a print method that lays white (DTG, screen), on any garment but a white one. Null when the photo shows a colour that has no swatch: its garment is then read from the photo. Absent when the photo shows no colour in particular: it then shows the colour of the variant drawn on it (`garments`).
+     * @param array<string, string>|null $row The option values a photo is limited to, by option name: it shows only the variants in `variantRefs`, and no other variant has a photo on this view. Absent on a photo limited to none.
+     * @param BlanksMockupsListResponseViewsItemPhotosItemUvPassUrls|null $uvPassUrls The passes of the photo's own surface map, where it holds one that is not the view's (a colour's photo generated or replaced on its own): a print placed by a `piece` is read through these on this photo, in the box its piece spans on this map (the photo's `rectPx` on a view of one placement, its `regions[].rectPx` on a view of several). Absent, the view's `uvPassUrls`. A photo whose own map has a pass with no bytes is left out.
      */
     public function __construct(
         public readonly int $height,
@@ -36,8 +38,10 @@ final class BlanksMockupsListResponseViewsItemPhotosItem implements Model
         public readonly string $url,
         public readonly array $variantRefs,
         public readonly int $width,
-        public readonly ?BlanksMockupsListResponseViewsItemPhotosItemPhotoScene $photoScene = null,
+        public readonly ?bool $cloth = null,
+        public readonly ?array $garment = null,
         public readonly ?array $row = null,
+        public readonly ?BlanksMockupsListResponseViewsItemPhotosItemUvPassUrls $uvPassUrls = null,
     ) {}
 
     /**
@@ -65,12 +69,22 @@ final class BlanksMockupsListResponseViewsItemPhotosItem implements Model
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ),
             width: Decode::int(Decode::required($data, 'width', $path), $path . '.width'),
-            photoScene: array_key_exists('photoScene', $data) ? BlanksMockupsListResponseViewsItemPhotosItemPhotoScene::fromArray(Decode::object($data['photoScene'], $path . '.photoScene'), $path . '.photoScene') : null,
+            cloth: array_key_exists('cloth', $data) ? Decode::bool($data['cloth'], $path . '.cloth') : null,
+            garment: array_key_exists('garment', $data) ? Decode::nullable(
+                $data['garment'],
+                $path . '.garment',
+                static fn(mixed $v, string $p): array => Decode::list(
+                    $v,
+                    $p,
+                    static fn(mixed $v, string $p): string => Decode::string($v, $p),
+                ),
+            ) : null,
             row: array_key_exists('row', $data) ? Decode::map(
                 $data['row'],
                 $path . '.row',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
             ) : null,
+            uvPassUrls: array_key_exists('uvPassUrls', $data) ? BlanksMockupsListResponseViewsItemPhotosItemUvPassUrls::fromArray(Decode::object($data['uvPassUrls'], $path . '.uvPassUrls'), $path . '.uvPassUrls') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -99,11 +113,17 @@ final class BlanksMockupsListResponseViewsItemPhotosItem implements Model
         $data['url'] = $this->url;
         $data['variantRefs'] = $this->variantRefs;
         $data['width'] = $this->width;
-        if ($this->photoScene !== null) {
-            $data['photoScene'] = Encode::model($this->photoScene);
+        if ($this->cloth !== null) {
+            $data['cloth'] = $this->cloth;
+        }
+        if ($this->garment !== null) {
+            $data['garment'] = $this->garment;
         }
         if ($this->row !== null) {
             $data['row'] = Encode::object($this->row);
+        }
+        if ($this->uvPassUrls !== null) {
+            $data['uvPassUrls'] = Encode::model($this->uvPassUrls);
         }
         return $data;
     }
