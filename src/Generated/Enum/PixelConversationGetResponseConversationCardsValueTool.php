@@ -205,6 +205,8 @@ final class PixelConversationGetResponseConversationCardsValueTool
 
     public const MOVE_BLANK_PHOTO_TO_OWN_VIEW = 'move_blank_photo_to_own_view';
 
+    public const EDIT_BLANK_PHOTOS = 'edit_blank_photos';
+
     public const UPDATE_PANEL_LAYOUT = 'update_panel_layout';
 
     public const DELETE_PANEL_LAYOUT = 'delete_panel_layout';
@@ -493,6 +495,7 @@ final class PixelConversationGetResponseConversationCardsValueTool
         self::UPDATE_BLANK_VIEW,
         self::DELETE_BLANK_VIEW,
         self::MOVE_BLANK_PHOTO_TO_OWN_VIEW,
+        self::EDIT_BLANK_PHOTOS,
         self::UPDATE_PANEL_LAYOUT,
         self::DELETE_PANEL_LAYOUT,
         self::DELETE_KEPT_PANEL_LAYOUT,

@@ -4549,6 +4549,7 @@ Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValu
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::DISCARD_BLANK_PHOTO const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::DISCONNECT_STORE const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::DISMISS_BLANK_PHOTO const
+Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::EDIT_BLANK_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::EDIT_BLANK_VARIANTS const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::EDIT_DESIGN const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::EDIT_TEMPLATE_DRAFT const
@@ -4791,6 +4792,7 @@ Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTo
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::DISCARD_BLANK_PHOTO const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::DISCONNECT_STORE const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::DISMISS_BLANK_PHOTO const
+Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::EDIT_BLANK_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::EDIT_BLANK_VARIANTS const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::EDIT_DESIGN const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::EDIT_TEMPLATE_DRAFT const
@@ -5042,6 +5044,7 @@ Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueT
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::DISCARD_BLANK_PHOTO const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::DISCONNECT_STORE const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::DISMISS_BLANK_PHOTO const
+Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::EDIT_BLANK_PHOTOS const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::EDIT_BLANK_VARIANTS const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::EDIT_DESIGN const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::EDIT_TEMPLATE_DRAFT const
@@ -6915,6 +6918,11 @@ final class Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacement
 Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementCoverage::FULL const
 Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementCoverage::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementCoverage::WITHIN const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementRefusalRule
+Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementRefusalRule::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementRefusalRule::PRINT_SIZE_NOT_AREA const
+Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementRefusalRule::TOO_LARGE const
+Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementRefusalRule::WRONG_RATIO const
 final class Pixonaut\Sdk\Generated\Enum\TemplatesDesignerLinksCreateRequestAfterApprove
 Pixonaut\Sdk\Generated\Enum\TemplatesDesignerLinksCreateRequestAfterApprove::ADD_TO_CART const
 Pixonaut\Sdk\Generated\Enum\TemplatesDesignerLinksCreateRequestAfterApprove::KNOWN const
@@ -44432,16 +44440,18 @@ Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$defaultH
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$defaultWidthMm readonly float
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$flatLayout readonly ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementFlatLayout
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$foldMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$laidCentred readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$maxHeightMm readonly float
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$maxWidthMm readonly float
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$placementId readonly string
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$printHeightMm readonly float
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$printWidthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$refusal readonly ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$safeAreaMm readonly float
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$shape readonly ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementShape
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$sizes readonly Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementSizes
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::$stitch readonly ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementStitch
-Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::__construct(string $blankId, float $bleedMm, string $cmykPreviewProfile, string $coverage, float $defaultHeightMm, float $defaultWidthMm, float $maxHeightMm, float $maxWidthMm, string $placementId, float $printHeightMm, float $printWidthMm, float $safeAreaMm, Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementSizes $sizes, ?string $cmykPreviewTables = null, ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementFlatLayout $flatLayout = null, ?float $foldMm = null, ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementShape $shape = null, ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementStitch $stitch = null)
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::__construct(string $blankId, float $bleedMm, string $cmykPreviewProfile, string $coverage, float $defaultHeightMm, float $defaultWidthMm, float $maxHeightMm, float $maxWidthMm, string $placementId, float $printHeightMm, float $printWidthMm, float $safeAreaMm, Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementSizes $sizes, ?string $cmykPreviewTables = null, ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementFlatLayout $flatLayout = null, ?float $foldMm = null, ?bool $laidCentred = null, ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal $refusal = null, ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementShape $shape = null, ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementStitch $stitch = null)
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement static
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement::toArray(): array
@@ -44465,6 +44475,14 @@ Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementFlatLayoutP
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementFlatLayoutPartsItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementFlatLayoutPartsItemUp
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementFlatLayoutPartsItemUp::decode(mixed $data, string $path = '$'): float static
+final class Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal::$area readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal::$pageCount readonly int
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal::$rule readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal::__construct(string $area, int $pageCount, string $rule)
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal static
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementRefusal::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementShape implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementShape::$cutByPrintShop readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacementShape::$dFrac readonly string

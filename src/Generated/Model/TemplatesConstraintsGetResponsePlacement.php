@@ -30,6 +30,8 @@ final class TemplatesConstraintsGetResponsePlacement implements Model
      * @param string|null $cmykPreviewTables Where the tables a design on the placement is drawn through are read, when its print goes through an output profile the workspace uploaded and they are made: a path on the api, read with the same key.
      * @param TemplatesConstraintsGetResponsePlacementFlatLayout|null $flatLayout How the product is printed flat on one sheet and folded into shape, such as a folding box: each part's place on the sheet in millimetres, which parts are printed, and which way is up on each once folded. A live preview draws the folds between the parts and names each printed panel, turned the way it reads once folded. Absent when it is printed as it lies.
      * @param float|null $foldMm How far in from the print's edge the product folds on every side, in millimetres, on a placement that folds, such as a canvas round its frame: a live preview draws the fold lines there, the product's front inside them. Absent when it does not fold.
+     * @param bool|null $laidCentred True where the template is the shape of a thinner book's cover and is printed on this thicker one, a photo book's cover whose size grows with the item's `pageCount`: the design is laid centred at its own size, its spine on the spine, and its background, a colour or a pattern, carried out to the cover's edges. A live preview lays it the same way. Absent elsewhere.
+     * @param TemplatesConstraintsGetResponsePlacementRefusal|null $refusal Why a proof or design of the template naming this placement and no size is refused at the item's `pageCount`, on a placement whose size changes with it, such as a photo book's cover: the size rule's code (`wrong_ratio` for a cover template whose background picture cannot be carried out to a thicker book's cover), the print area's name and the count. A designer tells the shopper when they choose the count, before the commit refuses it. Absent where it is not refused, and without `pageCount`.
      * @param TemplatesConstraintsGetResponsePlacementShape|null $shape Where on the product a print may go, when not the whole rectangle: the outline, then each cut-out, in fractions of the print box, filled even-odd. A live preview clips the design to it and draws it as a guide, as the proof and the print file are cut to it.
      * @param TemplatesConstraintsGetResponsePlacementStitch|null $stitch The stitch block a design on the placement is held to, on an embroidery placement while the workspace's stitch rules are on: the threads the machine stitches with, the most one design may use, and the least text height and line. A client judges a design against it as it is made; the commit refuses `design_not_stitchable` by the same rule.
      */
@@ -50,6 +52,8 @@ final class TemplatesConstraintsGetResponsePlacement implements Model
         public readonly ?string $cmykPreviewTables = null,
         public readonly ?TemplatesConstraintsGetResponsePlacementFlatLayout $flatLayout = null,
         public readonly ?float $foldMm = null,
+        public readonly ?bool $laidCentred = null,
+        public readonly ?TemplatesConstraintsGetResponsePlacementRefusal $refusal = null,
         public readonly ?TemplatesConstraintsGetResponsePlacementShape $shape = null,
         public readonly ?TemplatesConstraintsGetResponsePlacementStitch $stitch = null,
     ) {}
@@ -81,6 +85,8 @@ final class TemplatesConstraintsGetResponsePlacement implements Model
             cmykPreviewTables: array_key_exists('cmykPreviewTables', $data) ? Decode::string($data['cmykPreviewTables'], $path . '.cmykPreviewTables') : null,
             flatLayout: array_key_exists('flatLayout', $data) ? TemplatesConstraintsGetResponsePlacementFlatLayout::fromArray(Decode::object($data['flatLayout'], $path . '.flatLayout'), $path . '.flatLayout') : null,
             foldMm: array_key_exists('foldMm', $data) ? Decode::float($data['foldMm'], $path . '.foldMm') : null,
+            laidCentred: array_key_exists('laidCentred', $data) ? Decode::bool($data['laidCentred'], $path . '.laidCentred') : null,
+            refusal: array_key_exists('refusal', $data) ? TemplatesConstraintsGetResponsePlacementRefusal::fromArray(Decode::object($data['refusal'], $path . '.refusal'), $path . '.refusal') : null,
             shape: array_key_exists('shape', $data) ? TemplatesConstraintsGetResponsePlacementShape::fromArray(Decode::object($data['shape'], $path . '.shape'), $path . '.shape') : null,
             stitch: array_key_exists('stitch', $data) ? TemplatesConstraintsGetResponsePlacementStitch::fromArray(Decode::object($data['stitch'], $path . '.stitch'), $path . '.stitch') : null,
         );
@@ -123,6 +129,12 @@ final class TemplatesConstraintsGetResponsePlacement implements Model
         }
         if ($this->foldMm !== null) {
             $data['foldMm'] = $this->foldMm;
+        }
+        if ($this->laidCentred !== null) {
+            $data['laidCentred'] = $this->laidCentred;
+        }
+        if ($this->refusal !== null) {
+            $data['refusal'] = Encode::model($this->refusal);
         }
         if ($this->shape !== null) {
             $data['shape'] = Encode::model($this->shape);
