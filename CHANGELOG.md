@@ -1,5 +1,17 @@
 # Changelog
 
+## [45.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v44.0.0...v45.0.0) (2026-12-31)
+
+Targets the Pixonaut API 20.2.0.
+
+### ⚠ BREAKING CHANGES
+
+* BlanksMockupsListResponse's constructor takes printsAtTop between placements and views, so a positional call to it breaks.
+
+### Features
+
+* target the published Pixonaut API 20.2.0 ([#133](https://github.com/pixonaut-app/pixonaut-php/issues/133)) ([49a3806](https://github.com/pixonaut-app/pixonaut-php/commit/49a3806c66a0ea30f958b6bf88a76c82ac7eb16b))
+
 ## [44.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v43.0.0...v44.0.0) (2026-12-31)
 
 Targets the Pixonaut API 20.1.0.
