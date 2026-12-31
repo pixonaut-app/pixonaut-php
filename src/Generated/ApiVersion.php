@@ -14,10 +14,10 @@ final class ApiVersion
     /**
      * The API release this SDK release is generated from.
      */
-    public const TARGET = '20.2.0';
+    public const TARGET = '21.0.0';
 
     /**
      * The sha256 of that release's `openapi.json`.
      */
-    public const SPEC_SHA256 = '5de6f0500b37d1b0c5677ed8bc47034eb965a22731faac33112cc77469aa46c6';
+    public const SPEC_SHA256 = 'de58d719c6c247a095f834e2b22a867e55a31188600bd162ed14e6119eb244dc';
 }

@@ -25,6 +25,7 @@ final class TemplatesPrintSizeValidateRequestOption2 implements Model
      * @param list<TemplatesPrintSizeValidateRequestOption2SizesItem> $sizes
      * @param string|null $blankId
      * @param string|null $placementId
+     * @param string|null $printshopId The printshop connection the item is sent to, where it is not the blank's own: a size smaller than the area is judged at it. Read only with a `blankId`.
      * @param string|null $variant A variant of the blank, by ref (`v_…`): on a blank whose print areas change with an option, each size is judged against that variant's print area. A ref the blank has no variant of is refused with `variant_not_of_blank`. On any other blank it is not checked.
      * @param array<string, string>|null $variantRow The size the print is for, as the blank's option values, such as `{"Size": "40x50"}`, in place of `variant`: a value of each option the blank's print areas change with, and nothing else, or it is refused with `variant_row_invalid`. Ignored on a blank whose print areas change with nothing.
      */
@@ -32,6 +33,7 @@ final class TemplatesPrintSizeValidateRequestOption2 implements Model
         public readonly array $sizes,
         public readonly ?string $blankId = null,
         public readonly ?string $placementId = null,
+        public readonly ?string $printshopId = null,
         public readonly ?string $variant = null,
         public readonly ?array $variantRow = null,
     ) {}
@@ -54,6 +56,7 @@ final class TemplatesPrintSizeValidateRequestOption2 implements Model
             ),
             blankId: array_key_exists('blankId', $data) ? Decode::string($data['blankId'], $path . '.blankId') : null,
             placementId: array_key_exists('placementId', $data) ? Decode::string($data['placementId'], $path . '.placementId') : null,
+            printshopId: array_key_exists('printshopId', $data) ? Decode::string($data['printshopId'], $path . '.printshopId') : null,
             variant: array_key_exists('variant', $data) ? Decode::string($data['variant'], $path . '.variant') : null,
             variantRow: array_key_exists('variantRow', $data) ? Decode::map(
                 $data['variantRow'],
@@ -88,6 +91,9 @@ final class TemplatesPrintSizeValidateRequestOption2 implements Model
         }
         if ($this->placementId !== null) {
             $data['placementId'] = $this->placementId;
+        }
+        if ($this->printshopId !== null) {
+            $data['printshopId'] = $this->printshopId;
         }
         if ($this->variant !== null) {
             $data['variant'] = $this->variant;

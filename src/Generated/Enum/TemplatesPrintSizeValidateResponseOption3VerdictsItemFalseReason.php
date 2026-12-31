@@ -21,8 +21,16 @@ final class TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason
 
     public const LOW_RESOLUTION = 'low_resolution';
 
+    public const PRINTSHOP_REFUSES_SMALLER_PRINT = 'printshop_refuses_smaller_print';
+
     /**
      * Every value this release knows.
      */
-    public const KNOWN = [self::TOO_LARGE, self::PRINT_SIZE_NOT_AREA, self::WRONG_RATIO, self::LOW_RESOLUTION];
+    public const KNOWN = [
+        self::TOO_LARGE,
+        self::PRINT_SIZE_NOT_AREA,
+        self::WRONG_RATIO,
+        self::LOW_RESOLUTION,
+        self::PRINTSHOP_REFUSES_SMALLER_PRINT,
+    ];
 }
