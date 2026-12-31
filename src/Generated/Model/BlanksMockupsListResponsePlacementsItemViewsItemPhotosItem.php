@@ -29,6 +29,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
      * @param int|null $width The photo's width in pixels, so a host reserves the preview's shape before it loads; null while the photo has not finished uploading or its size is not known.
      * @param bool|null $cloth Whether a print on this photo is lit as cloth, where that differs from the item's `cloth`: false on a photo of a cloth item of no kind that Pixonaut has not read, such as a tote laid flat, whose print is lit by the photo's own light and folds as on any item, and still printed as on cloth. Absent, the item's `cloth`.
      * @param list<string>|null $garment The colours (`#rrggbb`, two for a heather) of the colour the photo shows, as its swatch draws them: a print's ink is drawn on them, with white laid under it for a print method that lays white (DTG, screen), on any garment but a white one. Null when the photo shows a colour that has no swatch: its garment is then read from the photo. Absent when the photo shows no colour in particular: it then shows the colour of the variant drawn on it (`garments`).
+     * @param array<string, BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue>|null $garmentWidthsMm On a garment, the widths laid flat the photo's places are scaled by for each variant, by ref: a variant of another size sees each place scaled about the middle of its top by `shownMm / chosenMm`, held to the garment's width, so its print takes its share of the size bought, as Pixonaut's own pictures lay it. A variant whose size has no width is left out; absent where none has one.
      * @param string|null $maskUrl The photo's own mask of the placement, its size, opened with no key: drawn through in place of the view's `maskUrl` on this photo. Absent, the view's.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh|null $mesh On a photo framed otherwise than its view, the mesh the print is laid through at its own place, in the photo's pixels. Absent, the view's, unless `rectPx` is given, which lays it flat there.
      * @param BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx|null $rectPx Where the print lies on this photo, where that is not where it lies on the view: placed by a `piece` of the photo's own surface map (`uvPassUrls`), the box the piece spans on it, null where it marks none; or, on a photo framed otherwise than its view, its own place. Absent, `mount.placementRectPx`, the view's.
@@ -45,6 +46,7 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
         public readonly ?int $width,
         public readonly ?bool $cloth = null,
         public readonly ?array $garment = null,
+        public readonly ?array $garmentWidthsMm = null,
         public readonly ?string $maskUrl = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh $mesh = null,
         public readonly ?BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx $rectPx = null,
@@ -96,6 +98,11 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
                     static fn(mixed $v, string $p): string => Decode::string($v, $p),
                 ),
             ) : null,
+            garmentWidthsMm: array_key_exists('garmentWidthsMm', $data) ? Decode::map(
+                $data['garmentWidthsMm'],
+                $path . '.garmentWidthsMm',
+                static fn(mixed $v, string $p): BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue => BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             maskUrl: array_key_exists('maskUrl', $data) ? Decode::string($data['maskUrl'], $path . '.maskUrl') : null,
             mesh: array_key_exists('mesh', $data) ? BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::fromArray(Decode::object($data['mesh'], $path . '.mesh'), $path . '.mesh') : null,
             rectPx: array_key_exists('rectPx', $data) ? Decode::nullable(
@@ -140,6 +147,14 @@ final class BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implement
         }
         if ($this->garment !== null) {
             $data['garment'] = $this->garment;
+        }
+        if ($this->garmentWidthsMm !== null) {
+            $data['garmentWidthsMm'] = Encode::object(
+                array_map(
+                    static fn(BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue $v): mixed => Encode::model($v),
+                    $this->garmentWidthsMm,
+                ),
+            );
         }
         if ($this->maskUrl !== null) {
             $data['maskUrl'] = $this->maskUrl;

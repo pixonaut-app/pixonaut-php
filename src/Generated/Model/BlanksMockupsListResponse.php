@@ -26,6 +26,7 @@ final class BlanksMockupsListResponse implements Model
      * @param array<string, list<string>> $garments The colours (`#rrggbb`, two for a heather) of each variant's colour, by variant ref, as its swatch draws them: a photo that shows no colour in particular (`garment` absent) shows these for the variant drawn on it. White is laid under a print's ink for a print method that lays white (DTG, screen), on any garment but a white one. A variant whose colour has no swatch is left out, and its photo read for the garment instead.
      * @param bool $glazed Whether the item is glazed, such as a mug or a bottle: a print on it keeps its own colours whatever the print method, as Pixonaut's own pictures draw it. An item whose blank names no kind yet is drawn the same, its print readable rather than soaked into a dark item; one of a kind of cloth or paper is not glazed.
      * @param list<BlanksMockupsListResponsePlacementsItem> $placements
+     * @param bool $printsAtTop Whether the item is a garment: a print of another size than its print area lies at its own size at the area's top, centred across, on every photo, as its print's file lays it. Else it lies at the area's centre, or fills a photo's own place.
      * @param list<BlanksMockupsListResponseViewsItem> $views The blank's views of several placements, in order: each region with its placement, rect, mesh, window and mask, and each photo with its variants.
      */
     public function __construct(
@@ -33,6 +34,7 @@ final class BlanksMockupsListResponse implements Model
         public readonly array $garments,
         public readonly bool $glazed,
         public readonly array $placements,
+        public readonly bool $printsAtTop,
         public readonly array $views,
     ) {}
 
@@ -63,6 +65,7 @@ final class BlanksMockupsListResponse implements Model
                 $path . '.placements',
                 static fn(mixed $v, string $p): BlanksMockupsListResponsePlacementsItem => BlanksMockupsListResponsePlacementsItem::fromArray(Decode::object($v, $p), $p),
             ),
+            printsAtTop: Decode::bool(Decode::required($data, 'printsAtTop', $path), $path . '.printsAtTop'),
             views: Decode::list(
                 Decode::required($data, 'views', $path),
                 $path . '.views',
@@ -94,6 +97,7 @@ final class BlanksMockupsListResponse implements Model
             static fn(BlanksMockupsListResponsePlacementsItem $v): mixed => Encode::model($v),
             $this->placements,
         );
+        $data['printsAtTop'] = $this->printsAtTop;
         $data['views'] = array_map(
             static fn(BlanksMockupsListResponseViewsItem $v): mixed => Encode::model($v),
             $this->views,
