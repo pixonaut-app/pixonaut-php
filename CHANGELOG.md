@@ -1,5 +1,17 @@
 # Changelog
 
+## [44.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v43.0.0...v44.0.0) (2026-12-31)
+
+Targets the Pixonaut API 20.1.0.
+
+### ⚠ BREAKING CHANGES
+
+* new optional constructor arguments sort before existing ones on TemplatesConstraintsGetResponsePlacement (laidCentred, refusal, ahead of shape and stitch) ([#131](https://github.com/pixonaut-app/pixonaut-php/issues/131))
+
+### Features
+
+* target the published Pixonaut API 20.1.0 ([#131](https://github.com/pixonaut-app/pixonaut-php/issues/131)) ([3f20859](https://github.com/pixonaut-app/pixonaut-php/commit/3f20859481706199a7928fe8ae4ce4e18ad5ec9e))
+
 ## [43.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v42.0.0...v43.0.0) (2026-12-30)
 
 Targets the Pixonaut API 20.0.0.
