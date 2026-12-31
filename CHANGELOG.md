@@ -6,7 +6,7 @@ Targets the Pixonaut API 20.1.0.
 
 ### ⚠ BREAKING CHANGES
 
-* target the published Pixonaut API 20.1.0 ([#131](https://github.com/pixonaut-app/pixonaut-php/issues/131))
+* new optional constructor arguments sort before existing ones on TemplatesConstraintsGetResponsePlacement (laidCentred, refusal, ahead of shape and stitch) ([#131](https://github.com/pixonaut-app/pixonaut-php/issues/131))
 
 ### Features
 
