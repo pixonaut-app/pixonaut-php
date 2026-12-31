@@ -12177,7 +12177,8 @@ Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelFramedSheetP
 final class Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut::$cut readonly string
 Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut::$kind readonly string
-Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut::__construct(string $cut, string $kind)
+Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut::$widthMm readonly ?float
+Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut::__construct(string $cut, string $kind, ?float $widthMm = null)
 Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut static
 Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksGetResponseProductModelsItemModelGarmentCut::toArray(): array
@@ -12882,7 +12883,8 @@ Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelF
 final class Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut::$cut readonly string
 Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut::$kind readonly string
-Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut::__construct(string $cut, string $kind)
+Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut::$widthMm readonly ?float
+Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut::__construct(string $cut, string $kind, ?float $widthMm = null)
 Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut static
 Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksListResponseBlanksItemProductModelsItemModelGarmentCut::toArray(): array
@@ -13035,8 +13037,9 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::$cloth readonly bool
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::$garments readonly array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::$glazed readonly bool
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::$placements readonly array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::$printsAtTop readonly bool
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::$views readonly array
-Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::__construct(bool $cloth, array $garments, bool $glazed, array $placements, array $views)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::__construct(bool $cloth, array $garments, bool $glazed, array $placements, bool $printsAtTop, array $views)
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse::toArray(): array
@@ -13179,6 +13182,7 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPho
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$cloth readonly ?bool
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$garment readonly ?array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$garmentWidthsMm readonly ?array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$height readonly ?int
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$id readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$maskUrl readonly ?string
@@ -13191,10 +13195,17 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPho
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$uvPassUrls readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$variantRefs readonly array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::$width readonly ?int
-Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::__construct(?int $height, string $id, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount $mount, string $thumbnailUrl, array $variantRefs, ?int $width, ?bool $cloth = null, ?array $garment = null, ?string $maskUrl = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh $mesh = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx $rectPx = null, ?array $row = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm $sourceWindowMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls $uvPassUrls = null)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::__construct(?int $height, string $id, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMount $mount, string $thumbnailUrl, array $variantRefs, ?int $width, ?bool $cloth = null, ?array $garment = null, ?array $garmentWidthsMm = null, ?string $maskUrl = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh $mesh = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemRectPx $rectPx = null, ?array $row = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemSourceWindowMm $sourceWindowMm = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemUvPassUrls $uvPassUrls = null)
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue::$chosenMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue::$shownMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue::__construct(float $chosenMm, float $shownMm)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue static
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue::raw(): array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemGarmentWidthsMmValue::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::$cut readonly ?bool
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponsePlacementsItemViewsItemPhotosItemMesh::$points readonly array
@@ -13366,6 +13377,7 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotoSizePx::toAr
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$cloth readonly ?bool
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$garment readonly ?array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$garmentWidthsMm readonly ?array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$height readonly int
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$id readonly string
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$regions readonly array
@@ -13374,10 +13386,17 @@ Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$url 
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$uvPassUrls readonly ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemUvPassUrls
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$variantRefs readonly array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::$width readonly int
-Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::__construct(int $height, string $id, array $regions, string $url, array $variantRefs, int $width, ?bool $cloth = null, ?array $garment = null, ?array $row = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemUvPassUrls $uvPassUrls = null)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::__construct(int $height, string $id, array $regions, string $url, array $variantRefs, int $width, ?bool $cloth = null, ?array $garment = null, ?array $garmentWidthsMm = null, ?array $row = null, ?Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemUvPassUrls $uvPassUrls = null)
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem static
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemGarmentWidthsMmValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemGarmentWidthsMmValue::$chosenMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemGarmentWidthsMmValue::$shownMm readonly float
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemGarmentWidthsMmValue::__construct(float $chosenMm, float $shownMm)
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemGarmentWidthsMmValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemGarmentWidthsMmValue static
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemGarmentWidthsMmValue::raw(): array
+Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemGarmentWidthsMmValue::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$displacementStrength readonly ?float
 Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponseViewsItemPhotosItemRegionsItem::$maskUrl readonly ?string

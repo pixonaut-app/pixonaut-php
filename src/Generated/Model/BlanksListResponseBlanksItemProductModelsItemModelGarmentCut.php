@@ -24,10 +24,12 @@ final class BlanksListResponseBlanksItemProductModelsItemModelGarmentCut impleme
      * @param string $cut Which garment it is cut as.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\BlanksListResponseBlanksItemProductModelsItemModelGarmentCutCut}.
      * @param string $kind A garment.
+     * @param float|null $widthMm Its width laid flat, below the sleeves, mm: the maker's size chart.
      */
     public function __construct(
         public readonly string $cut,
         public readonly string $kind,
+        public readonly ?float $widthMm = null,
     ) {}
 
     /**
@@ -43,6 +45,7 @@ final class BlanksListResponseBlanksItemProductModelsItemModelGarmentCut impleme
         $model = new self(
             cut: Decode::string(Decode::required($data, 'cut', $path), $path . '.cut'),
             kind: Decode::string(Decode::required($data, 'kind', $path), $path . '.kind'),
+            widthMm: array_key_exists('widthMm', $data) ? Decode::float($data['widthMm'], $path . '.widthMm') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -64,6 +67,9 @@ final class BlanksListResponseBlanksItemProductModelsItemModelGarmentCut impleme
         $data = [];
         $data['cut'] = $this->cut;
         $data['kind'] = $this->kind;
+        if ($this->widthMm !== null) {
+            $data['widthMm'] = $this->widthMm;
+        }
         return $data;
     }
 }
