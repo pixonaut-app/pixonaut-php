@@ -1,5 +1,16 @@
 # Changelog
 
+## [46.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v45.0.0...v46.0.0) (2026-12-31)
+
+
+### ⚠ BREAKING CHANGES
+
+* BlanksVariantsListResponseVariantsItem's constructor takes the required bool $shownOnPhotos, and the print size request's constructors take ?string $printshopId before $variant, so a positional call past $placementId moves by one.
+
+### Features
+
+* target the published Pixonaut API 21.0.0 ([#135](https://github.com/pixonaut-app/pixonaut-php/issues/135)) ([2f822ab](https://github.com/pixonaut-app/pixonaut-php/commit/2f822ab387ddc188d5cdacb7eb7b3d3c1983e5e9))
+
 ## [45.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v44.0.0...v45.0.0) (2026-12-31)
 
 Targets the Pixonaut API 20.2.0.
