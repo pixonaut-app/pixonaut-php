@@ -7042,15 +7042,33 @@ Pixonaut\Sdk\Generated\Enum\TemplatesListResponseOption3TemplatesItemStatus::PAU
 final class Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason::LOW_RESOLUTION const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason::PRINTSHOP_REFUSES_SMALLER_PRINT const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason::PRINT_SIZE_NOT_AREA const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason::TOO_LARGE const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason::WRONG_RATIO const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaHandling
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaHandling::ENLARGED const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaHandling::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaHandling::REFUSED const
 final class Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::LOW_RESOLUTION const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::PRINTSHOP_REFUSES_SMALLER_PRINT const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::PRINT_SIZE_NOT_AREA const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::TOO_LARGE const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseReason::WRONG_RATIO const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaHandling
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaHandling::ENLARGED const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaHandling::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaHandling::REFUSED const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaHandling
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaHandling::ENLARGED const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaHandling::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaHandling::REFUSED const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaHandling
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaHandling::ENLARGED const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaHandling::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaHandling::REFUSED const
 final class Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason
 Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::BOX_OFFERED const
 Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::KNOWN const
@@ -7323,6 +7341,7 @@ Pixonaut\Sdk\Generated\ErrorCode::PRINT_RASTER_TOO_LARGE const
 Pixonaut\Sdk\Generated\ErrorCode::PRINT_SHORT_OF_AREA const
 Pixonaut\Sdk\Generated\ErrorCode::PRINT_SIZE_ILLEGAL const
 Pixonaut\Sdk\Generated\ErrorCode::PRINT_SIZE_NOT_COMMITTABLE const
+Pixonaut\Sdk\Generated\ErrorCode::PRINT_SIZE_TOO_LARGE const
 Pixonaut\Sdk\Generated\ErrorCode::PRINT_SUPERSEDED const
 Pixonaut\Sdk\Generated\ErrorCode::PRINT_TICKET_STALE const
 Pixonaut\Sdk\Generated\ErrorCode::PRINT_WITHOUT_PLACEMENT const
@@ -13817,8 +13836,9 @@ final class Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem 
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::$options readonly array
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::$ref readonly string
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::$retired readonly ?Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItemRetired
+Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::$shownOnPhotos readonly bool
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::$views readonly array
-Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::__construct(array $options, string $ref, ?Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItemRetired $retired, array $views)
+Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::__construct(array $options, string $ref, ?Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItemRetired $retired, bool $shownOnPhotos, array $views)
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem static
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::raw(): array
 Pixonaut\Sdk\Generated\Model\BlanksVariantsListResponseVariantsItem::toArray(): array
@@ -45289,20 +45309,22 @@ final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::$blankId readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::$heightMm readonly float
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::$placementId readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::$printshopId readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::$variant readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::$variantRow readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::$widthMm readonly float
-Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::__construct(float $heightMm, float $widthMm, ?string $blankId = null, ?string $placementId = null, ?string $variant = null, ?array $variantRow = null)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::__construct(float $heightMm, float $widthMm, ?string $blankId = null, ?string $placementId = null, ?string $printshopId = null, ?string $variant = null, ?array $variantRow = null)
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1 static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2 implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::$blankId readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::$placementId readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::$printshopId readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::$sizes readonly array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::$variant readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::$variantRow readonly ?array
-Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::__construct(array $sizes, ?string $blankId = null, ?string $placementId = null, ?string $variant = null, ?array $variantRow = null)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::__construct(array $sizes, ?string $blankId = null, ?string $placementId = null, ?string $printshopId = null, ?string $variant = null, ?array $variantRow = null)
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2 static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2::toArray(): array
@@ -45319,7 +45341,8 @@ final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::$legal readonly bool
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::$lowResolution readonly array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::$reason readonly string
-Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::__construct(bool $legal, array $lowResolution, string $reason)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::$smallerThanArea readonly ?Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::__construct(bool $legal, array $lowResolution, string $reason, ?Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea $smallerThanArea = null)
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse::toArray(): array
@@ -45333,6 +45356,29 @@ Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseLowResolutio
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseLowResolutionItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseLowResolutionItem static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseLowResolutionItem::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseLowResolutionItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea::$areaMm readonly Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea::$handling readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea::$printMm readonly Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea::$printshop readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea::__construct(Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm $areaMm, string $handling, Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm $printMm, string $printshop)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanArea::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm::__construct(float $heightMm, float $widthMm)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaAreaMm::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm::__construct(float $heightMm, float $widthMm)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalseSmallerThanAreaPrintMm::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3 implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3::$verdicts readonly array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3::__construct(array $verdicts)
@@ -45345,7 +45391,8 @@ final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOptio
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::$legal readonly bool
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::$lowResolution readonly array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::$reason readonly string
-Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::__construct(bool $legal, array $lowResolution, string $reason)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::$smallerThanArea readonly ?Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::__construct(bool $legal, array $lowResolution, string $reason, ?Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea $smallerThanArea = null)
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalse::toArray(): array
@@ -45359,10 +45406,34 @@ Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsIt
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseLowResolutionItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseLowResolutionItem static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseLowResolutionItem::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseLowResolutionItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea::$areaMm readonly Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea::$handling readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea::$printMm readonly Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea::$printshop readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea::__construct(Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm $areaMm, string $handling, Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm $printMm, string $printshop)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanArea::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm::__construct(float $heightMm, float $widthMm)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaAreaMm::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm::__construct(float $heightMm, float $widthMm)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemFalseSmallerThanAreaPrintMm::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue::$legal readonly bool
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue::$lowResolution readonly array
-Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue::__construct(bool $legal, array $lowResolution)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue::$smallerThanArea readonly ?Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue::__construct(bool $legal, array $lowResolution, ?Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea $smallerThanArea = null)
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue::toArray(): array
@@ -45376,10 +45447,34 @@ Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsIt
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueLowResolutionItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueLowResolutionItem static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueLowResolutionItem::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueLowResolutionItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::$areaMm readonly Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::$handling readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::$printMm readonly Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::$printshop readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::__construct(Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm $areaMm, string $handling, Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm $printMm, string $printshop)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm::__construct(float $heightMm, float $widthMm)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaAreaMm::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm::__construct(float $heightMm, float $widthMm)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanAreaPrintMm::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue::$legal readonly bool
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue::$lowResolution readonly array
-Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue::__construct(bool $legal, array $lowResolution)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue::$smallerThanArea readonly ?Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue::__construct(bool $legal, array $lowResolution, ?Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea $smallerThanArea = null)
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue::toArray(): array
@@ -45393,6 +45488,29 @@ Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueLowResolution
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueLowResolutionItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueLowResolutionItem static
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueLowResolutionItem::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueLowResolutionItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea::$areaMm readonly Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea::$handling readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea::$printMm readonly Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea::$printshop readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea::__construct(Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm $areaMm, string $handling, Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm $printMm, string $printshop)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanArea::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm::__construct(float $heightMm, float $widthMm)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaAreaMm::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm::$heightMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm::$widthMm readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm::__construct(float $heightMm, float $widthMm)
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm static
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaPrintMm::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesPublishRequest implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesPublishRequest::$inkVersions readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesPublishRequest::$paletteVersions readonly ?array
@@ -45940,7 +46058,7 @@ Pixonaut\Sdk\Generated\Resource\Templates::__construct(Pixonaut\Sdk\Pixonaut $pi
 Pixonaut\Sdk\Generated\Resource\Templates::createValueSet(string $id, Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateRequest $body): Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateResponse200|Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateResponse201
 Pixonaut\Sdk\Generated\Resource\Templates::get(string $id, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $sdkVersion = null): Pixonaut\Sdk\Generated\Model\TemplatesGetResponse
 Pixonaut\Sdk\Generated\Resource\Templates::getConstraints(string $id, ?string $blankId = null, ?string $placementId = null, ?int $pageCount = null): Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponse
-Pixonaut\Sdk\Generated\Resource\Templates::getMockup(string $id, string $blankId, string $placementId, ?string $mockupId = null, ?string $viewId = null, ?string $variant = null, ?string $size = null, ?string $bleed = null, ?string $showcase = null, ?string $valueSet = null): Pixonaut\Sdk\Http\Binary
+Pixonaut\Sdk\Generated\Resource\Templates::getMockup(string $id, string $blankId, string $placementId, ?string $mockupId = null, ?string $viewId = null, ?string $variant = null, ?string $size = null, ?string $bleed = null, ?float $printWidthMm = null, ?float $printHeightMm = null, ?string $showcase = null, ?string $valueSet = null): Pixonaut\Sdk\Http\Binary
 Pixonaut\Sdk\Generated\Resource\Templates::getPreview(string $id, ?string $size = null, ?string $width = null, ?string $fit = null, ?string $bleed = null, ?string $compact = null, ?string $showcase = null, ?string $valueSet = null): Pixonaut\Sdk\Http\Binary
 Pixonaut\Sdk\Generated\Resource\Templates::getValueSet(string $id, string $valueSetId): Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse
 Pixonaut\Sdk\Generated\Resource\Templates::list(?string $status = null, ?string $q = null, array|null|string $ids = null, ?int $page = null, ?int $pageSize = null, ?string $category = null, array|null|string $tag = null, ?string $sort = null, ?string $groupBy = null, ?string $pageOf = null): Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption1|Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption2|Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3

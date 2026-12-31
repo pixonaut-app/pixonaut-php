@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b73e3d8e244141e97cfb3c80a95383f9",
+    "content-hash": "608c0ba9b5572dd5c8e90b29fe9c4f5c",
     "packages": [
         {
             "name": "psr/http-client",

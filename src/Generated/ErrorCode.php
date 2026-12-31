@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated;
 
 /**
- * The error codes the API 20.2.0 spec names: its refusals (`x-refusals`), and the `error`
+ * The error codes the API 21.0.0 spec names: its refusals (`x-refusals`), and the `error`
  * values of every error answer. The client's own codes are on `ApiException`.
  */
 final class ErrorCode
@@ -1183,6 +1183,11 @@ final class ErrorCode
     public const PRINT_SIZE_NOT_COMMITTABLE = 'print_size_not_committable';
 
     /**
+     * Documented with status 422.
+     */
+    public const PRINT_SIZE_TOO_LARGE = 'print_size_too_large';
+
+    /**
      * Documented with status 409.
      */
     public const PRINT_SUPERSEDED = 'print_superseded';
@@ -1927,6 +1932,7 @@ final class ErrorCode
         'print_short_of_area' => [422],
         'print_size_illegal' => [422],
         'print_size_not_committable' => [400],
+        'print_size_too_large' => [422],
         'print_superseded' => [409],
         'print_ticket_stale' => [409],
         'print_without_placement' => [422],

@@ -24,12 +24,14 @@ final class BlanksVariantsListResponseVariantsItem implements Model
     /**
      * @param array<string, string> $options
      * @param BlanksVariantsListResponseVariantsItemRetired|null $retired
+     * @param bool $shownOnPhotos Whether the blank's photos show this variant as it is: of a garment sold in sizes, true for the size its photos are of, in every colour, so a print drawn on them at its own size looks that size on this variant. False on every variant of an item whose photos show each size alike.
      * @param list<BlanksVariantsListResponseVariantsItemViewsItem> $views The views of one placement it has a photo in, in the blank's order: each view one of whose photos shows its values.
      */
     public function __construct(
         public readonly array $options,
         public readonly string $ref,
         public readonly ?BlanksVariantsListResponseVariantsItemRetired $retired,
+        public readonly bool $shownOnPhotos,
         public readonly array $views,
     ) {}
 
@@ -55,6 +57,7 @@ final class BlanksVariantsListResponseVariantsItem implements Model
                 $path . '.retired',
                 static fn(mixed $v, string $p): BlanksVariantsListResponseVariantsItemRetired => BlanksVariantsListResponseVariantsItemRetired::fromArray(Decode::object($v, $p), $p),
             ),
+            shownOnPhotos: Decode::bool(Decode::required($data, 'shownOnPhotos', $path), $path . '.shownOnPhotos'),
             views: Decode::list(
                 Decode::required($data, 'views', $path),
                 $path . '.views',
@@ -82,6 +85,7 @@ final class BlanksVariantsListResponseVariantsItem implements Model
         $data['options'] = Encode::object($this->options);
         $data['ref'] = $this->ref;
         $data['retired'] = $this->retired === null ? null : Encode::model($this->retired);
+        $data['shownOnPhotos'] = $this->shownOnPhotos;
         $data['views'] = array_map(
             static fn(BlanksVariantsListResponseVariantsItemViewsItem $v): mixed => Encode::model($v),
             $this->views,

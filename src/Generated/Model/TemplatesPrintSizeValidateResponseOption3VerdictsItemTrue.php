@@ -23,10 +23,12 @@ final class TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue implements
 
     /**
      * @param list<TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueLowResolutionItem> $lowResolution The images the workspace put in the template that print below their recommended resolution at the size. Empty when every image is at or above it, when the image was accepted as it is, or when the workspace turned these warnings off.
+     * @param TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea|null $smallerThanArea Present when the size is smaller than the placement's print area, on an item that is not a garment, at a printshop that does not place a smaller print. `refused`: the printshop prints only a file of the whole area, so the size is illegal with `printshop_refuses_smaller_print`; sell the area's own size, or the item on another blank. `enlarged`: the printshop scales the print up until it fills the area, cropping what runs past it; the size stays legal, and the item comes back at the area's size: tell the merchant.
      */
     public function __construct(
         public readonly bool $legal,
         public readonly array $lowResolution,
+        public readonly ?TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea $smallerThanArea = null,
     ) {}
 
     /**
@@ -46,6 +48,7 @@ final class TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue implements
                 $path . '.lowResolution',
                 static fn(mixed $v, string $p): TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueLowResolutionItem => TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueLowResolutionItem::fromArray(Decode::object($v, $p), $p),
             ),
+            smallerThanArea: array_key_exists('smallerThanArea', $data) ? TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueSmallerThanArea::fromArray(Decode::object($data['smallerThanArea'], $path . '.smallerThanArea'), $path . '.smallerThanArea') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -70,6 +73,9 @@ final class TemplatesPrintSizeValidateResponseOption3VerdictsItemTrue implements
             static fn(TemplatesPrintSizeValidateResponseOption3VerdictsItemTrueLowResolutionItem $v): mixed => Encode::model($v),
             $this->lowResolution,
         );
+        if ($this->smallerThanArea !== null) {
+            $data['smallerThanArea'] = Encode::model($this->smallerThanArea);
+        }
         return $data;
     }
 }
