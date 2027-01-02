@@ -1,5 +1,16 @@
 # Changelog
 
+## [47.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v46.0.0...v47.0.0) (2027-01-02)
+
+
+### ⚠ BREAKING CHANGES
+
+* the design, designer and template answers' constructors take the new layout, theme, layouts, themes and pairs parameters in their alphabetical places, so a positional call past them moves.
+
+### Features
+
+* target the published Pixonaut API 21.1.0 ([#137](https://github.com/pixonaut-app/pixonaut-php/issues/137)) ([8144443](https://github.com/pixonaut-app/pixonaut-php/commit/81444438e47c8a1201518a6241d19511b3ba8638))
+
 ## [46.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v45.0.0...v46.0.0) (2026-12-31)
 
 Targets the Pixonaut API 21.0.0.
