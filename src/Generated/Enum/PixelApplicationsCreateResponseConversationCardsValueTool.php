@@ -391,6 +391,16 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
 
     public const SET_STORE_PRODUCT_PRICE_CHANGES = 'set_store_product_price_changes';
 
+    public const SET_STORE_PRODUCT_THEMES = 'set_store_product_themes';
+
+    public const SET_STORE_PRODUCT_PAGE_SETTINGS = 'set_store_product_page_settings';
+
+    public const SET_STORE_PRODUCT_PAGE_TEXTS = 'set_store_product_page_texts';
+
+    public const APPROVE_STORE_PRODUCT_PAGE_TEXTS = 'approve_store_product_page_texts';
+
+    public const REBUILD_STORE_PRODUCT_PAGES = 'rebuild_store_product_pages';
+
     /**
      * Every value this release knows.
      */
@@ -584,5 +594,10 @@ final class PixelApplicationsCreateResponseConversationCardsValueTool
         self::REGENERATE_STORE_PRODUCT_PICTURES,
         self::PRICE_STORE_PRODUCT,
         self::SET_STORE_PRODUCT_PRICE_CHANGES,
+        self::SET_STORE_PRODUCT_THEMES,
+        self::SET_STORE_PRODUCT_PAGE_SETTINGS,
+        self::SET_STORE_PRODUCT_PAGE_TEXTS,
+        self::APPROVE_STORE_PRODUCT_PAGE_TEXTS,
+        self::REBUILD_STORE_PRODUCT_PAGES,
     ];
 }

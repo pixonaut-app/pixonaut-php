@@ -1,7 +1,7 @@
 {
-    "version": "21.1.0",
-    "baseUrl": "https://cdn.pixonaut.app/api/21.1.0/",
-    "sha256": "19993756e483372bf1e9938e5d8c0a15962e42a823bed3468d4e1f348898ba39",
+    "version": "21.2.0",
+    "baseUrl": "https://cdn.pixonaut.app/api/21.2.0/",
+    "sha256": "240301963e69115d88cef02d6153815273340b5d67a7b10e46b048fdd9982cba",
     "webhookSignatureVectors": {
         "sha256": "f27f3ca12a31d20035033024a33dcae89e3a309c51b50ef6ef9b21ea47c3afcd"
     }
