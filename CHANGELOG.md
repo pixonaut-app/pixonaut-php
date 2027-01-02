@@ -1,5 +1,12 @@
 # Changelog
 
+## [47.1.0](https://github.com/pixonaut-app/pixonaut-php/compare/v47.0.0...v47.1.0) (2027-01-02)
+
+
+### Features
+
+* target the published Pixonaut API 21.2.0 ([#139](https://github.com/pixonaut-app/pixonaut-php/issues/139)) ([62025b4](https://github.com/pixonaut-app/pixonaut-php/commit/62025b4e15065f81dab6adcc22417252be7542e9))
+
 ## [47.0.0](https://github.com/pixonaut-app/pixonaut-php/compare/v46.0.0...v47.0.0) (2027-01-02)
 
 Targets the Pixonaut API 21.1.0.
