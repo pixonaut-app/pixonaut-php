@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated;
 
 /**
- * The event types the API 21.0.0 spec delivers to webhooks. The API may send a type
+ * The event types the API 21.1.0 spec delivers to webhooks. The API may send a type
  * added after this release: it decodes to `UnknownEvent`.
  */
 final class EventType
@@ -373,6 +373,11 @@ final class EventType
     public const TEMPLATE_RENAMED = 'template.renamed';
 
     /**
+     * A version was published that skips values of a value set the version before it took: a theme of the version now sets the prop, or the version defines it otherwise. Sent once per set and version, after the publish, naming every value of the set the version skips. A product naming the set is read with the version's own values in their place; to keep its values, make the set again against the version and name the new one. `GET /v1/templates/{id}/value-sets/{valueSetId}` names the same, with or without this delivery.
+     */
+    public const TEMPLATE_VALUE_SET_SKIPPED = 'template.value_set_skipped';
+
+    /**
      * Delivered as `text_messages.low`.
      */
     public const TEXT_MESSAGES_LOW = 'text_messages.low';
@@ -460,6 +465,7 @@ final class EventType
         self::TEMPLATE_LOW_RESOLUTION,
         self::TEMPLATE_PUBLISHED,
         self::TEMPLATE_RENAMED,
+        self::TEMPLATE_VALUE_SET_SKIPPED,
         self::TEXT_MESSAGES_LOW,
         self::WEBHOOK_PING,
     ];

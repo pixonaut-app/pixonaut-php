@@ -35,6 +35,7 @@ final class DesignsErasePersonalDataResponse implements Model
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\DesignsErasePersonalDataResponseGarmentTone}.
      * @param string $language The language the design was made in, one of `en`, `sv`, `de`, `fr`, `es`, `nl`, `da`, `nb`, `fi`: its template was read in it, with that language's overrides, and its document and print file are that language's.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\DesignsErasePersonalDataResponseLanguage}.
+     * @param DesignsErasePersonalDataResponseLayout|null $layout The layout of its template the design was made in, as it was named in the design's version: the one its proof or commit named in `layout`, else the template's default layout. Null for a template without layouts. A correction stays in it; a change of layout is a new design.
      * @param DesignsErasePersonalDataResponseOrigin $origin Where the design came from: the door it was committed through. A duplicate's is whoever duplicated it.
      * @param int|null $page On a placement printed as pages, the page the design's proof was of (`page` on `POST /v1/proofs`); an order holds it as that page. Null for a design proofed as no page.
      * @param int|null $pageCount On a placement printed as pages, how many pages the shopper picked when the design was proofed (`pageCount` on `POST /v1/proofs`); an order holds it to that count. Null for a design proofed as no page.
@@ -53,6 +54,7 @@ final class DesignsErasePersonalDataResponse implements Model
      * @param bool $templateDeleted Whether the design's template was deleted. The design keeps its template's name and version; the template itself can no longer be opened.
      * @param string|null $templateName
      * @param int|null $templateVersion The version of the template the design was made from: `templateId` after its `@`. A design committed from a proof token was made from the proof's version, whatever the template's latest is now.
+     * @param DesignsErasePersonalDataResponseTheme|null $theme The theme of its template the design was made in, as it was named in the design's version: the one its proof or commit named in `theme`. Null for the template's own look. A correction stays in it; a change of theme is a new design.
      * @param string|null $valueSetId The value set the design's template was read with, as the proof or commit named it in `valueSet`: the store product's values, written into its document and print file. Null when it named none. A store checks it is its product's before taking the design.
      * @param array<string, string>|null $variantRow The size the design was made for, on a blank whose print areas change with its size: the blank's option values it was sized at, such as `{"Size": "XL"}`. An order of a variant of another size is refused with `variant_not_of_design_row`. Null on a blank whose print areas change with nothing, or on no blank.
      */
@@ -72,6 +74,7 @@ final class DesignsErasePersonalDataResponse implements Model
         public readonly string $garmentTone,
         public readonly string $id,
         public readonly string $language,
+        public readonly ?DesignsErasePersonalDataResponseLayout $layout,
         public readonly DesignsErasePersonalDataResponseOrigin $origin,
         public readonly ?int $page,
         public readonly ?int $pageCount,
@@ -94,6 +97,7 @@ final class DesignsErasePersonalDataResponse implements Model
         public readonly ?string $templateName,
         public readonly ?int $templateVersion,
         public readonly string $tenantId,
+        public readonly ?DesignsErasePersonalDataResponseTheme $theme,
         public readonly ?string $valueSetId,
         public readonly ?array $variantRow,
     ) {}
@@ -156,6 +160,11 @@ final class DesignsErasePersonalDataResponse implements Model
             garmentTone: Decode::string(Decode::required($data, 'garmentTone', $path), $path . '.garmentTone'),
             id: Decode::string(Decode::required($data, 'id', $path), $path . '.id'),
             language: Decode::string(Decode::required($data, 'language', $path), $path . '.language'),
+            layout: Decode::nullable(
+                Decode::required($data, 'layout', $path),
+                $path . '.layout',
+                static fn(mixed $v, string $p): DesignsErasePersonalDataResponseLayout => DesignsErasePersonalDataResponseLayout::fromArray(Decode::object($v, $p), $p),
+            ),
             origin: DesignsErasePersonalDataResponseOrigin::fromArray(Decode::object(Decode::required($data, 'origin', $path), $path . '.origin'), $path . '.origin'),
             page: Decode::nullable(
                 Decode::required($data, 'page', $path),
@@ -234,6 +243,11 @@ final class DesignsErasePersonalDataResponse implements Model
                 static fn(mixed $v, string $p): int => Decode::int($v, $p),
             ),
             tenantId: Decode::string(Decode::required($data, 'tenantId', $path), $path . '.tenantId'),
+            theme: Decode::nullable(
+                Decode::required($data, 'theme', $path),
+                $path . '.theme',
+                static fn(mixed $v, string $p): DesignsErasePersonalDataResponseTheme => DesignsErasePersonalDataResponseTheme::fromArray(Decode::object($v, $p), $p),
+            ),
             valueSetId: Decode::nullable(
                 Decode::required($data, 'valueSetId', $path),
                 $path . '.valueSetId',
@@ -282,6 +296,7 @@ final class DesignsErasePersonalDataResponse implements Model
         $data['garmentTone'] = $this->garmentTone;
         $data['id'] = $this->id;
         $data['language'] = $this->language;
+        $data['layout'] = $this->layout === null ? null : Encode::model($this->layout);
         $data['origin'] = Encode::model($this->origin);
         $data['page'] = $this->page;
         $data['pageCount'] = $this->pageCount;
@@ -304,6 +319,7 @@ final class DesignsErasePersonalDataResponse implements Model
         $data['templateName'] = $this->templateName;
         $data['templateVersion'] = $this->templateVersion;
         $data['tenantId'] = $this->tenantId;
+        $data['theme'] = $this->theme === null ? null : Encode::model($this->theme);
         $data['valueSetId'] = $this->valueSetId;
         $data['variantRow'] = $this->variantRow === null ? null : Encode::object($this->variantRow);
         return $data;

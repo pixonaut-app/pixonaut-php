@@ -128,8 +128,20 @@ return [
         'designs.correctionProofs.create' => [
             '$.proofToken' => 'Names the proof; redeeming it takes a secret or integration key.',
         ],
+        'designs.designer.get' => [
+            '$.themes[].key' => 'The theme\'s key, a name such as `christmas` that its templates share.',
+        ],
+        'designs.erasePersonalData' => [
+            '$.theme.key' => 'The theme\'s key, a name such as `christmas` that its templates share.',
+        ],
         'designs.findOrCreateStanding' => [
             '$.key' => 'The store\'s own key for the design, echoed from the request.',
+        ],
+        'designs.get' => [
+            '$.theme.key' => 'The theme\'s key, a name such as `christmas` that its templates share.',
+        ],
+        'events.list' => [
+            '$.events[].payload.theme.key' => 'The theme\'s key, a name such as `christmas` that its templates share.',
         ],
         'proofs.create' => [
             '$.proofToken' => 'Names the proof; redeeming it takes a secret or integration key.',
@@ -150,6 +162,9 @@ return [
         ],
         'shareLinks.update' => [
             '$.subject.meta.sides[].key' => 'The side\'s short name, such as `front`.',
+        ],
+        'templates.get' => [
+            '$.themes[].key' => 'The theme\'s key, a name such as `christmas` that its templates share.',
         ],
         'templates.list' => [
             '$.groups[].key' => 'The template group\'s name.',

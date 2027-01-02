@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated\Enum;
 
 /**
- * Why: `unknown_layer`, `unknown_prop`, `value_kind` (another kind of value than the prop holds now), `prop_changed` (the prop, or the layer's anchoring for a box, is defined otherwise than in the version the set was made against), `box_offered` (a box the customer may now move or resize), or `outside_artwork` (the set's boxes would carry a layer off this version's artwork).
+ * Why: `unknown_layer`, `unknown_prop`, `value_kind` (another kind of value than the prop holds now), `prop_changed` (the prop, or the layer's anchoring for a box, is defined otherwise than in the version the set was made against), `box_offered` (a box the customer may now move or resize), `outside_artwork` (the set's boxes would carry a layer off this version's artwork), `masks_theme` (a theme of this version sets the prop: a set holds the product's own values, never a look), or `box_themed` (this version has themes, whose cells fit its boxes).
  *
  * The values this release knows. The field is a string, and the API may answer a value added after this release.
  *
@@ -27,6 +27,10 @@ final class TemplatesValueSetsGetResponseSkippedItemReason
 
     public const OUTSIDE_ARTWORK = 'outside_artwork';
 
+    public const MASKS_THEME = 'masks_theme';
+
+    public const BOX_THEMED = 'box_themed';
+
     /**
      * Every value this release knows.
      */
@@ -37,5 +41,7 @@ final class TemplatesValueSetsGetResponseSkippedItemReason
         self::PROP_CHANGED,
         self::BOX_OFFERED,
         self::OUTSIDE_ARTWORK,
+        self::MASKS_THEME,
+        self::BOX_THEMED,
     ];
 }

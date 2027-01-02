@@ -14,6 +14,7 @@ use Pixonaut\Sdk\Generated\Model\TemplatesListResponse;
 use Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption1;
 use Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption2;
 use Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3;
+use Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse;
 use Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequest;
 use Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1;
 use Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2;
@@ -49,6 +50,7 @@ final class Templates
         'get' => 'templates.get',
         'getConstraints' => 'templates.constraints.get',
         'listFittingPlacements' => 'templates.fittingPlacements.list',
+        'getLook' => 'templates.looks.get',
         'validatePrintSize' => 'templates.printSize.validate',
         'createValueSet' => 'templates.valueSets.create',
         'getValueSet' => 'templates.valueSets.get',
@@ -75,10 +77,12 @@ final class Templates
      * @param float|null $printHeightMm The height the product is sold at, in mm, with `printWidthMm`.
      * @param string|null $showcase The id of one of the template's showcases, as its read lists them: the template is drawn with that set's values in place of its defaults.
      * @param string|null $valueSet A value set of the template, by the id `POST /v1/templates/{id}/value-sets` answered: the template is read with its values written in as its layers' own, so an offered layer starts at the set's value and a fixed one holds it. A store product names its own. One the template holds no set by is `value_set_not_found`.
+     * @param string|null $layout One of the template's layouts, by the id or the handle its read lists in `layouts`: the template is read in it. Absent, its default layout: the first ready one. One the version has none by is `layout_not_found`.
+     * @param string|null $theme One of the template's themes, by the id its read lists in `themes` or by its theme key (`hav`), which names the same look on every template that has it: the template is read in its look. Absent, the template's own look. One the version has none by is `theme_not_found`.
      *
-     * @throws ApiException When Pixonaut refuses the request (documented: `artwork_decode_failed`, `asset_map_too_large`, `asset_store_unavailable`, `assets_unavailable`, `bleed_not_compositable`, `client_closed_request`, `composite_failed`, `db_error`, `downscale_size_overflow`, `encode_failed`, `feature_disabled`, `forbidden`, `input_too_large`, `invalid_query`, `mockup_cut_unreadable`, `mockup_cut_unusable`, `mockup_mask_decode_failed`, `mockup_mask_unreadable`, `mockup_mesh_unreadable`, `mockup_mesh_unusable`, `mockup_placed_box_empty`, `mockup_rect_outside_photo`, `mockup_rect_unusable`, `mockup_uv_decode_failed`, `mockup_uv_pass_mismatch`, `mockup_uv_unreadable`, `mockup_uv_view_missing`, `mockup_warp_unreadable`, `no_photos`, `origin_forbidden`, `photo_decode_failed`, `print_box_unavailable`, `print_size_too_large`, `rate_limited`, `showcase_not_found`, `template_defaults_invalid`, `unauthorized`, `unknown_variant`, `value_set_not_found`, `variant_has_no_photo`, `variant_retired`, `workspace_suspended`), or cannot be reached.
+     * @throws ApiException When Pixonaut refuses the request (documented: `artwork_decode_failed`, `asset_map_too_large`, `asset_store_unavailable`, `assets_unavailable`, `bleed_not_compositable`, `client_closed_request`, `composite_failed`, `db_error`, `downscale_size_overflow`, `encode_failed`, `feature_disabled`, `forbidden`, `input_too_large`, `invalid_query`, `layout_not_found`, `mockup_cut_unreadable`, `mockup_cut_unusable`, `mockup_mask_decode_failed`, `mockup_mask_unreadable`, `mockup_mesh_unreadable`, `mockup_mesh_unusable`, `mockup_placed_box_empty`, `mockup_rect_outside_photo`, `mockup_rect_unusable`, `mockup_uv_decode_failed`, `mockup_uv_pass_mismatch`, `mockup_uv_unreadable`, `mockup_uv_view_missing`, `mockup_warp_unreadable`, `no_photos`, `origin_forbidden`, `photo_decode_failed`, `print_box_unavailable`, `print_size_too_large`, `rate_limited`, `showcase_not_found`, `template_defaults_invalid`, `theme_not_found`, `unauthorized`, `unknown_variant`, `value_set_not_found`, `variant_has_no_photo`, `variant_retired`, `workspace_suspended`), or cannot be reached.
      */
-    public function getMockup(string $id, string $blankId, string $placementId, ?string $mockupId = null, ?string $viewId = null, ?string $variant = null, ?string $size = null, ?string $bleed = null, ?float $printWidthMm = null, ?float $printHeightMm = null, ?string $showcase = null, ?string $valueSet = null): Binary
+    public function getMockup(string $id, string $blankId, string $placementId, ?string $mockupId = null, ?string $viewId = null, ?string $variant = null, ?string $size = null, ?string $bleed = null, ?float $printWidthMm = null, ?float $printHeightMm = null, ?string $showcase = null, ?string $valueSet = null, ?string $layout = null, ?string $theme = null): Binary
     {
         $result = $this->pixonaut->call(
             'templates.mockup.get',
@@ -95,6 +99,8 @@ final class Templates
                 'printHeightMm' => $printHeightMm,
                 'showcase' => $showcase,
                 'valueSet' => $valueSet,
+                'layout' => $layout,
+                'theme' => $theme,
             ],
         );
         return $result->binary();
@@ -113,10 +119,12 @@ final class Templates
      * @param string|null $compact `1` for as few bytes as show the same picture: a JPEG when nothing in it is transparent and that is smaller, else the PNG. The answer's `content-type` says which. Ignored with `bleed=1`.
      * @param string|null $showcase The id of one of the template's showcases, as its read lists them: the image is drawn with that set's values in place of the defaults.
      * @param string|null $valueSet A value set of the template, by the id `POST /v1/templates/{id}/value-sets` answered: the template is read with its values written in as its layers' own, so an offered layer starts at the set's value and a fixed one holds it. A store product names its own. One the template holds no set by is `value_set_not_found`.
+     * @param string|null $layout One of the template's layouts, by the id or the handle its read lists in `layouts`: the template is read in it. Absent, its default layout: the first ready one. One the version has none by is `layout_not_found`.
+     * @param string|null $theme One of the template's themes, by the id its read lists in `themes` or by its theme key (`hav`), which names the same look on every template that has it: the template is read in its look. Absent, the template's own look. One the version has none by is `theme_not_found`.
      *
-     * @throws ApiException When Pixonaut refuses the request (documented: `asset_map_too_large`, `assets_unavailable`, `client_closed_request`, `db_error`, `draft_has_no_artwork`, `draft_invalid`, `feature_disabled`, `forbidden`, `invalid_query`, `origin_forbidden`, `preview_unavailable`, `print_box_unavailable`, `rate_limited`, `showcase_not_found`, `template_defaults_invalid`, `unauthorized`, `value_set_not_found`, `workspace_suspended`), or cannot be reached.
+     * @throws ApiException When Pixonaut refuses the request (documented: `asset_map_too_large`, `assets_unavailable`, `client_closed_request`, `db_error`, `draft_has_no_artwork`, `draft_invalid`, `feature_disabled`, `forbidden`, `invalid_query`, `layout_not_found`, `origin_forbidden`, `preview_unavailable`, `print_box_unavailable`, `rate_limited`, `showcase_not_found`, `template_defaults_invalid`, `theme_not_found`, `unauthorized`, `value_set_not_found`, `workspace_suspended`), or cannot be reached.
      */
-    public function getPreview(string $id, ?string $size = null, ?string $width = null, ?string $fit = null, ?string $bleed = null, ?string $compact = null, ?string $showcase = null, ?string $valueSet = null): Binary
+    public function getPreview(string $id, ?string $size = null, ?string $width = null, ?string $fit = null, ?string $bleed = null, ?string $compact = null, ?string $showcase = null, ?string $valueSet = null, ?string $layout = null, ?string $theme = null): Binary
     {
         $result = $this->pixonaut->call(
             'templates.preview.get',
@@ -129,6 +137,8 @@ final class Templates
                 'compact' => $compact,
                 'showcase' => $showcase,
                 'valueSet' => $valueSet,
+                'layout' => $layout,
+                'theme' => $theme,
             ],
         );
         return $result->binary();
@@ -141,6 +151,7 @@ final class Templates
      *
      * @param string|null $status Which templates: `all`, `draft`, `live`, `paused`. Any other value is refused `invalid_status`.
      * @param string|null $q
+     * @param string|null $themeKey Only the templates a theme of which names this theme key, by its slug (`hav`, `GET /v1/theme-keys`): for a key, those whose live version does; for a member, those whose latest version, else draft, does.
      * @param string|list<string>|null $ids The templates to read, each `baseId@version`, at most 200; repeat it for several. Answers those that are live, in the order named, and leaves out the rest. The only list a publishable key may read, and taken alone: no other filter or page beside it.
      * @param int|null $page The page, from 1. A key's list is always paged.
      * @param int|null $pageSize How many templates a page holds, at most 200; 50 when only `page` is given.
@@ -152,13 +163,14 @@ final class Templates
      *
      * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `invalid_status`, `origin_forbidden`, `secret_key_required`, `unauthorized`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
      */
-    public function list(?string $status = null, ?string $q = null, string|array|null $ids = null, ?int $page = null, ?int $pageSize = null, ?string $category = null, string|array|null $tag = null, ?string $sort = null, ?string $groupBy = null, ?string $pageOf = null): TemplatesListResponseOption2|TemplatesListResponseOption1|TemplatesListResponseOption3
+    public function list(?string $status = null, ?string $q = null, ?string $themeKey = null, string|array|null $ids = null, ?int $page = null, ?int $pageSize = null, ?string $category = null, string|array|null $tag = null, ?string $sort = null, ?string $groupBy = null, ?string $pageOf = null): TemplatesListResponseOption2|TemplatesListResponseOption1|TemplatesListResponseOption3
     {
         $result = $this->pixonaut->call(
             'templates.list',
             query: [
                 'status' => $status,
                 'q' => $q,
+                'themeKey' => $themeKey,
                 'ids' => $ids,
                 'page' => $page,
                 'pageSize' => $pageSize,
@@ -181,7 +193,7 @@ final class Templates
      *
      * @param TemplatesPublishRequest $body
      *
-     * @throws ApiException When Pixonaut refuses the request (documented: `base_id_deleted`, `db_error`, `feature_disabled`, `font_changed`, `forbidden`, `ink_changed`, `invalid_publish`, `invalid_template`, `lock_timeout`, `origin_forbidden`, `palette_changed`, `payload_too_large`, `plan_limit_reached`, `print_box_unavailable`, `publish_gate_failed`, `publish_references_unavailable`, `secret_key_required`, `shape_changed`, `showcases_changed`, `template_renderer_failed`, `template_required`, `unauthorized`, `version_exists`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
+     * @throws ApiException When Pixonaut refuses the request (documented: `base_id_deleted`, `db_error`, `feature_disabled`, `font_changed`, `forbidden`, `ink_changed`, `invalid_publish`, `invalid_template`, `lock_timeout`, `look_in_use`, `origin_forbidden`, `palette_changed`, `payload_too_large`, `plan_limit_reached`, `print_box_unavailable`, `publish_gate_failed`, `publish_references_unavailable`, `secret_key_required`, `shape_changed`, `showcases_changed`, `template_renderer_failed`, `template_required`, `unauthorized`, `version_exists`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
      */
     public function publish(TemplatesPublishRequest $body): TemplatesPublishResponse
     {
@@ -203,16 +215,18 @@ final class Templates
      * @param string|null $valueSet A value set of the template, by the id `POST /v1/templates/{id}/value-sets` answered: the template is read with its values written in as its layers' own, so an offered layer starts at the set's value and a fixed one holds it. A store product names its own. One the template holds no set by is `value_set_not_found`.
      * @param string|null $tz The IANA timezone the template's dynamic values are resolved in, such as `Europe/Stockholm`: today's date there. Absent, the workspace's timezone.
      * @param string|null $lang The language the template's dynamic values are written in when their name names none, one of `en`, `sv`, `de`, `fr`, `es`, `nl`, `da`, `nb`, `fi`. Absent, the workspace's default language. A value whose name carries a language, `{date.long:sv}`, keeps it.
+     * @param string|null $layout One of the template's layouts, by the id or the handle its read lists in `layouts`: the template is read in it. Absent, its default layout: the first ready one. One the version has none by is `layout_not_found`.
+     * @param string|null $theme One of the template's themes, by the id its read lists in `themes` or by its theme key (`hav`), which names the same look on every template that has it: the template is read in its look. Absent, the template's own look. One the version has none by is `theme_not_found`.
      * @param string|null $sdkVersion The SDK release making the request, which the SDK sends itself. A release that cannot draw the template is refused `sdk_outdated`; a request naming none is served.
      *
-     * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `origin_forbidden`, `rate_limited`, `sdk_outdated`, `sdk_version_invalid`, `unauthorized`, `value_set_not_found`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
+     * @throws ApiException When Pixonaut refuses the request (documented: `cell_not_ready`, `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `layout_not_found`, `layout_retired`, `origin_forbidden`, `rate_limited`, `sdk_outdated`, `sdk_version_invalid`, `theme_not_found`, `theme_retired`, `unauthorized`, `value_set_not_found`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
      */
-    public function get(string $id, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $sdkVersion = null): TemplatesGetResponse
+    public function get(string $id, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $layout = null, ?string $theme = null, ?string $sdkVersion = null): TemplatesGetResponse
     {
         $result = $this->pixonaut->call(
             'templates.get',
             path: ['id' => $id],
-            query: ['valueSet' => $valueSet, 'tz' => $tz, 'lang' => $lang],
+            query: ['valueSet' => $valueSet, 'tz' => $tz, 'lang' => $lang, 'layout' => $layout, 'theme' => $theme],
             headers: ['x-pixonaut-sdk-version' => $sdkVersion],
         );
         return $result->decode(
@@ -265,6 +279,33 @@ final class Templates
         );
         return $result->decode(
             static fn(mixed $json): TemplatesFittingPlacementsListResponse => TemplatesFittingPlacementsListResponse::fromArray(Decode::object($json, '$'), '$'),
+        );
+    }
+
+    /**
+     * Read a published template in many looks.
+     *
+     * `GET /v1/templates/{id}/looks`
+     *
+     * @param string $id A template id, `baseId@version`.
+     * @param string $looks The looks to read, comma-separated, each `layout:theme`: a layout by its handle (or id) and a theme by its theme key (or id), either left empty for the default layout or the template's own look, as `med:hav,utan:hav,:arktis`. At most 24; more is `looks_limit`.
+     * @param string|null $valueSet A value set of the template, by the id `POST /v1/templates/{id}/value-sets` answered: the template is read with its values written in as its layers' own, so an offered layer starts at the set's value and a fixed one holds it. A store product names its own. One the template holds no set by is `value_set_not_found`.
+     * @param string|null $tz The IANA timezone the template's dynamic values are resolved in, such as `Europe/Stockholm`: today's date there. Absent, the workspace's timezone.
+     * @param string|null $lang The language the template's dynamic values are written in when their name names none, one of `en`, `sv`, `de`, `fr`, `es`, `nl`, `da`, `nb`, `fi`. Absent, the workspace's default language. A value whose name carries a language, `{date.long:sv}`, keeps it.
+     * @param string|null $sdkVersion The SDK release making the request, which the SDK sends itself. A release that cannot draw the template is refused `sdk_outdated`; a request naming none is served.
+     *
+     * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `invalid_query`, `looks_limit`, `origin_forbidden`, `rate_limited`, `sdk_outdated`, `sdk_version_invalid`, `unauthorized`, `value_set_not_found`, `workspace_suspended`), cannot be reached, or answers what this release cannot read (`unexpected_response`).
+     */
+    public function getLook(string $id, string $looks, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $sdkVersion = null): TemplatesLooksGetResponse
+    {
+        $result = $this->pixonaut->call(
+            'templates.looks.get',
+            path: ['id' => $id],
+            query: ['valueSet' => $valueSet, 'tz' => $tz, 'lang' => $lang, 'looks' => $looks],
+            headers: ['x-pixonaut-sdk-version' => $sdkVersion],
+        );
+        return $result->decode(
+            static fn(mixed $json): TemplatesLooksGetResponse => TemplatesLooksGetResponse::fromArray(Decode::object($json, '$'), '$'),
         );
     }
 

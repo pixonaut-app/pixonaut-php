@@ -22,7 +22,7 @@ final class ShareLinksUpdateRequestSidesItemPageTemplatesItem implements Model
 
     /**
      * @param string $templateId The template's base id: the page is designed on its live version.
-     * @param string|null $valueSet A value set of this template, as the side's `valueSet` is of its own: a page laid in it reads it with those values, and its proofs and designs record the set. Absent, the template's own values.
+     * @param string|null $valueSet A value set of this template, as the side's `valueSet` is of its own.
      */
     public function __construct(
         public readonly string $templateId,

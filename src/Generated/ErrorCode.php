@@ -7,7 +7,7 @@ declare(strict_types=1);
 namespace Pixonaut\Sdk\Generated;
 
 /**
- * The error codes the API 21.0.0 spec names: its refusals (`x-refusals`), and the `error`
+ * The error codes the API 21.1.0 spec names: its refusals (`x-refusals`), and the `error`
  * values of every error answer. The client's own codes are on `ApiException`.
  */
 final class ErrorCode
@@ -176,6 +176,11 @@ final class ErrorCode
      * Documented with status 502, 503.
      */
     public const CATALOGUE_UNAVAILABLE = 'catalogue_unavailable';
+
+    /**
+     * Documented with status 422.
+     */
+    public const CELL_NOT_READY = 'cell_not_ready';
 
     /**
      * Documented with status 499.
@@ -628,6 +633,11 @@ final class ErrorCode
     public const ITEM_NOT_FOUND = 'item_not_found';
 
     /**
+     * Documented with status 404, 422.
+     */
+    public const LAYOUT_NOT_FOUND = 'layout_not_found';
+
+    /**
      * Documented with status 409.
      */
     public const LAYOUT_OUT_OF_DATE = 'layout_out_of_date';
@@ -641,6 +651,11 @@ final class ErrorCode
      * Documented with status 422.
      */
     public const LAYOUT_PROOF_MISMATCH = 'layout_proof_mismatch';
+
+    /**
+     * Documented with status 422.
+     */
+    public const LAYOUT_RETIRED = 'layout_retired';
 
     /**
      * Documented with status 422.
@@ -676,6 +691,16 @@ final class ErrorCode
      * Documented with status 409.
      */
     public const LOGO_REFERENCED = 'logo_referenced';
+
+    /**
+     * Documented with status 409.
+     */
+    public const LOOK_IN_USE = 'look_in_use';
+
+    /**
+     * Documented with status 422.
+     */
+    public const LOOKS_LIMIT = 'looks_limit';
 
     /**
      * Documented with status 500.
@@ -1488,7 +1513,7 @@ final class ErrorCode
     public const TEMPLATE_DEFAULTS_INVALID = 'template_defaults_invalid';
 
     /**
-     * Documented with status 404.
+     * Documented with status 404, 422.
      */
     public const TEMPLATE_NOT_FOUND = 'template_not_found';
 
@@ -1516,6 +1541,16 @@ final class ErrorCode
      * Documented with status 400.
      */
     public const TEMPLATE_VERSION_REQUIRED = 'template_version_required';
+
+    /**
+     * Documented with status 404, 422.
+     */
+    public const THEME_NOT_FOUND = 'theme_not_found';
+
+    /**
+     * Documented with status 422.
+     */
+    public const THEME_RETIRED = 'theme_retired';
 
     /**
      * Documented with status 400.
@@ -1731,6 +1766,7 @@ final class ErrorCode
         'card_not_open' => [409],
         'catalogue_loading' => [503],
         'catalogue_unavailable' => [502, 503],
+        'cell_not_ready' => [422],
         'client_closed_request' => [499],
         'composite_failed' => [500],
         'config_managed' => [409],
@@ -1821,9 +1857,11 @@ final class ErrorCode
         'invalid_visibility' => [422],
         'invalid_webhook_url' => [400],
         'item_not_found' => [404],
+        'layout_not_found' => [404, 422],
         'layout_out_of_date' => [409],
         'layout_proof' => [409],
         'layout_proof_mismatch' => [422],
+        'layout_retired' => [422],
         'layout_wrong_ratio' => [422],
         'link_design_limit' => [429],
         'link_pages_off_range' => [422],
@@ -1831,6 +1869,8 @@ final class ErrorCode
         'locale_not_allowed' => [400],
         'lock_timeout' => [503],
         'logo_referenced' => [409],
+        'look_in_use' => [409],
+        'looks_limit' => [422],
         'lookup_failed' => [500],
         'low_resolution' => [409],
         'machine_profile_not_found' => [404],
@@ -1993,12 +2033,14 @@ final class ErrorCode
         'technique_not_offered' => [422],
         'technique_unknown' => [422],
         'template_defaults_invalid' => [422, 500],
-        'template_not_found' => [404],
+        'template_not_found' => [404, 422],
         'template_referenced' => [409],
         'template_renderer_failed' => [500],
         'template_required' => [400],
         'template_unreadable' => [422],
         'template_version_required' => [400],
+        'theme_not_found' => [404, 422],
+        'theme_retired' => [422],
         'too_many_origins' => [400],
         'turn_in_progress' => [409],
         'unauthorized' => [401],

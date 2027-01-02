@@ -12,7 +12,7 @@ use Pixonaut\Sdk\Http\Catalogue;
 use Pixonaut\Sdk\Http\Operation;
 
 /**
- * The operations of the API 21.0.0 spec, as the client sends them.
+ * The operations of the API 21.1.0 spec, as the client sends them.
  */
 final class Operations
 {
@@ -726,6 +726,16 @@ final class Operations
                 idempotent: false,
                 accept: 'application/json',
                 sensitive: true,
+            ),
+            new Operation(
+                id: 'connectedStore.reportTemplateUsage',
+                method: 'PUT',
+                path: '/v1/connect/template-usage',
+                credentials: [Credential::IntegrationKey],
+                anonymous: false,
+                idempotent: false,
+                accept: 'application/json',
+                sensitive: false,
             ),
             new Operation(
                 id: 'connectedStore.exchangeCode',
@@ -1582,6 +1592,17 @@ final class Operations
                 idempotent: false,
                 accept: 'application/json',
                 sensitive: false,
+            ),
+            new Operation(
+                id: 'templates.looks.get',
+                method: 'GET',
+                path: '/v1/templates/{id}/looks',
+                credentials: [Credential::PublishableKey, Credential::SecretKey, Credential::IntegrationKey, Credential::ShareLink],
+                anonymous: false,
+                idempotent: false,
+                accept: 'application/json',
+                sensitive: false,
+                headers: ['x-pixonaut-sdk-version'],
             ),
             new Operation(
                 id: 'templates.printSize.validate',

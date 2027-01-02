@@ -23,15 +23,19 @@ final class DesignCommittedEventPayload implements Model
 
     /**
      * @param string|null $apiKeyId
+     * @param DesignCommittedEventPayloadLayout|null $layout The layout of its template the design was made in, as it was named in the design's version: the one its proof or commit named in `layout`, else the template's default layout. Null for a template without layouts. A correction stays in it; a change of layout is a new design.
      * @param DesignCommittedEventPayloadOrigin|null $origin Where the design came from: the door it was committed through. A duplicate's is whoever duplicated it.
      * @param string|null $shareLinkId
+     * @param DesignCommittedEventPayloadTheme|null $theme The theme of its template the design was made in, as it was named in the design's version: the one its proof or commit named in `theme`. Null for the template's own look. A correction stays in it; a change of theme is a new design.
      */
     public function __construct(
         public readonly ?string $apiKeyId,
         public readonly string $designId,
         public readonly string $templateId,
+        public readonly ?DesignCommittedEventPayloadLayout $layout = null,
         public readonly ?DesignCommittedEventPayloadOrigin $origin = null,
         public readonly ?string $shareLinkId = null,
+        public readonly ?DesignCommittedEventPayloadTheme $theme = null,
     ) {}
 
     /**
@@ -52,11 +56,21 @@ final class DesignCommittedEventPayload implements Model
             ),
             designId: Decode::string(Decode::required($data, 'designId', $path), $path . '.designId'),
             templateId: Decode::string(Decode::required($data, 'templateId', $path), $path . '.templateId'),
+            layout: array_key_exists('layout', $data) ? Decode::nullable(
+                $data['layout'],
+                $path . '.layout',
+                static fn(mixed $v, string $p): DesignCommittedEventPayloadLayout => DesignCommittedEventPayloadLayout::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             origin: array_key_exists('origin', $data) ? DesignCommittedEventPayloadOrigin::fromArray(Decode::object($data['origin'], $path . '.origin'), $path . '.origin') : null,
             shareLinkId: array_key_exists('shareLinkId', $data) ? Decode::nullable(
                 $data['shareLinkId'],
                 $path . '.shareLinkId',
                 static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ) : null,
+            theme: array_key_exists('theme', $data) ? Decode::nullable(
+                $data['theme'],
+                $path . '.theme',
+                static fn(mixed $v, string $p): DesignCommittedEventPayloadTheme => DesignCommittedEventPayloadTheme::fromArray(Decode::object($v, $p), $p),
             ) : null,
         );
         $model->decoded = $data;
@@ -80,11 +94,17 @@ final class DesignCommittedEventPayload implements Model
         $data['apiKeyId'] = $this->apiKeyId;
         $data['designId'] = $this->designId;
         $data['templateId'] = $this->templateId;
+        if ($this->layout !== null) {
+            $data['layout'] = Encode::model($this->layout);
+        }
         if ($this->origin !== null) {
             $data['origin'] = Encode::model($this->origin);
         }
         if ($this->shareLinkId !== null) {
             $data['shareLinkId'] = $this->shareLinkId;
+        }
+        if ($this->theme !== null) {
+            $data['theme'] = Encode::model($this->theme);
         }
         return $data;
     }

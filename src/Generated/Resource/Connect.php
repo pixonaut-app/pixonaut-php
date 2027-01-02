@@ -14,6 +14,7 @@ use Pixonaut\Sdk\Generated\Model\ConnectedStoreExchangeCodeResponseOption2;
 use Pixonaut\Sdk\Generated\Model\ConnectedStoreGetResponse;
 use Pixonaut\Sdk\Generated\Model\ConnectedStoreHoldAccessRequest;
 use Pixonaut\Sdk\Generated\Model\ConnectedStoreReportPictureStorageRequest;
+use Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest;
 use Pixonaut\Sdk\Generated\Model\ConnectedStoreUpdateRequest;
 use Pixonaut\Sdk\Generated\Model\ConnectedStoreUpdateResponse;
 use Pixonaut\Sdk\Model\Decode;
@@ -37,6 +38,7 @@ final class Connect
         'reportPictureStorage' => 'connectedStore.reportPictureStorage',
         'cutAccess' => 'connectedStore.cutAccess',
         'holdAccess' => 'connectedStore.holdAccess',
+        'reportTemplateUsage' => 'connectedStore.reportTemplateUsage',
         'exchangeCode' => 'connectedStore.exchangeCode',
     ];
 
@@ -145,6 +147,23 @@ final class Connect
     {
         $this->pixonaut->call(
             'connectedStore.holdAccess',
+            body: $body->toArray(),
+        );
+    }
+
+    /**
+     * Report the templates this store's products sell.
+     *
+     * `PUT /v1/connect/template-usage`
+     *
+     * @param ConnectedStoreReportTemplateUsageRequest $body
+     *
+     * @throws ApiException When Pixonaut refuses the request (documented: `db_error`, `feature_disabled`, `forbidden`, `invalid_input`, `not_found`, `origin_forbidden`, `payload_too_large`, `template_not_found`, `unauthorized`), or cannot be reached.
+     */
+    public function reportTemplateUsage(ConnectedStoreReportTemplateUsageRequest $body): void
+    {
+        $this->pixonaut->call(
+            'connectedStore.reportTemplateUsage',
             body: $body->toArray(),
         );
     }

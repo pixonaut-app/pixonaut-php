@@ -1644,10 +1644,29 @@ Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLanguage::KNOWN const
 Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLanguage::NB const
 Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLanguage::NL const
 Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLanguage::SV const
+final class Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLayoutsItemStatus
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLayoutsItemStatus::DRAFT const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLayoutsItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLayoutsItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseLayoutsItemStatus::RETIRED const
+final class Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemReason
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemReason::CELL_NOT_READY const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemReason::KNOWN const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemReason::LAYOUT_RETIRED const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemReason::THEME_RETIRED const
+final class Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemStatus
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponsePairsItemStatus::UNAVAILABLE const
 final class Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseStatus
 Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseStatus::KNOWN const
 Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseStatus::LIVE const
 Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseStatus::PAUSED const
+final class Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseThemesItemStatus
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseThemesItemStatus::DRAFT const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseThemesItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseThemesItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseThemesItemStatus::RETIRED const
 final class Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseWorkspaceLanguage
 Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseWorkspaceLanguage::DA const
 Pixonaut\Sdk\Generated\Enum\DesignsDesignerGetResponseWorkspaceLanguage::DE const
@@ -4500,11 +4519,9 @@ Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValu
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CANCEL_BLANK_PHOTO const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CANCEL_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CANCEL_RUN const
-Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CHANGE_TEMPLATE_OVERRIDES const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CHECK_BLANK_DRIFT const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CHECK_CUSTOM_DOMAIN const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CLEAR_DESIGN_DELIVERY const
-Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CLEAR_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CREATE_BLANK_FROM_DRAFT const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CREATE_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::CREATE_PRINT const
@@ -4634,7 +4651,6 @@ Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValu
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_TEMPLATE_BLANK_PREVIEW const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_TEMPLATE_CATEGORY const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_TEMPLATE_LIVE const
-Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::SET_TEMPLATE_SHOWCASES const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::START_RUN const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::STRENGTHEN_BLANK_COLOUR_PHOTOS const
@@ -4676,6 +4692,7 @@ Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValu
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPDATE_STORE_TAG const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPDATE_STORE_THEME_SETTINGS const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPDATE_TEMPLATE_SHOPPER_PIXEL const
+Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPDATE_THEME_KEY const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPSCALE_IMAGE const
 Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationCardsValueTool::UPSCALE_IMAGES const
 final class Pixonaut\Sdk\Generated\Enum\PixelApplicationsCreateResponseConversationMessagesItemAssistantContentItemToolSearchToolResultContentToolSearchToolResultErrorErrorCode
@@ -4743,11 +4760,9 @@ Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTo
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CANCEL_BLANK_PHOTO const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CANCEL_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CANCEL_RUN const
-Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CHANGE_TEMPLATE_OVERRIDES const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CHECK_BLANK_DRIFT const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CHECK_CUSTOM_DOMAIN const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CLEAR_DESIGN_DELIVERY const
-Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CLEAR_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CREATE_BLANK_FROM_DRAFT const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CREATE_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::CREATE_PRINT const
@@ -4877,7 +4892,6 @@ Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTo
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_TEMPLATE_BLANK_PREVIEW const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_TEMPLATE_CATEGORY const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_TEMPLATE_LIVE const
-Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::SET_TEMPLATE_SHOWCASES const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::START_RUN const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::STRENGTHEN_BLANK_COLOUR_PHOTOS const
@@ -4919,6 +4933,7 @@ Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTo
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPDATE_STORE_TAG const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPDATE_STORE_THEME_SETTINGS const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPDATE_TEMPLATE_SHOPPER_PIXEL const
+Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPDATE_THEME_KEY const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPSCALE_IMAGE const
 Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationCardsValueTool::UPSCALE_IMAGES const
 final class Pixonaut\Sdk\Generated\Enum\PixelConversationGetResponseConversationMessagesItemAssistantContentItemToolSearchToolResultContentToolSearchToolResultErrorErrorCode
@@ -4995,11 +5010,9 @@ Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueT
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CANCEL_BLANK_PHOTO const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CANCEL_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CANCEL_RUN const
-Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CHANGE_TEMPLATE_OVERRIDES const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CHECK_BLANK_DRIFT const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CHECK_CUSTOM_DOMAIN const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CLEAR_DESIGN_DELIVERY const
-Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CLEAR_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CREATE_BLANK_FROM_DRAFT const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CREATE_ORDER const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::CREATE_PRINT const
@@ -5129,7 +5142,6 @@ Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueT
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_TEMPLATE_BLANK_PREVIEW const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_TEMPLATE_CATEGORY const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_TEMPLATE_LIVE const
-Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_TEMPLATE_PARENT const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::SET_TEMPLATE_SHOWCASES const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::START_RUN const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::STRENGTHEN_BLANK_COLOUR_PHOTOS const
@@ -5171,6 +5183,7 @@ Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueT
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPDATE_STORE_TAG const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPDATE_STORE_THEME_SETTINGS const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPDATE_TEMPLATE_SHOPPER_PIXEL const
+Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPDATE_THEME_KEY const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPSCALE_IMAGE const
 Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationCardsValueTool::UPSCALE_IMAGES const
 final class Pixonaut\Sdk\Generated\Enum\PixelDismissalsCreateResponseConversationMessagesItemAssistantContentItemToolSearchToolResultContentToolSearchToolResultErrorErrorCode
@@ -6400,6 +6413,21 @@ Pixonaut\Sdk\Generated\Enum\TemplateInputBackgroundImageFitValue::COVER const
 Pixonaut\Sdk\Generated\Enum\TemplateInputBackgroundImageFitValue::FILL const
 Pixonaut\Sdk\Generated\Enum\TemplateInputBackgroundImageFitValue::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplateInputBackgroundImageFitValue::TILE const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::BOTTOM_CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::BOTTOM_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::BOTTOM_RIGHT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::CENTER_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::CENTER_RIGHT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::TOP_CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::TOP_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemLayersValueAnchor::TOP_RIGHT const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemStatus
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\TemplateInputCellsItemStatus::UNCHECKED const
 final class Pixonaut\Sdk\Generated\Enum\TemplateInputCoverAlign
 Pixonaut\Sdk\Generated\Enum\TemplateInputCoverAlign::BOTTOM_CENTER const
 Pixonaut\Sdk\Generated\Enum\TemplateInputCoverAlign::BOTTOM_LEFT const
@@ -6859,6 +6887,55 @@ Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemTextTransformTranslateSnapToI
 Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemTextTransformTranslateSnapToItem::LAYERS const
 Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemTextTransformTranslateSnapToItem::SAFE_EDGES const
 Pixonaut\Sdk\Generated\Enum\TemplateInputLayersItemTextTransformTranslateSnapToItem::THIRDS const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::BOTTOM_CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::BOTTOM_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::BOTTOM_RIGHT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::CENTER_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::CENTER_RIGHT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::TOP_CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::TOP_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueAnchor::TOP_RIGHT const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateBounds
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateBounds::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateBounds::NONE const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateBounds::PRINT_BOX const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateBounds::SAFE_AREA const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateSnapToItem
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateSnapToItem::CENTRE const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateSnapToItem::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateSnapToItem::LAYERS const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateSnapToItem::SAFE_EDGES const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLayersValueTransformTranslateSnapToItem::THIRDS const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::BOTTOM_CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::BOTTOM_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::BOTTOM_RIGHT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::CENTER_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::CENTER_RIGHT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::TOP_CENTER const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::TOP_LEFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueAnchor::TOP_RIGHT const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateBounds
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateBounds::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateBounds::NONE const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateBounds::PRINT_BOX const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateBounds::SAFE_AREA const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateSnapToItem
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateSnapToItem::CENTRE const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateSnapToItem::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateSnapToItem::LAYERS const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateSnapToItem::SAFE_EDGES const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslateSnapToItem::THIRDS const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemStatus
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemStatus::DRAFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\TemplateInputLayoutsItemStatus::RETIRED const
 final class Pixonaut\Sdk\Generated\Enum\TemplateInputLocalizedValueLayersValueAnchor
 Pixonaut\Sdk\Generated\Enum\TemplateInputLocalizedValueLayersValueAnchor::BOTTOM_CENTER const
 Pixonaut\Sdk\Generated\Enum\TemplateInputLocalizedValueLayersValueAnchor::BOTTOM_LEFT const
@@ -6892,6 +6969,11 @@ Pixonaut\Sdk\Generated\Enum\TemplateInputSnapTargetsItem::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplateInputSnapTargetsItem::LAYERS const
 Pixonaut\Sdk\Generated\Enum\TemplateInputSnapTargetsItem::SAFE_EDGES const
 Pixonaut\Sdk\Generated\Enum\TemplateInputSnapTargetsItem::THIRDS const
+final class Pixonaut\Sdk\Generated\Enum\TemplateInputThemesItemStatus
+Pixonaut\Sdk\Generated\Enum\TemplateInputThemesItemStatus::DRAFT const
+Pixonaut\Sdk\Generated\Enum\TemplateInputThemesItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateInputThemesItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\TemplateInputThemesItemStatus::RETIRED const
 final class Pixonaut\Sdk\Generated\Enum\TemplateInputUploadsFormatsItem
 Pixonaut\Sdk\Generated\Enum\TemplateInputUploadsFormatsItem::HEIC const
 Pixonaut\Sdk\Generated\Enum\TemplateInputUploadsFormatsItem::JPEG const
@@ -6910,6 +6992,16 @@ Pixonaut\Sdk\Generated\Enum\TemplateLowResolutionEventPayloadSourceKind::DESIGNE
 Pixonaut\Sdk\Generated\Enum\TemplateLowResolutionEventPayloadSourceKind::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplateLowResolutionEventPayloadSourceKind::PRINT const
 Pixonaut\Sdk\Generated\Enum\TemplateLowResolutionEventPayloadSourceKind::PRINT_SIZE_CHECK const
+final class Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::BOX_OFFERED const
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::BOX_THEMED const
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::MASKS_THEME const
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::OUTSIDE_ARTWORK const
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::PROP_CHANGED const
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::UNKNOWN_LAYER const
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::UNKNOWN_PROP const
+Pixonaut\Sdk\Generated\Enum\TemplateValueSetSkippedEventPayloadSkippedItemReason::VALUE_KIND const
 final class Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementCmykPreviewProfile
 Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementCmykPreviewProfile::GRACO_L2013_CRPC6 const
 Pixonaut\Sdk\Generated\Enum\TemplatesConstraintsGetResponsePlacementCmykPreviewProfile::ISOCOATED_V2_ECI const
@@ -7014,10 +7106,29 @@ Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLanguage::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLanguage::NB const
 Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLanguage::NL const
 Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLanguage::SV const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLayoutsItemStatus
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLayoutsItemStatus::DRAFT const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLayoutsItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLayoutsItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLayoutsItemStatus::RETIRED const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemReason
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemReason::CELL_NOT_READY const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemReason::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemReason::LAYOUT_RETIRED const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemReason::THEME_RETIRED const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemStatus
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponsePairsItemStatus::UNAVAILABLE const
 final class Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseStatus
 Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseStatus::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseStatus::LIVE const
 Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseStatus::PAUSED const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseThemesItemStatus
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseThemesItemStatus::DRAFT const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseThemesItemStatus::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseThemesItemStatus::READY const
+Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseThemesItemStatus::RETIRED const
 final class Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseWorkspaceLanguage
 Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseWorkspaceLanguage::DA const
 Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseWorkspaceLanguage::DE const
@@ -7039,6 +7150,28 @@ Pixonaut\Sdk\Generated\Enum\TemplatesListResponseOption3TemplatesItemStatus::DRA
 Pixonaut\Sdk\Generated\Enum\TemplatesListResponseOption3TemplatesItemStatus::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplatesListResponseOption3TemplatesItemStatus::LIVE const
 Pixonaut\Sdk\Generated\Enum\TemplatesListResponseOption3TemplatesItemStatus::PAUSED const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::DA const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::DE const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::EN const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::ES const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::FI const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::FR const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::NB const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::NL const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLanguage::SV const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLooksItemError
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLooksItemError::CELL_NOT_READY const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLooksItemError::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLooksItemError::LAYOUT_NOT_FOUND const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLooksItemError::LAYOUT_RETIRED const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLooksItemError::THEME_NOT_FOUND const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseLooksItemError::THEME_RETIRED const
+final class Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseReadingsValueFormSchemaLayout
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseReadingsValueFormSchemaLayout::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseReadingsValueFormSchemaLayout::PAGE const
+Pixonaut\Sdk\Generated\Enum\TemplatesLooksGetResponseReadingsValueFormSchemaLayout::STEPS const
 final class Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason::KNOWN const
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseFalseReason::LOW_RESOLUTION const
@@ -7071,7 +7204,9 @@ Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseTrueSmallerThanAre
 Pixonaut\Sdk\Generated\Enum\TemplatesPrintSizeValidateResponseTrueSmallerThanAreaHandling::REFUSED const
 final class Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason
 Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::BOX_OFFERED const
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::BOX_THEMED const
 Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::KNOWN const
+Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::MASKS_THEME const
 Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::OUTSIDE_ARTWORK const
 Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::PROP_CHANGED const
 Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason::UNKNOWN_LAYER const
@@ -7131,6 +7266,7 @@ Pixonaut\Sdk\Generated\ErrorCode::CANCEL_UNAVAILABLE const
 Pixonaut\Sdk\Generated\ErrorCode::CARD_NOT_OPEN const
 Pixonaut\Sdk\Generated\ErrorCode::CATALOGUE_LOADING const
 Pixonaut\Sdk\Generated\ErrorCode::CATALOGUE_UNAVAILABLE const
+Pixonaut\Sdk\Generated\ErrorCode::CELL_NOT_READY const
 Pixonaut\Sdk\Generated\ErrorCode::CLIENT_CLOSED_REQUEST const
 Pixonaut\Sdk\Generated\ErrorCode::COMPOSITE_FAILED const
 Pixonaut\Sdk\Generated\ErrorCode::CONFIG_MANAGED const
@@ -7221,9 +7357,11 @@ Pixonaut\Sdk\Generated\ErrorCode::INVALID_URL const
 Pixonaut\Sdk\Generated\ErrorCode::INVALID_VISIBILITY const
 Pixonaut\Sdk\Generated\ErrorCode::INVALID_WEBHOOK_URL const
 Pixonaut\Sdk\Generated\ErrorCode::ITEM_NOT_FOUND const
+Pixonaut\Sdk\Generated\ErrorCode::LAYOUT_NOT_FOUND const
 Pixonaut\Sdk\Generated\ErrorCode::LAYOUT_OUT_OF_DATE const
 Pixonaut\Sdk\Generated\ErrorCode::LAYOUT_PROOF const
 Pixonaut\Sdk\Generated\ErrorCode::LAYOUT_PROOF_MISMATCH const
+Pixonaut\Sdk\Generated\ErrorCode::LAYOUT_RETIRED const
 Pixonaut\Sdk\Generated\ErrorCode::LAYOUT_WRONG_RATIO const
 Pixonaut\Sdk\Generated\ErrorCode::LINKED_TEMPLATES_DIFFER const
 Pixonaut\Sdk\Generated\ErrorCode::LINK_DESIGN_LIMIT const
@@ -7231,7 +7369,9 @@ Pixonaut\Sdk\Generated\ErrorCode::LINK_PAGES_OFF_RANGE const
 Pixonaut\Sdk\Generated\ErrorCode::LOCALE_NOT_ALLOWED const
 Pixonaut\Sdk\Generated\ErrorCode::LOCK_TIMEOUT const
 Pixonaut\Sdk\Generated\ErrorCode::LOGO_REFERENCED const
+Pixonaut\Sdk\Generated\ErrorCode::LOOKS_LIMIT const
 Pixonaut\Sdk\Generated\ErrorCode::LOOKUP_FAILED const
+Pixonaut\Sdk\Generated\ErrorCode::LOOK_IN_USE const
 Pixonaut\Sdk\Generated\ErrorCode::LOW_RESOLUTION const
 Pixonaut\Sdk\Generated\ErrorCode::MACHINE_PROFILE_NOT_FOUND const
 Pixonaut\Sdk\Generated\ErrorCode::MEMBER_LINK_REQUIRED const
@@ -7400,6 +7540,8 @@ Pixonaut\Sdk\Generated\ErrorCode::TEMPLATE_RENDERER_FAILED const
 Pixonaut\Sdk\Generated\ErrorCode::TEMPLATE_REQUIRED const
 Pixonaut\Sdk\Generated\ErrorCode::TEMPLATE_UNREADABLE const
 Pixonaut\Sdk\Generated\ErrorCode::TEMPLATE_VERSION_REQUIRED const
+Pixonaut\Sdk\Generated\ErrorCode::THEME_NOT_FOUND const
+Pixonaut\Sdk\Generated\ErrorCode::THEME_RETIRED const
 Pixonaut\Sdk\Generated\ErrorCode::TOO_MANY_ORIGINS const
 Pixonaut\Sdk\Generated\ErrorCode::TURN_IN_PROGRESS const
 Pixonaut\Sdk\Generated\ErrorCode::UNAUTHORIZED const
@@ -7511,6 +7653,7 @@ Pixonaut\Sdk\Generated\EventType::TEMPLATE_LIVE_CHANGED const
 Pixonaut\Sdk\Generated\EventType::TEMPLATE_LOW_RESOLUTION const
 Pixonaut\Sdk\Generated\EventType::TEMPLATE_PUBLISHED const
 Pixonaut\Sdk\Generated\EventType::TEMPLATE_RENAMED const
+Pixonaut\Sdk\Generated\EventType::TEMPLATE_VALUE_SET_SKIPPED const
 Pixonaut\Sdk\Generated\EventType::TEXT_MESSAGES_LOW const
 Pixonaut\Sdk\Generated\EventType::WEBHOOK_PING const
 final class Pixonaut\Sdk\Generated\Model\ApiKeysCreateRequest implements Pixonaut\Sdk\Model\Model
@@ -14068,6 +14211,43 @@ Pixonaut\Sdk\Generated\Model\ConnectedStoreReportPictureStorageRequestProductsIt
 Pixonaut\Sdk\Generated\Model\ConnectedStoreReportPictureStorageRequestProductsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ConnectedStoreReportPictureStorageRequestProductsItem static
 Pixonaut\Sdk\Generated\Model\ConnectedStoreReportPictureStorageRequestProductsItem::raw(): array
 Pixonaut\Sdk\Generated\Model\ConnectedStoreReportPictureStorageRequestProductsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest::$products readonly array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest::__construct(array $products)
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest static
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest::raw(): array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::$layouts readonly Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::$name readonly string
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::$sides readonly array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::$storeProductId readonly string
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::$themes readonly Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::__construct(Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts $layouts, string $name, array $sides, string $storeProductId, Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes $themes)
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem static
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts::$excluded readonly array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts::$sold readonly array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts::__construct(array $excluded, array $sold)
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts static
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts::raw(): array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemLayouts::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemSidesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemSidesItem::$side readonly string
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemSidesItem::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemSidesItem::__construct(string $side, string $templateId)
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemSidesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemSidesItem static
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemSidesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemSidesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes::$excluded readonly array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes::$sold readonly array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes::__construct(array $excluded, array $sold)
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes static
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes::raw(): array
+Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequestProductsItemThemes::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\ConnectedStoreUpdateRequest implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\ConnectedStoreUpdateRequest::$additionalOrigins readonly ?array
 Pixonaut\Sdk\Generated\Model\ConnectedStoreUpdateRequest::$brandId readonly Pixonaut\Sdk\Model\Omitted|null|string
@@ -14370,13 +14550,23 @@ Pixonaut\Sdk\Generated\Model\DesignCommittedEventAutomation::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::$apiKeyId readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::$designId readonly string
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::$layout readonly ?Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::$origin readonly ?Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::$shareLinkId readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::$templateId readonly string
-Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::__construct(?string $apiKeyId, string $designId, string $templateId, ?Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin $origin = null, ?string $shareLinkId = null)
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::$theme readonly ?Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::__construct(?string $apiKeyId, string $designId, string $templateId, ?Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout $layout = null, ?Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin $origin = null, ?string $shareLinkId = null, ?Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme $theme = null)
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload static
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayload::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout::$handle readonly string
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout::$id readonly string
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout::$name readonly string
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout::__construct(string $handle, string $id, string $name)
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout static
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadLayout::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin::$id readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin::$kind readonly string
@@ -14384,6 +14574,15 @@ Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin::__construct(?str
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin static
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadOrigin::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme::$handle readonly string
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme::$id readonly string
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme::$key readonly string
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme::$name readonly string
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme::__construct(string $handle, string $id, string $key, string $name)
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme static
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignCommittedEventPayloadTheme::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignDeletedEvent implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignDeletedEvent::$automation readonly ?Pixonaut\Sdk\Generated\Model\DesignDeletedEventAutomation
 Pixonaut\Sdk\Generated\Model\DesignDeletedEvent::$createdAt readonly int
@@ -14963,9 +15162,12 @@ Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$fieldTexts readonly ?a
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$formSchema readonly Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseFormSchema
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$language readonly string
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$layerShapeIds readonly ?array
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$layout readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$layouts readonly array
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$offeredShapes readonly ?array
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$offersProperties readonly bool
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$optionLabels readonly ?array
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$pairs readonly array
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$pixel readonly bool
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$placementId readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$poweredBy readonly bool
@@ -14976,10 +15178,12 @@ Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$revision readonly int
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$showcases readonly array
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$status readonly string
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$template readonly Pixonaut\Sdk\Generated\Model\ResolvedTemplate
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$theme readonly ?string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$themes readonly array
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$valueSetId readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$variant readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::$workspaceLanguage readonly string
-Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::__construct(?bool $backgroundSeeThrough, ?string $blankId, mixed $doc, array $fieldKeys, Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseFormSchema $formSchema, string $language, bool $offersProperties, bool $pixel, ?string $placementId, bool $poweredBy, string $previewUrl, float $printFloorDpi, Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePrintMargins $printMargins, int $revision, array $showcases, string $status, Pixonaut\Sdk\Generated\Model\ResolvedTemplate $template, ?string $variant, string $workspaceLanguage, ?array $colourNames = null, ?string $dieShapeId = null, ?array $fieldTexts = null, ?array $layerShapeIds = null, ?array $offeredShapes = null, ?array $optionLabels = null, ?string $valueSetId = null)
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::__construct(?bool $backgroundSeeThrough, ?string $blankId, mixed $doc, array $fieldKeys, Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseFormSchema $formSchema, string $language, string $layout, array $layouts, bool $offersProperties, array $pairs, bool $pixel, ?string $placementId, bool $poweredBy, string $previewUrl, float $printFloorDpi, Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePrintMargins $printMargins, int $revision, array $showcases, string $status, Pixonaut\Sdk\Generated\Model\ResolvedTemplate $template, ?string $theme, array $themes, ?string $variant, string $workspaceLanguage, ?array $colourNames = null, ?string $dieShapeId = null, ?array $fieldTexts = null, ?array $layerShapeIds = null, ?array $offeredShapes = null, ?array $optionLabels = null, ?string $valueSetId = null)
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse static
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponse::toArray(): array
@@ -15053,6 +15257,26 @@ Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseFormSchemaStepsItemTransf
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseFormSchemaStepsItemTransformsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseFormSchemaStepsItemTransformsItem static
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseFormSchemaStepsItemTransformsItem::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseFormSchemaStepsItemTransformsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::$handle readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::$name readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::__construct(string $handle, string $id, string $name, string $status, ?string $description = null)
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem static
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseLayoutsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::$layout readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::$previewUrl readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::$reason readonly ?string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::$theme readonly ?string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::__construct(string $layout, string $previewUrl, string $status, ?string $theme, ?string $reason = null)
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem static
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePairsItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePrintMargins implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePrintMargins::$bleedMm readonly float
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponsePrintMargins::$safeAreaMm readonly float
@@ -15068,6 +15292,17 @@ Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseShowcasesItem::__construc
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseShowcasesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseShowcasesItem static
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseShowcasesItem::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseShowcasesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::$handle readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::$key readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::$name readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::__construct(string $handle, string $id, string $key, string $name, string $status, ?string $description = null)
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem static
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignsDesignerGetResponseThemesItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignsDuplicateResponse implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignsDuplicateResponse::$designId readonly string
 Pixonaut\Sdk\Generated\Model\DesignsDuplicateResponse::__construct(string $designId)
@@ -15090,6 +15325,7 @@ Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$fulfilmentPayloa
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$garmentTone readonly string
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$id readonly string
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$language readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$layout readonly ?Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$origin readonly Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseOrigin
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$page readonly ?int
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$pageCount readonly ?int
@@ -15112,9 +15348,10 @@ Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$templateId reado
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$templateName readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$templateVersion readonly ?int
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$tenantId readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$theme readonly ?Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$valueSetId readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::$variantRow readonly ?array
-Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::__construct(?string $apiKeyId, ?Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseApprovalConsent $approvalConsent, ?float $approveAfter, ?float $approvedAt, ?string $approvedVia, ?string $blankId, float $committedAt, bool $deletable, mixed $doc, ?string $duplicatedFrom, ?string $externalRef, mixed $fulfilmentPayload, string $garmentTone, string $id, string $language, Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseOrigin $origin, ?int $page, ?int $pageCount, ?float $personalDataErasedAt, ?string $placementId, ?bool $previewOpened, ?Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponsePrintSize $printSize, ?string $proofId, ?int $proofRevision, ?string $proofVariant, ?string $proofViewId, ?string $rejectionReason, int $revision, ?string $shareLinkId, bool $standing, string $status, string $templateBaseId, bool $templateDeleted, string $templateId, ?string $templateName, ?int $templateVersion, string $tenantId, ?string $valueSetId, ?array $variantRow)
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::__construct(?string $apiKeyId, ?Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseApprovalConsent $approvalConsent, ?float $approveAfter, ?float $approvedAt, ?string $approvedVia, ?string $blankId, float $committedAt, bool $deletable, mixed $doc, ?string $duplicatedFrom, ?string $externalRef, mixed $fulfilmentPayload, string $garmentTone, string $id, string $language, ?Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout $layout, Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseOrigin $origin, ?int $page, ?int $pageCount, ?float $personalDataErasedAt, ?string $placementId, ?bool $previewOpened, ?Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponsePrintSize $printSize, ?string $proofId, ?int $proofRevision, ?string $proofVariant, ?string $proofViewId, ?string $rejectionReason, int $revision, ?string $shareLinkId, bool $standing, string $status, string $templateBaseId, bool $templateDeleted, string $templateId, ?string $templateName, ?int $templateVersion, string $tenantId, ?Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme $theme, ?string $valueSetId, ?array $variantRow)
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse static
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponse::toArray(): array
@@ -15126,6 +15363,14 @@ Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseApprovalConsent::__
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseApprovalConsent::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseApprovalConsent static
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseApprovalConsent::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseApprovalConsent::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout::$handle readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout::$id readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout::$name readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout::__construct(string $handle, string $id, string $name)
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout static
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseLayout::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseOrigin implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseOrigin::$id readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseOrigin::$kind readonly string
@@ -15140,6 +15385,15 @@ Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponsePrintSize::__constr
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponsePrintSize::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponsePrintSize static
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponsePrintSize::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponsePrintSize::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme::$handle readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme::$id readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme::$key readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme::$name readonly string
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme::__construct(string $handle, string $id, string $key, string $name)
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme static
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignsErasePersonalDataResponseTheme::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignsExternalRefUpdateRequest implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignsExternalRefUpdateRequest::$externalRef readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsExternalRefUpdateRequest::__construct(?string $externalRef)
@@ -15226,6 +15480,7 @@ Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$hasOrder readonly bool
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$hasPrint readonly bool
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$id readonly string
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$language readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$layout readonly ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$origin readonly Pixonaut\Sdk\Generated\Model\DesignsGetResponseOrigin
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$page readonly ?int
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$pageCount readonly ?int
@@ -15249,9 +15504,10 @@ Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$templateId readonly string
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$templateName readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$templateVersion readonly ?int
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$tenantId readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$theme readonly ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$valueSetId readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::$variantRow readonly ?array
-Pixonaut\Sdk\Generated\Model\DesignsGetResponse::__construct(?string $apiKeyId, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseApprovalConsent $approvalConsent, ?float $approveAfter, ?float $approvedAt, ?string $approvedVia, ?string $blankId, bool $canDecide, bool $canEdit, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseChangeRequest $changeRequest, ?array $choices, float $committedAt, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseCorrectionForm $correctionForm, bool $deletable, mixed $doc, ?string $duplicatedFrom, bool $editable, ?string $externalRef, mixed $fulfilmentPayload, string $garmentTone, bool $hasOrder, bool $hasPrint, string $id, string $language, Pixonaut\Sdk\Generated\Model\DesignsGetResponseOrigin $origin, ?int $page, ?int $pageCount, ?float $personalDataErasedAt, ?string $pictureUrl, ?string $placementId, ?bool $previewOpened, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponsePrintSize $printSize, ?string $proofId, ?int $proofRevision, ?string $proofVariant, ?string $proofViewId, ?string $rejectionReason, int $revision, ?string $shareLinkId, bool $standing, string $status, string $templateBaseId, bool $templateDeleted, string $templateId, ?string $templateName, ?int $templateVersion, string $tenantId, ?string $valueSetId, ?array $variantRow)
+Pixonaut\Sdk\Generated\Model\DesignsGetResponse::__construct(?string $apiKeyId, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseApprovalConsent $approvalConsent, ?float $approveAfter, ?float $approvedAt, ?string $approvedVia, ?string $blankId, bool $canDecide, bool $canEdit, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseChangeRequest $changeRequest, ?array $choices, float $committedAt, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseCorrectionForm $correctionForm, bool $deletable, mixed $doc, ?string $duplicatedFrom, bool $editable, ?string $externalRef, mixed $fulfilmentPayload, string $garmentTone, bool $hasOrder, bool $hasPrint, string $id, string $language, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout $layout, Pixonaut\Sdk\Generated\Model\DesignsGetResponseOrigin $origin, ?int $page, ?int $pageCount, ?float $personalDataErasedAt, ?string $pictureUrl, ?string $placementId, ?bool $previewOpened, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponsePrintSize $printSize, ?string $proofId, ?int $proofRevision, ?string $proofVariant, ?string $proofViewId, ?string $rejectionReason, int $revision, ?string $shareLinkId, bool $standing, string $status, string $templateBaseId, bool $templateDeleted, string $templateId, ?string $templateName, ?int $templateVersion, string $tenantId, ?Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme $theme, ?string $valueSetId, ?array $variantRow)
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsGetResponse static
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsGetResponse::toArray(): array
@@ -15359,6 +15615,14 @@ Pixonaut\Sdk\Generated\Model\DesignsGetResponseCorrectionFormStepsItemTransforms
 Pixonaut\Sdk\Generated\Model\DesignsGetResponseCorrectionFormStepsItemTransformsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsGetResponseCorrectionFormStepsItemTransformsItem static
 Pixonaut\Sdk\Generated\Model\DesignsGetResponseCorrectionFormStepsItemTransformsItem::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsGetResponseCorrectionFormStepsItemTransformsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout::$handle readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout::$id readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout::$name readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout::__construct(string $handle, string $id, string $name)
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout static
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseLayout::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignsGetResponseOrigin implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignsGetResponseOrigin::$id readonly ?string
 Pixonaut\Sdk\Generated\Model\DesignsGetResponseOrigin::$kind readonly string
@@ -15373,6 +15637,15 @@ Pixonaut\Sdk\Generated\Model\DesignsGetResponsePrintSize::__construct(float $hei
 Pixonaut\Sdk\Generated\Model\DesignsGetResponsePrintSize::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsGetResponsePrintSize static
 Pixonaut\Sdk\Generated\Model\DesignsGetResponsePrintSize::raw(): array
 Pixonaut\Sdk\Generated\Model\DesignsGetResponsePrintSize::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme::$handle readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme::$id readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme::$key readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme::$name readonly string
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme::__construct(string $handle, string $id, string $key, string $name)
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme static
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme::raw(): array
+Pixonaut\Sdk\Generated\Model\DesignsGetResponseTheme::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\DesignsListResponse implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\DesignsListResponse::$counts readonly Pixonaut\Sdk\Generated\Model\DesignsListResponseCounts
 Pixonaut\Sdk\Generated\Model\DesignsListResponse::$designs readonly array
@@ -35334,6 +35607,7 @@ Pixonaut\Sdk\Generated\Model\TemplateDeletedEventPayload::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateDeletedEventPayload::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInput implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInput::$background readonly Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundColor|Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage|null
+Pixonaut\Sdk\Generated\Model\TemplateInput::$cells readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$coverAlign readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplateInput::$customerLayers readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers
 Pixonaut\Sdk\Generated\Model\TemplateInput::$dpi readonly float
@@ -35344,6 +35618,7 @@ Pixonaut\Sdk\Generated\Model\TemplateInput::$form readonly ?Pixonaut\Sdk\Generat
 Pixonaut\Sdk\Generated\Model\TemplateInput::$groups readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$id readonly string
 Pixonaut\Sdk\Generated\Model\TemplateInput::$layers readonly array
+Pixonaut\Sdk\Generated\Model\TemplateInput::$layouts readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$localized readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$mirrorOnLeftPages readonly ?bool
 Pixonaut\Sdk\Generated\Model\TemplateInput::$name readonly string
@@ -35355,9 +35630,10 @@ Pixonaut\Sdk\Generated\Model\TemplateInput::$ratioTolerance readonly float
 Pixonaut\Sdk\Generated\Model\TemplateInput::$shape readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputShape
 Pixonaut\Sdk\Generated\Model\TemplateInput::$snap readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputSnap
 Pixonaut\Sdk\Generated\Model\TemplateInput::$tenantId readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInput::$themes readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInput::$uploads readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads
 Pixonaut\Sdk\Generated\Model\TemplateInput::$version readonly float
-Pixonaut\Sdk\Generated\Model\TemplateInput::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\TemplateInputRatio $ratio, float $ratioTolerance, float $version, Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundColor|Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage|null $background = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?array $flows = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputForm $form = null, ?array $groups = null, ?array $localized = null, ?bool $mirrorOnLeftPages = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputShape $shape = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputSnap $snap = null, ?string $tenantId = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads $uploads = null)
+Pixonaut\Sdk\Generated\Model\TemplateInput::__construct(float $dpi, string $fit, string $id, array $layers, string $name, Pixonaut\Sdk\Generated\Model\TemplateInputRatio $ratio, float $ratioTolerance, float $version, Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundColor|Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImage|null $background = null, ?array $cells = null, ?string $coverAlign = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers $customerLayers = null, ?bool $drawAtTemplateRatio = null, ?array $flows = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputForm $form = null, ?array $groups = null, ?array $layouts = null, ?array $localized = null, ?bool $mirrorOnLeftPages = null, ?array $palettes = null, ?string $printFileForm = null, Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextToleranceMm|Pixonaut\Sdk\Generated\Model\TemplateInputPrintFileTextTolerancePx|null $printFileTextTolerance = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputShape $shape = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputSnap $snap = null, ?string $tenantId = null, ?array $themes = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputUploads $uploads = null)
 Pixonaut\Sdk\Generated\Model\TemplateInput::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInput static
 Pixonaut\Sdk\Generated\Model\TemplateInput::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInput::toArray(): array
@@ -35566,6 +35842,59 @@ Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageTileScaleConstraints::_
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageTileScaleConstraints::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageTileScaleConstraints static
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageTileScaleConstraints::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputBackgroundImageTileScaleConstraints::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::$background readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::$fingerprints readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::$layers readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::$layout readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::$theme readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::__construct(string $layout, string $status, string $theme, mixed $background = Pixonaut\Sdk\Model\Omitted::Field, ?array $fingerprints = null, ?array $layers = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem static
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$anchor readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$anchorTo readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$hFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$offsetFrac readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$props readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$textBox readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$transform readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$wFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::$z readonly ?int
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::__construct(?string $anchor = null, ?string $anchorTo = null, ?float $hFrac = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac $offsetFrac = null, ?array $props = null, mixed $textBox = Pixonaut\Sdk\Model\Omitted::Field, ?Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform $transform = null, ?float $wFrac = null, ?int $z = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac::$x readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac::$y readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac::__construct(float $x, float $y)
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac static
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueOffsetFrac::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValuePropsValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValuePropsValue::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValuePropsValue::__construct(mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValuePropsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValuePropsValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValuePropsValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValuePropsValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform::$value readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform::__construct(?Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue $value = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform static
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransform::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue::$flipX readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue::$flipY readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue::$rotationDeg readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue::$scale readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue::__construct(float $rotationDeg, float $scale, ?bool $flipX = null, ?bool $flipY = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputCellsItemLayersValueTransformValue::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers::$image readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersImage
 Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayers::$shape readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputCustomerLayersShape
@@ -44075,6 +44404,262 @@ Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTransformValue::__constr
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTransformValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTransformValue static
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTransformValue::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputLayersItemTextTransformValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$absent readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$groups readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$handle readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$layers readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$localized readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$name readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::__construct(string $handle, string $id, string $name, string $status, ?array $absent = null, ?string $description = null, ?array $groups = null, ?array $layers = null, ?array $localized = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem::$label readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem::$layerIds readonly array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem::$order readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem::__construct(string $id, string $label, array $layerIds, float $order)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemGroupsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$anchor readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$anchorTo readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$hFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$mat readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$offsetFrac readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$opacity readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$props readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$textBox readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$transform readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$wFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::$z readonly ?int
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::__construct(?string $anchor = null, ?string $anchorTo = null, ?float $hFrac = null, mixed $mat = Pixonaut\Sdk\Model\Omitted::Field, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac $offsetFrac = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity $opacity = null, ?array $props = null, mixed $textBox = Pixonaut\Sdk\Model\Omitted::Field, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform $transform = null, ?float $wFrac = null, ?int $z = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac::$x readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac::$y readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac::__construct(float $x, float $y)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOffsetFrac::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity::$constraints readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity::$description readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity::__construct(mixed $constraints = Pixonaut\Sdk\Model\Omitted::Field, mixed $description = Pixonaut\Sdk\Model\Omitted::Field, ?string $label = null, mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueOpacity::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::$constraints readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::$description readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::$editable readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::__construct(mixed $constraints = Pixonaut\Sdk\Model\Omitted::Field, mixed $description = Pixonaut\Sdk\Model\Omitted::Field, ?bool $editable = null, ?string $label = null, mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValuePropsValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::$flip readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::$resize readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::$rotate readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::$scale readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::$translate readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::$value readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::__construct(?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip $flip = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize $resize = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate $rotate = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale $scale = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate $translate = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue $value = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransform::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip::__construct(?string $description = null, ?string $label = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformFlip::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::$maxHMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::$maxWMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::$minHMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::$minWMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::__construct(?string $description = null, ?string $label = null, ?float $maxHMm = null, ?float $maxWMm = null, ?float $minHMm = null, ?float $minWMm = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformResize::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::$max readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::$min readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::$snapDeg readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::__construct(?string $description = null, ?string $label = null, ?float $max = null, ?float $min = null, ?float $snapDeg = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformRotate::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::$max readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::$min readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::$step readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::__construct(?string $description = null, ?string $label = null, ?float $max = null, ?float $min = null, ?float $step = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformScale::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate::$bounds readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate::$snapTo readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate::__construct(?string $bounds = null, ?string $description = null, ?string $label = null, ?array $snapTo = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformTranslate::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue::$flipX readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue::$flipY readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue::$rotationDeg readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue::$scale readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue::__construct(float $rotationDeg, float $scale, ?bool $flipX = null, ?bool $flipY = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLayersValueTransformValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValue::$groups readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValue::$layers readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValue::__construct(?array $groups = null, ?array $layers = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueGroupsValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueGroupsValue::$label readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueGroupsValue::__construct(string $label)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueGroupsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueGroupsValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueGroupsValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueGroupsValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$anchor readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$anchorTo readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$hFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$mat readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$name readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$offsetFrac readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$opacity readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$print readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$props readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$textBox readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$transform readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$varnish readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$wFrac readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::$z readonly ?int
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::__construct(?string $anchor = null, ?string $anchorTo = null, ?float $hFrac = null, mixed $mat = Pixonaut\Sdk\Model\Omitted::Field, ?string $name = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac $offsetFrac = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity $opacity = null, ?bool $print = null, ?array $props = null, mixed $textBox = Pixonaut\Sdk\Model\Omitted::Field, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform $transform = null, ?bool $varnish = null, ?float $wFrac = null, ?int $z = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac::$x readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac::$y readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac::__construct(float $x, float $y)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOffsetFrac::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity::$constraints readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity::$description readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity::__construct(mixed $constraints = Pixonaut\Sdk\Model\Omitted::Field, mixed $description = Pixonaut\Sdk\Model\Omitted::Field, ?string $label = null, mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueOpacity::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue::$constraints readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue::$description readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue::__construct(mixed $constraints = Pixonaut\Sdk\Model\Omitted::Field, mixed $description = Pixonaut\Sdk\Model\Omitted::Field, ?string $label = null, mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValuePropsValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::$flip readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::$resize readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::$rotate readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::$scale readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::$translate readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::$value readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::__construct(?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip $flip = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize $resize = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate $rotate = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale $scale = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate $translate = null, ?Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue $value = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransform::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip::__construct(?string $description = null, ?string $label = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformFlip::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::$maxHMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::$maxWMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::$minHMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::$minWMm readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::__construct(?string $description = null, ?string $label = null, ?float $maxHMm = null, ?float $maxWMm = null, ?float $minHMm = null, ?float $minWMm = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformResize::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::$max readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::$min readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::$snapDeg readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::__construct(?string $description = null, ?string $label = null, ?float $max = null, ?float $min = null, ?float $snapDeg = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformRotate::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::$max readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::$min readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::$step readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::__construct(?string $description = null, ?string $label = null, ?float $max = null, ?float $min = null, ?float $step = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformScale::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate::$bounds readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate::$label readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate::$snapTo readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate::__construct(?string $bounds = null, ?string $description = null, ?string $label = null, ?array $snapTo = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformTranslate::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue::$flipX readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue::$flipY readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue::$rotationDeg readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue::$scale readonly float
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue::__construct(float $rotationDeg, float $scale, ?bool $flipX = null, ?bool $flipY = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputLayoutsItemLocalizedValueLayersValueTransformValue::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInputLocalizedValue implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputLocalizedValue::$groups readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputLocalizedValue::$layers readonly ?array
@@ -44329,6 +44914,66 @@ Pixonaut\Sdk\Generated\Model\TemplateInputSnapGrid::__construct(float $stepFrac)
 Pixonaut\Sdk\Generated\Model\TemplateInputSnapGrid::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputSnapGrid static
 Pixonaut\Sdk\Generated\Model\TemplateInputSnapGrid::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateInputSnapGrid::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$background readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$handle readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$key readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$layers readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$localized readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$name readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::__construct(string $handle, string $id, string $key, string $name, string $status, mixed $background = Pixonaut\Sdk\Model\Omitted::Field, ?string $description = null, ?array $layers = null, ?array $localized = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem static
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue::$opacity readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue::$print readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue::$props readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue::__construct(?Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity $opacity = null, ?bool $print = null, ?array $props = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity::__construct(mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity static
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValueOpacity::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValuePropsValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValuePropsValue::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValuePropsValue::__construct(mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValuePropsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValuePropsValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValuePropsValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLayersValuePropsValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValue::$layers readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValue::__construct(?array $layers = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue::$opacity readonly ?Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue::$print readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue::$props readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue::__construct(?Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity $opacity = null, ?bool $print = null, ?array $props = null)
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity::__construct(mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity static
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValueOpacity::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValuePropsValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValuePropsValue::$value readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValuePropsValue::__construct(mixed $value = Pixonaut\Sdk\Model\Omitted::Field)
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValuePropsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValuePropsValue static
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValuePropsValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateInputThemesItemLocalizedValueLayersValuePropsValue::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateInputUploads implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateInputUploads::$formats readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplateInputUploads::$maxBytes readonly ?int
@@ -44427,12 +45072,60 @@ Pixonaut\Sdk\Generated\Model\TemplatePublishedEventAutomation::fromArray(array $
 Pixonaut\Sdk\Generated\Model\TemplatePublishedEventAutomation::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatePublishedEventAutomation::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::$layouts readonly ?Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::$pairs readonly ?Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs
 Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::$themes readonly ?Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes
 Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::$version readonly float
-Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::__construct(string $templateId, float $version)
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::__construct(string $templateId, float $version, ?Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts $layouts = null, ?Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs $pairs = null, ?Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes $themes = null)
 Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload static
 Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayload::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts::$added readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts::$retired readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts::$unready readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts::__construct(array $added, array $retired, array $unready)
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts static
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadLayouts::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs::$added readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs::$retired readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs::$unready readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs::__construct(array $added, array $retired, array $unready)
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs static
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairs::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsAddedItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsAddedItem::$layout readonly string
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsAddedItem::$theme readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsAddedItem::__construct(string $layout, ?string $theme)
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsAddedItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsAddedItem static
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsAddedItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsAddedItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsRetiredItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsRetiredItem::$layout readonly string
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsRetiredItem::$theme readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsRetiredItem::__construct(string $layout, ?string $theme)
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsRetiredItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsRetiredItem static
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsRetiredItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsRetiredItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsUnreadyItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsUnreadyItem::$layout readonly string
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsUnreadyItem::$theme readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsUnreadyItem::__construct(string $layout, ?string $theme)
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsUnreadyItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsUnreadyItem static
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsUnreadyItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadPairsUnreadyItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes::$added readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes::$retired readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes::$unready readonly array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes::__construct(array $added, array $retired, array $unready)
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes static
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatePublishedEventPayloadThemes::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplateRenamedEvent implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplateRenamedEvent::$automation readonly ?Pixonaut\Sdk\Generated\Model\TemplateRenamedEventAutomation
 Pixonaut\Sdk\Generated\Model\TemplateRenamedEvent::$createdAt readonly int
@@ -44459,6 +45152,41 @@ Pixonaut\Sdk\Generated\Model\TemplateRenamedEventPayload::__construct(string $ne
 Pixonaut\Sdk\Generated\Model\TemplateRenamedEventPayload::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateRenamedEventPayload static
 Pixonaut\Sdk\Generated\Model\TemplateRenamedEventPayload::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplateRenamedEventPayload::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::$automation readonly ?Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::$createdAt readonly int
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::$id readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::$payload readonly Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::$type readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::$via readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::__construct(int $createdAt, string $id, Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload $payload, string $type, ?Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation $automation = null, ?string $via = null)
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent static
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEvent::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation::$id readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation::$name readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation::__construct(string $id, string $name)
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation static
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventAutomation::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload::$skipped readonly array
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload::$templateId readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload::$valueSetId readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload::__construct(array $skipped, string $templateId, string $valueSetId)
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload static
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayload::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem::$layerId readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem::$layout readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem::$prop readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem::$reason readonly string
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem::__construct(string $layerId, string $prop, string $reason, ?string $layout = null)
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem static
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplateValueSetSkippedEventPayloadSkippedItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponse implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponse::$fit readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponse::$placement readonly ?Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponsePlacement
@@ -45001,9 +45729,12 @@ Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$fieldTexts readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$formSchema readonly Pixonaut\Sdk\Generated\Model\TemplatesGetResponseFormSchema
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$language readonly string
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$layerShapeIds readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$layout readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$layouts readonly array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$offeredShapes readonly ?array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$offersProperties readonly bool
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$optionLabels readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$pairs readonly array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$pixel readonly bool
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$poweredBy readonly bool
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$previewUrl readonly string
@@ -45012,9 +45743,11 @@ Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$printMargins readonly Pixona
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$showcases readonly array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$status readonly string
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$template readonly Pixonaut\Sdk\Generated\Model\ResolvedTemplate
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$theme readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$themes readonly array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$valueSetId readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::$workspaceLanguage readonly string
-Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::__construct(?bool $backgroundSeeThrough, array $fieldKeys, Pixonaut\Sdk\Generated\Model\TemplatesGetResponseFormSchema $formSchema, string $language, bool $offersProperties, bool $pixel, bool $poweredBy, string $previewUrl, float $printFloorDpi, Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePrintMargins $printMargins, array $showcases, string $status, Pixonaut\Sdk\Generated\Model\ResolvedTemplate $template, string $workspaceLanguage, ?array $colourNames = null, ?string $dieShapeId = null, ?array $fieldTexts = null, ?array $layerShapeIds = null, ?array $offeredShapes = null, ?array $optionLabels = null, ?string $valueSetId = null)
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::__construct(?bool $backgroundSeeThrough, array $fieldKeys, Pixonaut\Sdk\Generated\Model\TemplatesGetResponseFormSchema $formSchema, string $language, string $layout, array $layouts, bool $offersProperties, array $pairs, bool $pixel, bool $poweredBy, string $previewUrl, float $printFloorDpi, Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePrintMargins $printMargins, array $showcases, string $status, Pixonaut\Sdk\Generated\Model\ResolvedTemplate $template, ?string $theme, array $themes, string $workspaceLanguage, ?array $colourNames = null, ?string $dieShapeId = null, ?array $fieldTexts = null, ?array $layerShapeIds = null, ?array $offeredShapes = null, ?array $optionLabels = null, ?string $valueSetId = null)
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesGetResponse static
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponse::toArray(): array
@@ -45088,6 +45821,26 @@ Pixonaut\Sdk\Generated\Model\TemplatesGetResponseFormSchemaStepsItemTransformsIt
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponseFormSchemaStepsItemTransformsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesGetResponseFormSchemaStepsItemTransformsItem static
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponseFormSchemaStepsItemTransformsItem::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponseFormSchemaStepsItemTransformsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::$handle readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::$name readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::__construct(string $handle, string $id, string $name, string $status, ?string $description = null)
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem static
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseLayoutsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::$layout readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::$previewUrl readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::$reason readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::$theme readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::__construct(string $layout, string $previewUrl, string $status, ?string $theme, ?string $reason = null)
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem static
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePairsItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePrintMargins implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePrintMargins::$bleedMm readonly float
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponsePrintMargins::$safeAreaMm readonly float
@@ -45103,6 +45856,17 @@ Pixonaut\Sdk\Generated\Model\TemplatesGetResponseShowcasesItem::__construct(stri
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponseShowcasesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesGetResponseShowcasesItem static
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponseShowcasesItem::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesGetResponseShowcasesItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::$handle readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::$id readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::$key readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::$name readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::$status readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::__construct(string $handle, string $id, string $key, string $name, string $status, ?string $description = null)
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem static
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesGetResponseThemesItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesListResponse
 Pixonaut\Sdk\Generated\Model\TemplatesListResponse::decode(mixed $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption1|Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption2|Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3 static
 final class Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption1 implements Pixonaut\Sdk\Model\Model
@@ -45303,6 +46067,88 @@ Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3TemplatesItemRatio::__c
 Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3TemplatesItemRatio::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3TemplatesItemRatio static
 Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3TemplatesItemRatio::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3TemplatesItemRatio::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse::$language readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse::$looks readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse::$readings readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse::__construct(string $language, array $looks, array $readings)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::$error readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::$layout readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::$layoutId readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::$reading readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::$theme readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::$themeId readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::__construct(?string $error = null, ?string $layout = null, ?string $layoutId = null, ?string $reading = null, ?string $theme = null, ?string $themeId = null)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseLooksItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue::$fieldTexts readonly ?array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue::$formSchema readonly Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue::$template readonly Pixonaut\Sdk\Generated\Model\ResolvedTemplate
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue::__construct(Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema $formSchema, Pixonaut\Sdk\Generated\Model\ResolvedTemplate $template, ?array $fieldTexts = null)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValue::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema::$layout readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema::$steps readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema::__construct(array $steps, ?string $layout = null)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchema::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::$deletableLayerIds readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::$fields readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::$groupId readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::$index readonly ?float
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::$label readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::$layerIds readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::$transforms readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::__construct(array $deletableLayerIds, array $fields, string $groupId, ?float $index, string $label, array $layerIds, array $transforms)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$constraints readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$default readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$description readonly ?string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$grid readonly ?Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$label readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$labelIsDefault readonly ?bool
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$layerId readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$prop readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::$type readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::__construct(array $constraints, string $label, string $layerId, string $prop, string $type, mixed $default = null, ?string $description = null, ?Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid $grid = null, ?bool $labelIsDefault = null)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItem::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid::$caption readonly ?Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid::$max readonly float
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid::__construct(float $max, ?Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption $caption = null)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGrid::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption::$constraints readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption::$default readonly mixed
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption::$label readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption::__construct(array $constraints, string $label, mixed $default = null)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemFieldsItemGridCaption::toArray(): array
+final class Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemTransformsItem implements Pixonaut\Sdk\Model\Model
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemTransformsItem::$layerId readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemTransformsItem::$transform readonly array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemTransformsItem::__construct(string $layerId, array $transform)
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemTransformsItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemTransformsItem static
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemTransformsItem::raw(): array
+Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponseReadingsValueFormSchemaStepsItemTransformsItem::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequest
 Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequest::decode(mixed $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1|Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2 static
 final class Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1 implements Pixonaut\Sdk\Model\Model
@@ -45559,9 +46405,10 @@ Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse::toArray(): array
 final class Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem implements Pixonaut\Sdk\Model\Model
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::$layerId readonly string
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::$layout readonly ?string
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::$prop readonly string
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::$reason readonly string
-Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::__construct(string $layerId, string $prop, string $reason)
+Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::__construct(string $layerId, string $prop, string $reason, ?string $layout = null)
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::fromArray(array $data, string $path = '$'): Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem static
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::raw(): array
 Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponseSkippedItem::toArray(): array
@@ -45915,7 +46762,7 @@ Pixonaut\Sdk\Generated\Resource\Blanks::__construct(Pixonaut\Sdk\Pixonaut $pixon
 Pixonaut\Sdk\Generated\Resource\Blanks::get(string $id): Pixonaut\Sdk\Generated\Model\BlanksGetResponse
 Pixonaut\Sdk\Generated\Resource\Blanks::getImport(string $id): Pixonaut\Sdk\Generated\Model\BlanksImportGetResponse
 Pixonaut\Sdk\Generated\Resource\Blanks::getPreviewTables(string $id, string $placementId): Pixonaut\Sdk\Generated\Model\BlanksPreviewTablesGetResponse
-Pixonaut\Sdk\Generated\Resource\Blanks::getViewMockup(string $id, string $viewId, ?string $variant = null, ?string $prints = null, ?string $size = null): Pixonaut\Sdk\Http\Binary
+Pixonaut\Sdk\Generated\Resource\Blanks::getViewMockup(string $id, string $viewId, ?string $variant = null, ?string $prints = null, ?string $size = null, ?string $layout = null, ?string $theme = null): Pixonaut\Sdk\Http\Binary
 Pixonaut\Sdk\Generated\Resource\Blanks::importFromCatalogue(Pixonaut\Sdk\Generated\Model\BlanksFromCatalogueRequest $body): Pixonaut\Sdk\Generated\Model\BlanksFromCatalogueResponse
 Pixonaut\Sdk\Generated\Resource\Blanks::list(?int $page = null, ?int $pageSize = null, ?string $q = null, ?string $hasPlacements = null, ?string $printshop = null, ?string $category = null, ?string $pageOf = null, ?string $deleted = null, ?string $orderedFirstFor = null): Pixonaut\Sdk\Generated\Model\BlanksListResponse
 Pixonaut\Sdk\Generated\Resource\Blanks::listMockups(string $id, ?string $lang = null): Pixonaut\Sdk\Generated\Model\BlanksMockupsListResponse
@@ -45932,6 +46779,7 @@ Pixonaut\Sdk\Generated\Resource\Connect::exchangeCode(Pixonaut\Sdk\Generated\Mod
 Pixonaut\Sdk\Generated\Resource\Connect::get(): Pixonaut\Sdk\Generated\Model\ConnectedStoreGetResponse
 Pixonaut\Sdk\Generated\Resource\Connect::holdAccess(Pixonaut\Sdk\Generated\Model\ConnectedStoreHoldAccessRequest $body): void
 Pixonaut\Sdk\Generated\Resource\Connect::reportPictureStorage(Pixonaut\Sdk\Generated\Model\ConnectedStoreReportPictureStorageRequest $body): void
+Pixonaut\Sdk\Generated\Resource\Connect::reportTemplateUsage(Pixonaut\Sdk\Generated\Model\ConnectedStoreReportTemplateUsageRequest $body): void
 Pixonaut\Sdk\Generated\Resource\Connect::update(Pixonaut\Sdk\Generated\Model\ConnectedStoreUpdateRequest $body): Pixonaut\Sdk\Generated\Model\ConnectedStoreUpdateResponse
 final class Pixonaut\Sdk\Generated\Resource\DesignerLinks
 Pixonaut\Sdk\Generated\Resource\DesignerLinks::OPERATIONS const
@@ -45941,7 +46789,7 @@ final class Pixonaut\Sdk\Generated\Resource\Designs
 Pixonaut\Sdk\Generated\Resource\Designs::OPERATIONS const
 Pixonaut\Sdk\Generated\Resource\Designs::__construct(Pixonaut\Sdk\Pixonaut $pixonaut)
 Pixonaut\Sdk\Generated\Resource\Designs::approve(string $id, ?Pixonaut\Sdk\Generated\Model\DesignsApproveRequest $body = null): Pixonaut\Sdk\Generated\Model\DesignsApproveResponse
-Pixonaut\Sdk\Generated\Resource\Designs::commit(Pixonaut\Sdk\Generated\Model\DesignsCommitRequestOption1|Pixonaut\Sdk\Generated\Model\DesignsCommitRequestOption2 $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $idempotencyKey = null): Pixonaut\Sdk\Generated\Model\DesignsCommitResponse
+Pixonaut\Sdk\Generated\Resource\Designs::commit(Pixonaut\Sdk\Generated\Model\DesignsCommitRequestOption1|Pixonaut\Sdk\Generated\Model\DesignsCommitRequestOption2 $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $layout = null, ?string $theme = null, ?string $idempotencyKey = null): Pixonaut\Sdk\Generated\Model\DesignsCommitResponse
 Pixonaut\Sdk\Generated\Resource\Designs::commitThroughLayout(Pixonaut\Sdk\Generated\Model\DesignsCommitThroughLayoutRequestOption1|Pixonaut\Sdk\Generated\Model\DesignsCommitThroughLayoutRequestOption2 $body): Pixonaut\Sdk\Generated\Model\DesignsCommitThroughLayoutResponse
 Pixonaut\Sdk\Generated\Resource\Designs::createCorrectionLink(string $id, Pixonaut\Sdk\Generated\Model\DesignsCorrectionLinksCreateRequest $body): Pixonaut\Sdk\Generated\Model\DesignsCorrectionLinksCreateResponse
 Pixonaut\Sdk\Generated\Resource\Designs::createCorrectionProof(string $id, Pixonaut\Sdk\Generated\Model\DesignsCorrectionProofsCreateRequest $body): Pixonaut\Sdk\Generated\Model\DesignsCorrectionProofsCreateResponse
@@ -45961,7 +46809,7 @@ Pixonaut\Sdk\Generated\Resource\Designs::getRevision(string $id, string $revisio
 Pixonaut\Sdk\Generated\Resource\Designs::getRevisionImage(string $id, string $revision, ?string $format = null, ?string $width = null, ?string $fit = null): Pixonaut\Sdk\Http\Binary
 Pixonaut\Sdk\Generated\Resource\Designs::list(?int $page = null, ?int $pageSize = null, ?string $status = null, ?string $q = null, ?int $receivedFrom = null, ?int $receivedTo = null, ?string $order = null, ?string $template = null, ?string $externalRef = null, ?string $standing = null, ?string $pageOf = null): Pixonaut\Sdk\Generated\Model\DesignsListResponse
 Pixonaut\Sdk\Generated\Resource\Designs::listRevisions(string $id, ?int $pageSize = null, ?string $before = null): Pixonaut\Sdk\Generated\Model\DesignsRevisionsListResponse
-Pixonaut\Sdk\Generated\Resource\Designs::prepareCommit(Pixonaut\Sdk\Generated\Model\DesignsCommitRequestOption1|Pixonaut\Sdk\Generated\Model\DesignsCommitRequestOption2 $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $idempotencyKey = null): Pixonaut\Sdk\Http\PreparedRequest
+Pixonaut\Sdk\Generated\Resource\Designs::prepareCommit(Pixonaut\Sdk\Generated\Model\DesignsCommitRequestOption1|Pixonaut\Sdk\Generated\Model\DesignsCommitRequestOption2 $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $layout = null, ?string $theme = null, ?string $idempotencyKey = null): Pixonaut\Sdk\Http\PreparedRequest
 Pixonaut\Sdk\Generated\Resource\Designs::reject(string $id, ?Pixonaut\Sdk\Generated\Model\DesignsRejectRequest $body = null): Pixonaut\Sdk\Generated\Model\DesignsRejectResponse
 Pixonaut\Sdk\Generated\Resource\Designs::requestChanges(string $id, Pixonaut\Sdk\Generated\Model\DesignsRequestChangesRequest $body): Pixonaut\Sdk\Generated\Model\DesignsRequestChangesResponse
 Pixonaut\Sdk\Generated\Resource\Designs::restoreRevision(string $id, string $revision, Pixonaut\Sdk\Generated\Model\DesignsRevisionsRestoreRequest $body): Pixonaut\Sdk\Generated\Model\DesignsRevisionsRestoreResponse
@@ -46032,11 +46880,11 @@ Pixonaut\Sdk\Generated\Resource\Printshops::listConnections(?string $q = null): 
 final class Pixonaut\Sdk\Generated\Resource\Proofs
 Pixonaut\Sdk\Generated\Resource\Proofs::OPERATIONS const
 Pixonaut\Sdk\Generated\Resource\Proofs::__construct(Pixonaut\Sdk\Pixonaut $pixonaut)
-Pixonaut\Sdk\Generated\Resource\Proofs::create(Pixonaut\Sdk\Generated\Model\ProofsCreateRequest $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $session = null): Pixonaut\Sdk\Generated\Model\ProofsCreateResponse
+Pixonaut\Sdk\Generated\Resource\Proofs::create(Pixonaut\Sdk\Generated\Model\ProofsCreateRequest $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $layout = null, ?string $theme = null, ?string $session = null): Pixonaut\Sdk\Generated\Model\ProofsCreateResponse
 Pixonaut\Sdk\Generated\Resource\Proofs::createProofSet(Pixonaut\Sdk\Generated\Model\ProofSetsCreateRequest $body): Pixonaut\Sdk\Generated\Model\ProofSetsCreateResponse
 Pixonaut\Sdk\Generated\Resource\Proofs::createThroughLayout(Pixonaut\Sdk\Generated\Model\ProofsCreateThroughLayoutRequest $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $session = null): Pixonaut\Sdk\Generated\Model\ProofsCreateThroughLayoutResponse
 Pixonaut\Sdk\Generated\Resource\Proofs::getProofSet(string $proofSet): Pixonaut\Sdk\Generated\Model\ProofSetsGetResponse
-Pixonaut\Sdk\Generated\Resource\Proofs::validatePayload(Pixonaut\Sdk\Generated\Model\PayloadsValidateRequest $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null): Pixonaut\Sdk\Generated\Model\PayloadsValidateResponse
+Pixonaut\Sdk\Generated\Resource\Proofs::validatePayload(Pixonaut\Sdk\Generated\Model\PayloadsValidateRequest $body, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $layout = null, ?string $theme = null): Pixonaut\Sdk\Generated\Model\PayloadsValidateResponse
 final class Pixonaut\Sdk\Generated\Resource\Sessions
 Pixonaut\Sdk\Generated\Resource\Sessions::OPERATIONS const
 Pixonaut\Sdk\Generated\Resource\Sessions::__construct(Pixonaut\Sdk\Pixonaut $pixonaut)
@@ -46056,12 +46904,13 @@ final class Pixonaut\Sdk\Generated\Resource\Templates
 Pixonaut\Sdk\Generated\Resource\Templates::OPERATIONS const
 Pixonaut\Sdk\Generated\Resource\Templates::__construct(Pixonaut\Sdk\Pixonaut $pixonaut)
 Pixonaut\Sdk\Generated\Resource\Templates::createValueSet(string $id, Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateRequest $body): Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateResponse200|Pixonaut\Sdk\Generated\Model\TemplatesValueSetsCreateResponse201
-Pixonaut\Sdk\Generated\Resource\Templates::get(string $id, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $sdkVersion = null): Pixonaut\Sdk\Generated\Model\TemplatesGetResponse
+Pixonaut\Sdk\Generated\Resource\Templates::get(string $id, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $layout = null, ?string $theme = null, ?string $sdkVersion = null): Pixonaut\Sdk\Generated\Model\TemplatesGetResponse
 Pixonaut\Sdk\Generated\Resource\Templates::getConstraints(string $id, ?string $blankId = null, ?string $placementId = null, ?int $pageCount = null): Pixonaut\Sdk\Generated\Model\TemplatesConstraintsGetResponse
-Pixonaut\Sdk\Generated\Resource\Templates::getMockup(string $id, string $blankId, string $placementId, ?string $mockupId = null, ?string $viewId = null, ?string $variant = null, ?string $size = null, ?string $bleed = null, ?float $printWidthMm = null, ?float $printHeightMm = null, ?string $showcase = null, ?string $valueSet = null): Pixonaut\Sdk\Http\Binary
-Pixonaut\Sdk\Generated\Resource\Templates::getPreview(string $id, ?string $size = null, ?string $width = null, ?string $fit = null, ?string $bleed = null, ?string $compact = null, ?string $showcase = null, ?string $valueSet = null): Pixonaut\Sdk\Http\Binary
+Pixonaut\Sdk\Generated\Resource\Templates::getLook(string $id, string $looks, ?string $valueSet = null, ?string $tz = null, ?string $lang = null, ?string $sdkVersion = null): Pixonaut\Sdk\Generated\Model\TemplatesLooksGetResponse
+Pixonaut\Sdk\Generated\Resource\Templates::getMockup(string $id, string $blankId, string $placementId, ?string $mockupId = null, ?string $viewId = null, ?string $variant = null, ?string $size = null, ?string $bleed = null, ?float $printWidthMm = null, ?float $printHeightMm = null, ?string $showcase = null, ?string $valueSet = null, ?string $layout = null, ?string $theme = null): Pixonaut\Sdk\Http\Binary
+Pixonaut\Sdk\Generated\Resource\Templates::getPreview(string $id, ?string $size = null, ?string $width = null, ?string $fit = null, ?string $bleed = null, ?string $compact = null, ?string $showcase = null, ?string $valueSet = null, ?string $layout = null, ?string $theme = null): Pixonaut\Sdk\Http\Binary
 Pixonaut\Sdk\Generated\Resource\Templates::getValueSet(string $id, string $valueSetId): Pixonaut\Sdk\Generated\Model\TemplatesValueSetsGetResponse
-Pixonaut\Sdk\Generated\Resource\Templates::list(?string $status = null, ?string $q = null, array|null|string $ids = null, ?int $page = null, ?int $pageSize = null, ?string $category = null, array|null|string $tag = null, ?string $sort = null, ?string $groupBy = null, ?string $pageOf = null): Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption1|Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption2|Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3
+Pixonaut\Sdk\Generated\Resource\Templates::list(?string $status = null, ?string $q = null, ?string $themeKey = null, array|null|string $ids = null, ?int $page = null, ?int $pageSize = null, ?string $category = null, array|null|string $tag = null, ?string $sort = null, ?string $groupBy = null, ?string $pageOf = null): Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption1|Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption2|Pixonaut\Sdk\Generated\Model\TemplatesListResponseOption3
 Pixonaut\Sdk\Generated\Resource\Templates::listFittingPlacements(string $id, ?int $page = null, ?int $pageSize = null, ?string $q = null): Pixonaut\Sdk\Generated\Model\TemplatesFittingPlacementsListResponse
 Pixonaut\Sdk\Generated\Resource\Templates::publish(Pixonaut\Sdk\Generated\Model\TemplatesPublishRequest $body): Pixonaut\Sdk\Generated\Model\TemplatesPublishResponse
 Pixonaut\Sdk\Generated\Resource\Templates::validatePrintSize(string $id, Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption1|Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateRequestOption2 $body, ?int $pageCount = null): Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseFalse|Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseOption3|Pixonaut\Sdk\Generated\Model\TemplatesPrintSizeValidateResponseTrue

@@ -29,6 +29,7 @@ final class TemplateInput implements Model
      * @param TemplateInputRatio $ratio The artwork's aspect ratio as two positive numbers ({ w: 3, h: 2 } is landscape): the shape of the plate every fraction is of.
      * @param float $ratioTolerance How far, as a fraction of the ratio, a print size may differ from it: 0.02 is 2 %. 0 or more.
      * @param TemplateInputBackgroundColor|TemplateInputBackgroundImage|null $background What is painted behind every layer, across the bleed. Absent is none.
+     * @param list<TemplateInputCellsItem>|null $cells The boxes and looks of a layout in a theme, where they differ.
      * @param string|null $coverAlign Which of nine points, top-left to bottom-right, the artwork is held at in a print box of another shape: what a cover crop keeps, or where a contained artwork sits with the spare space opposite it. Not read under fill. Absent is center.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\TemplateInputCoverAlign}.
      * @param TemplateInputCustomerLayers|null $customerLayers The layers a customer may add of their own, per kind: how many, the preset each starts as, and where in the form they show. Added layers paint above the template's layers.
@@ -36,6 +37,7 @@ final class TemplateInput implements Model
      * @param list<TemplateInputFlowsItem>|null $flows
      * @param TemplateInputForm|null $form
      * @param list<TemplateInputGroupsItem>|null $groups
+     * @param list<TemplateInputLayoutsItem>|null $layouts Its layouts: what the customer is asked and where it sits. Absent, the one implicit `default` layout, the base as authored.
      * @param array<string, TemplateInputLocalizedValue>|null $localized The template as it reads in other languages: for each customer-facing language, what differs from the original, by layer and group id. A reader naming a language gets the original with that language's overrides merged in; what a language does not override reads as the original. A language cannot add or remove layers, and a customer's own values are never overridden.
      * @param bool|null $mirrorOnLeftPages true: on a placement printed as pages, every left-hand (even) page is laid in this template mirrored: each box mirrored, art flipped, texts and the shopper's pictures reading as they are, only their boxes and sides moving. Right-hand pages are laid as authored. Ignored on any other placement. Absent is false.
      * @param array<string, list<TemplateInputPalettesValueItem>>|null $palettes Colours the template offers as its own, by name: a palette offer names one by that name. A stored template holds one only where a library palette it offered was deleted; a published template as served holds every palette it offers.
@@ -45,6 +47,7 @@ final class TemplateInput implements Model
      * @param TemplateInputShape|null $shape The die-cut outline the print is cut to, which a customer may be offered. Absent is a square-cornered rectangle.
      * @param TemplateInputSnap|null $snap What a customer's moves snap to, and the author's grid.
      * @param string|null $tenantId
+     * @param list<TemplateInputThemesItem>|null $themes Its themes: looks, each naming a workspace theme key.
      * @param TemplateInputUploads|null $uploads
      */
     public function __construct(
@@ -57,12 +60,14 @@ final class TemplateInput implements Model
         public readonly float $ratioTolerance,
         public readonly float $version,
         public readonly TemplateInputBackgroundColor|TemplateInputBackgroundImage|null $background = null,
+        public readonly ?array $cells = null,
         public readonly ?string $coverAlign = null,
         public readonly ?TemplateInputCustomerLayers $customerLayers = null,
         public readonly ?bool $drawAtTemplateRatio = null,
         public readonly ?array $flows = null,
         public readonly ?TemplateInputForm $form = null,
         public readonly ?array $groups = null,
+        public readonly ?array $layouts = null,
         public readonly ?array $localized = null,
         public readonly ?bool $mirrorOnLeftPages = null,
         public readonly ?array $palettes = null,
@@ -71,6 +76,7 @@ final class TemplateInput implements Model
         public readonly ?TemplateInputShape $shape = null,
         public readonly ?TemplateInputSnap $snap = null,
         public readonly ?string $tenantId = null,
+        public readonly ?array $themes = null,
         public readonly ?TemplateInputUploads $uploads = null,
     ) {}
 
@@ -98,6 +104,11 @@ final class TemplateInput implements Model
             ratioTolerance: Decode::float(Decode::required($data, 'ratioTolerance', $path), $path . '.ratioTolerance'),
             version: Decode::float(Decode::required($data, 'version', $path), $path . '.version'),
             background: array_key_exists('background', $data) ? TemplateInputBackground::decode($data['background'], $path . '.background') : null,
+            cells: array_key_exists('cells', $data) ? Decode::list(
+                $data['cells'],
+                $path . '.cells',
+                static fn(mixed $v, string $p): TemplateInputCellsItem => TemplateInputCellsItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             coverAlign: array_key_exists('coverAlign', $data) ? Decode::string($data['coverAlign'], $path . '.coverAlign') : null,
             customerLayers: array_key_exists('customerLayers', $data) ? TemplateInputCustomerLayers::fromArray(Decode::object($data['customerLayers'], $path . '.customerLayers'), $path . '.customerLayers') : null,
             drawAtTemplateRatio: array_key_exists('drawAtTemplateRatio', $data) ? Decode::bool($data['drawAtTemplateRatio'], $path . '.drawAtTemplateRatio') : null,
@@ -111,6 +122,11 @@ final class TemplateInput implements Model
                 $data['groups'],
                 $path . '.groups',
                 static fn(mixed $v, string $p): TemplateInputGroupsItem => TemplateInputGroupsItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
+            layouts: array_key_exists('layouts', $data) ? Decode::list(
+                $data['layouts'],
+                $path . '.layouts',
+                static fn(mixed $v, string $p): TemplateInputLayoutsItem => TemplateInputLayoutsItem::fromArray(Decode::object($v, $p), $p),
             ) : null,
             localized: array_key_exists('localized', $data) ? Decode::map(
                 $data['localized'],
@@ -132,6 +148,11 @@ final class TemplateInput implements Model
             shape: array_key_exists('shape', $data) ? TemplateInputShape::fromArray(Decode::object($data['shape'], $path . '.shape'), $path . '.shape') : null,
             snap: array_key_exists('snap', $data) ? TemplateInputSnap::fromArray(Decode::object($data['snap'], $path . '.snap'), $path . '.snap') : null,
             tenantId: array_key_exists('tenantId', $data) ? Decode::string($data['tenantId'], $path . '.tenantId') : null,
+            themes: array_key_exists('themes', $data) ? Decode::list(
+                $data['themes'],
+                $path . '.themes',
+                static fn(mixed $v, string $p): TemplateInputThemesItem => TemplateInputThemesItem::fromArray(Decode::object($v, $p), $p),
+            ) : null,
             uploads: array_key_exists('uploads', $data) ? TemplateInputUploads::fromArray(Decode::object($data['uploads'], $path . '.uploads'), $path . '.uploads') : null,
         );
         $model->decoded = $data;
@@ -166,6 +187,12 @@ final class TemplateInput implements Model
         if ($this->background !== null) {
             $data['background'] = Encode::value($this->background);
         }
+        if ($this->cells !== null) {
+            $data['cells'] = array_map(
+                static fn(TemplateInputCellsItem $v): mixed => Encode::model($v),
+                $this->cells,
+            );
+        }
         if ($this->coverAlign !== null) {
             $data['coverAlign'] = $this->coverAlign;
         }
@@ -188,6 +215,12 @@ final class TemplateInput implements Model
             $data['groups'] = array_map(
                 static fn(TemplateInputGroupsItem $v): mixed => Encode::model($v),
                 $this->groups,
+            );
+        }
+        if ($this->layouts !== null) {
+            $data['layouts'] = array_map(
+                static fn(TemplateInputLayoutsItem $v): mixed => Encode::model($v),
+                $this->layouts,
             );
         }
         if ($this->localized !== null) {
@@ -226,6 +259,12 @@ final class TemplateInput implements Model
         }
         if ($this->tenantId !== null) {
             $data['tenantId'] = $this->tenantId;
+        }
+        if ($this->themes !== null) {
+            $data['themes'] = array_map(
+                static fn(TemplateInputThemesItem $v): mixed => Encode::model($v),
+                $this->themes,
+            );
         }
         if ($this->uploads !== null) {
             $data['uploads'] = Encode::model($this->uploads);

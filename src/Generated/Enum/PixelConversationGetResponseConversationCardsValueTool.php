@@ -57,12 +57,6 @@ final class PixelConversationGetResponseConversationCardsValueTool
 
     public const SET_TEMPLATE_LIVE = 'set_template_live';
 
-    public const SET_TEMPLATE_PARENT = 'set_template_parent';
-
-    public const CLEAR_TEMPLATE_PARENT = 'clear_template_parent';
-
-    public const CHANGE_TEMPLATE_OVERRIDES = 'change_template_overrides';
-
     public const RENAME_TEMPLATE_CATEGORY = 'rename_template_category';
 
     public const DELETE_TEMPLATE_CATEGORY = 'delete_template_category';
@@ -172,6 +166,8 @@ final class PixelConversationGetResponseConversationCardsValueTool
     public const RENAME_SHAPE_CATEGORY = 'rename_shape_category';
 
     public const DELETE_SHAPE_CATEGORY = 'delete_shape_category';
+
+    public const UPDATE_THEME_KEY = 'update_theme_key';
 
     public const CHECK_BLANK_DRIFT = 'check_blank_drift';
 
@@ -421,9 +417,6 @@ final class PixelConversationGetResponseConversationCardsValueTool
         self::RETRY_PRINT,
         self::PLACE_ORDER,
         self::SET_TEMPLATE_LIVE,
-        self::SET_TEMPLATE_PARENT,
-        self::CLEAR_TEMPLATE_PARENT,
-        self::CHANGE_TEMPLATE_OVERRIDES,
         self::RENAME_TEMPLATE_CATEGORY,
         self::DELETE_TEMPLATE_CATEGORY,
         self::SET_TEMPLATE_CATEGORY,
@@ -479,6 +472,7 @@ final class PixelConversationGetResponseConversationCardsValueTool
         self::DELETE_BLANK_CATEGORY,
         self::RENAME_SHAPE_CATEGORY,
         self::DELETE_SHAPE_CATEGORY,
+        self::UPDATE_THEME_KEY,
         self::CHECK_BLANK_DRIFT,
         self::RESYNC_BLANK,
         self::UPDATE_AUTOMATION,
