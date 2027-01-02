@@ -23,13 +23,15 @@ final class TemplatesValueSetsGetResponseSkippedItem implements Model
     /**
      * @param string $layerId The layer, or `$artwork` for the template's background.
      * @param string $prop The prop, or empty for the whole layer.
-     * @param string $reason Why: `unknown_layer`, `unknown_prop`, `value_kind` (another kind of value than the prop holds now), `prop_changed` (the prop, or the layer's anchoring for a box, is defined otherwise than in the version the set was made against), `box_offered` (a box the customer may now move or resize), or `outside_artwork` (the set's boxes would carry a layer off this version's artwork).
+     * @param string $reason Why: `unknown_layer`, `unknown_prop`, `value_kind` (another kind of value than the prop holds now), `prop_changed` (the prop, or the layer's anchoring for a box, is defined otherwise than in the version the set was made against), `box_offered` (a box the customer may now move or resize), `outside_artwork` (the set's boxes would carry a layer off this version's artwork), `masks_theme` (a theme of this version sets the prop: a set holds the product's own values, never a look), or `box_themed` (this version has themes, whose cells fit its boxes).
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\TemplatesValueSetsGetResponseSkippedItemReason}.
+     * @param string|null $layout The layout, by id, that skips the value when only that one of the layouts the set was made in does; absent when the version skips it in every reading.
      */
     public function __construct(
         public readonly string $layerId,
         public readonly string $prop,
         public readonly string $reason,
+        public readonly ?string $layout = null,
     ) {}
 
     /**
@@ -46,6 +48,7 @@ final class TemplatesValueSetsGetResponseSkippedItem implements Model
             layerId: Decode::string(Decode::required($data, 'layerId', $path), $path . '.layerId'),
             prop: Decode::string(Decode::required($data, 'prop', $path), $path . '.prop'),
             reason: Decode::string(Decode::required($data, 'reason', $path), $path . '.reason'),
+            layout: array_key_exists('layout', $data) ? Decode::string($data['layout'], $path . '.layout') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -68,6 +71,9 @@ final class TemplatesValueSetsGetResponseSkippedItem implements Model
         $data['layerId'] = $this->layerId;
         $data['prop'] = $this->prop;
         $data['reason'] = $this->reason;
+        if ($this->layout !== null) {
+            $data['layout'] = $this->layout;
+        }
         return $data;
     }
 }

@@ -270,15 +270,17 @@ final class Blanks
      * @param string|null $variant A variant ref of the blank: the view's photo of it, each region's print at its size.
      * @param string|null $prints What each region shows: `placementId:templateId@version` pairs, comma-separated, each a published template. A region left out shows its placement's fill colour, or the photo alone.
      * @param string|null $size The long edge in pixels, clamped to the sizes the api renders.
+     * @param string|null $layout The layout every print is drawn in, by its handle (or its id): a print whose template has no such layout is drawn in its default layout.
+     * @param string|null $theme The theme every print is drawn in, by its theme key (`hav`, or its id): a print whose template has no such theme is drawn in its own look.
      *
      * @throws ApiException When Pixonaut refuses the request (documented: `artwork_decode_failed`, `asset_store_unavailable`, `assets_unavailable`, `blank_not_converted`, `composite_failed`, `db_error`, `downscale_size_overflow`, `encode_failed`, `feature_disabled`, `input_too_large`, `invalid_query`, `mockup_cut_unreadable`, `mockup_cut_unusable`, `mockup_mask_decode_failed`, `mockup_mask_unreadable`, `mockup_mesh_unreadable`, `mockup_mesh_unusable`, `mockup_placed_box_empty`, `mockup_rect_outside_photo`, `mockup_rect_unusable`, `mockup_uv_decode_failed`, `mockup_uv_pass_mismatch`, `mockup_uv_unreadable`, `mockup_uv_view_missing`, `mockup_warp_unreadable`, `origin_forbidden`, `photo_decode_failed`, `print_box_unavailable`, `prints_invalid`, `rate_limited`, `template_defaults_invalid`, `unauthorized`, `unknown_variant`, `variant_has_no_photo`, `variant_retired`), or cannot be reached.
      */
-    public function getViewMockup(string $id, string $viewId, ?string $variant = null, ?string $prints = null, ?string $size = null): Binary
+    public function getViewMockup(string $id, string $viewId, ?string $variant = null, ?string $prints = null, ?string $size = null, ?string $layout = null, ?string $theme = null): Binary
     {
         $result = $this->pixonaut->call(
             'blanks.views.mockup.get',
             path: ['id' => $id, 'viewId' => $viewId],
-            query: ['variant' => $variant, 'prints' => $prints, 'size' => $size],
+            query: ['variant' => $variant, 'prints' => $prints, 'size' => $size, 'layout' => $layout, 'theme' => $theme],
         );
         return $result->binary();
     }

@@ -8,6 +8,7 @@ namespace Pixonaut\Sdk\Generated\Model;
 
 use Pixonaut\Sdk\Exception\UnexpectedResponse;
 use Pixonaut\Sdk\Model\Decode;
+use Pixonaut\Sdk\Model\Encode;
 use Pixonaut\Sdk\Model\Model;
 
 /**
@@ -20,9 +21,17 @@ final class TemplatePublishedEventPayload implements Model
      */
     private ?array $decoded = null;
 
+    /**
+     * @param TemplatePublishedEventPayloadLayouts|null $layouts
+     * @param TemplatePublishedEventPayloadPairs|null $pairs
+     * @param TemplatePublishedEventPayloadThemes|null $themes
+     */
     public function __construct(
         public readonly string $templateId,
         public readonly float $version,
+        public readonly ?TemplatePublishedEventPayloadLayouts $layouts = null,
+        public readonly ?TemplatePublishedEventPayloadPairs $pairs = null,
+        public readonly ?TemplatePublishedEventPayloadThemes $themes = null,
     ) {}
 
     /**
@@ -38,6 +47,9 @@ final class TemplatePublishedEventPayload implements Model
         $model = new self(
             templateId: Decode::string(Decode::required($data, 'templateId', $path), $path . '.templateId'),
             version: Decode::float(Decode::required($data, 'version', $path), $path . '.version'),
+            layouts: array_key_exists('layouts', $data) ? TemplatePublishedEventPayloadLayouts::fromArray(Decode::object($data['layouts'], $path . '.layouts'), $path . '.layouts') : null,
+            pairs: array_key_exists('pairs', $data) ? TemplatePublishedEventPayloadPairs::fromArray(Decode::object($data['pairs'], $path . '.pairs'), $path . '.pairs') : null,
+            themes: array_key_exists('themes', $data) ? TemplatePublishedEventPayloadThemes::fromArray(Decode::object($data['themes'], $path . '.themes'), $path . '.themes') : null,
         );
         $model->decoded = $data;
         return $model;
@@ -59,6 +71,15 @@ final class TemplatePublishedEventPayload implements Model
         $data = [];
         $data['templateId'] = $this->templateId;
         $data['version'] = $this->version;
+        if ($this->layouts !== null) {
+            $data['layouts'] = Encode::model($this->layouts);
+        }
+        if ($this->pairs !== null) {
+            $data['pairs'] = Encode::model($this->pairs);
+        }
+        if ($this->themes !== null) {
+            $data['themes'] = Encode::model($this->themes);
+        }
         return $data;
     }
 }

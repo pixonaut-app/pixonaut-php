@@ -26,10 +26,15 @@ final class TemplatesGetResponse implements Model
      * @param list<string> $fieldKeys The field keys of the fields a customer is offered: a value set on one is shown by any template with a field of the same key.
      * @param string $language The language the template is read in, one of `en`, `sv`, `de`, `fr`, `es`, `nl`, `da`, `nb`, `fi`: `lang`, else the workspace's default. `template` is the original with that language's overrides (`localized`) merged in.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseLanguage}.
+     * @param string $layout The layout `template` is read in: the one `layout` named, else the default (its first ready layout); `default` for a template without layouts.
+     * @param list<TemplatesGetResponseLayoutsItem> $layouts The template's layouts, in order: what is asked and where it sits, such as with or without a photo. Empty for a template without layouts.
      * @param bool $offersProperties Whether the customer's form offers anything to fill in or place: false when every layer is fixed or in no group, so a customer designing on it can change nothing. A store warns a merchant who sells a template meant to be filled in as a fixed product, or one that offers nothing as personalised.
+     * @param list<TemplatesGetResponsePairsItem> $pairs Every layout in every theme (in the template's own look when it has no themes), whether a new design may be made in it, and a picture of it.
      * @param bool $pixel Whether the designer offers the customer Pixel (`POST /v1/pixel/designer`): the template has Pixel for customers on and the workspace has not turned it off. A round may still be refused, as that route says.
      * @param list<TemplatesGetResponseShowcasesItem> $showcases The template's showcases, by id and name: sets of example values its preview and mockup images are drawn with when their `showcase` names one, each with a link to its preview. Empty when it holds none. Their values are not served: the designer, a design, a proof and a print are drawn from `template` alone.
      * @param string $status Values: {@see \Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseStatus}.
+     * @param string|null $theme The theme `template` is read in, as `theme` named it, or null for the template's own look.
+     * @param list<TemplatesGetResponseThemesItem> $themes The template's themes, in order: its looks.
      * @param string $workspaceLanguage The template's workspace's default language, one of `en`, `sv`, `de`, `fr`, `es`, `nl`, `da`, `nb`, `fi`: what the SDK designer is shown in when its mount names no `locale`.
      *     Values: {@see \Pixonaut\Sdk\Generated\Enum\TemplatesGetResponseWorkspaceLanguage}.
      * @param array<string, array<string, string>>|null $colourNames By palette name as `template.palettes` holds it, each colour's name in `lang` by its own name: what the designer shows under its swatch and lists as the field's value. Only the colours named in it; the rest read their own name, which a pick is held as in every language.
@@ -45,7 +50,10 @@ final class TemplatesGetResponse implements Model
         public readonly array $fieldKeys,
         public readonly TemplatesGetResponseFormSchema $formSchema,
         public readonly string $language,
+        public readonly string $layout,
+        public readonly array $layouts,
         public readonly bool $offersProperties,
+        public readonly array $pairs,
         public readonly bool $pixel,
         public readonly bool $poweredBy,
         public readonly string $previewUrl,
@@ -54,6 +62,8 @@ final class TemplatesGetResponse implements Model
         public readonly array $showcases,
         public readonly string $status,
         public readonly ResolvedTemplate $template,
+        public readonly ?string $theme,
+        public readonly array $themes,
         public readonly string $workspaceLanguage,
         public readonly ?array $colourNames = null,
         public readonly ?string $dieShapeId = null,
@@ -90,7 +100,18 @@ final class TemplatesGetResponse implements Model
                 $path . '.formSchema',
             ),
             language: Decode::string(Decode::required($data, 'language', $path), $path . '.language'),
+            layout: Decode::string(Decode::required($data, 'layout', $path), $path . '.layout'),
+            layouts: Decode::list(
+                Decode::required($data, 'layouts', $path),
+                $path . '.layouts',
+                static fn(mixed $v, string $p): TemplatesGetResponseLayoutsItem => TemplatesGetResponseLayoutsItem::fromArray(Decode::object($v, $p), $p),
+            ),
             offersProperties: Decode::bool(Decode::required($data, 'offersProperties', $path), $path . '.offersProperties'),
+            pairs: Decode::list(
+                Decode::required($data, 'pairs', $path),
+                $path . '.pairs',
+                static fn(mixed $v, string $p): TemplatesGetResponsePairsItem => TemplatesGetResponsePairsItem::fromArray(Decode::object($v, $p), $p),
+            ),
             pixel: Decode::bool(Decode::required($data, 'pixel', $path), $path . '.pixel'),
             poweredBy: Decode::bool(Decode::required($data, 'poweredBy', $path), $path . '.poweredBy'),
             previewUrl: Decode::string(Decode::required($data, 'previewUrl', $path), $path . '.previewUrl'),
@@ -106,6 +127,16 @@ final class TemplatesGetResponse implements Model
             ),
             status: Decode::string(Decode::required($data, 'status', $path), $path . '.status'),
             template: ResolvedTemplate::fromArray(Decode::object(Decode::required($data, 'template', $path), $path . '.template'), $path . '.template'),
+            theme: Decode::nullable(
+                Decode::required($data, 'theme', $path),
+                $path . '.theme',
+                static fn(mixed $v, string $p): string => Decode::string($v, $p),
+            ),
+            themes: Decode::list(
+                Decode::required($data, 'themes', $path),
+                $path . '.themes',
+                static fn(mixed $v, string $p): TemplatesGetResponseThemesItem => TemplatesGetResponseThemesItem::fromArray(Decode::object($v, $p), $p),
+            ),
             workspaceLanguage: Decode::string(Decode::required($data, 'workspaceLanguage', $path), $path . '.workspaceLanguage'),
             colourNames: array_key_exists('colourNames', $data) ? Decode::map(
                 $data['colourNames'],
@@ -161,7 +192,16 @@ final class TemplatesGetResponse implements Model
         $data['fieldKeys'] = $this->fieldKeys;
         $data['formSchema'] = Encode::model($this->formSchema);
         $data['language'] = $this->language;
+        $data['layout'] = $this->layout;
+        $data['layouts'] = array_map(
+            static fn(TemplatesGetResponseLayoutsItem $v): mixed => Encode::model($v),
+            $this->layouts,
+        );
         $data['offersProperties'] = $this->offersProperties;
+        $data['pairs'] = array_map(
+            static fn(TemplatesGetResponsePairsItem $v): mixed => Encode::model($v),
+            $this->pairs,
+        );
         $data['pixel'] = $this->pixel;
         $data['poweredBy'] = $this->poweredBy;
         $data['previewUrl'] = $this->previewUrl;
@@ -173,6 +213,11 @@ final class TemplatesGetResponse implements Model
         );
         $data['status'] = $this->status;
         $data['template'] = Encode::model($this->template);
+        $data['theme'] = $this->theme;
+        $data['themes'] = array_map(
+            static fn(TemplatesGetResponseThemesItem $v): mixed => Encode::model($v),
+            $this->themes,
+        );
         $data['workspaceLanguage'] = $this->workspaceLanguage;
         if ($this->colourNames !== null) {
             $data['colourNames'] = Encode::object(
